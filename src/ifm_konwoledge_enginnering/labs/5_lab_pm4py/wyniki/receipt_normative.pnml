@@ -1,0 +1,117 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<pnml>
+  <net id="receipt_normative" type="http://www.pnml.org/version-2009/grammar/pnmlcoremodel">
+    <name>
+      <text>receipt_normative</text>
+    </name>
+    <page id="n0">
+      <place id="start">
+        <name>
+          <text>start</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="p4">
+        <name>
+          <text>p4</text>
+        </name>
+      </place>
+      <place id="p2">
+        <name>
+          <text>p2</text>
+        </name>
+      </place>
+      <place id="p1">
+        <name>
+          <text>p1</text>
+        </name>
+      </place>
+      <place id="p3">
+        <name>
+          <text>p3</text>
+        </name>
+      </place>
+      <place id="p5">
+        <name>
+          <text>p5</text>
+        </name>
+      </place>
+      <place id="p6">
+        <name>
+          <text>p6</text>
+        </name>
+      </place>
+      <place id="p7">
+        <name>
+          <text>p7</text>
+        </name>
+      </place>
+      <place id="end">
+        <name>
+          <text>end</text>
+        </name>
+      </place>
+      <transition id="t_cr">
+        <name>
+          <text>CR</text>
+        </name>
+      </transition>
+      <transition id="t05">
+        <name>
+          <text>T05</text>
+        </name>
+      </transition>
+      <transition id="join">
+        <name>
+          <text>join</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="dba8b612-a90c-40d4-9ccb-e4e93d2b534f"/>
+      </transition>
+      <transition id="t06">
+        <name>
+          <text>T06</text>
+        </name>
+      </transition>
+      <transition id="t04">
+        <name>
+          <text>T04</text>
+        </name>
+      </transition>
+      <transition id="t02">
+        <name>
+          <text>T02</text>
+        </name>
+      </transition>
+      <transition id="t10">
+        <name>
+          <text>T10</text>
+        </name>
+      </transition>
+      <arc id="136280637408544" source="start" target="t_cr"/>
+      <arc id="136280637408768" source="t_cr" target="p4"/>
+      <arc id="136280637408992" source="t02" target="p2"/>
+      <arc id="136280637409216" source="t04" target="p3"/>
+      <arc id="136280637409440" source="t05" target="p6"/>
+      <arc id="136280637409664" source="t06" target="p5"/>
+      <arc id="136280637409888" source="t10" target="p7"/>
+      <arc id="136280637410112" source="p7" target="join"/>
+      <arc id="136280637408880" source="p1" target="t02"/>
+      <arc id="136280637408656" source="t_cr" target="p1"/>
+      <arc id="136280637409104" source="p2" target="t04"/>
+      <arc id="136280637409328" source="p3" target="t05"/>
+      <arc id="136280637409552" source="p4" target="t06"/>
+      <arc id="136280637409776" source="p5" target="t10"/>
+      <arc id="136280637410000" source="p6" target="join"/>
+      <arc id="136280637410224" source="join" target="end"/>
+    </page>
+    <finalmarkings>
+      <marking>
+        <place idref="end">
+          <text>1</text>
+        </place>
+      </marking>
+    </finalmarkings>
+  </net>
+</pnml>
