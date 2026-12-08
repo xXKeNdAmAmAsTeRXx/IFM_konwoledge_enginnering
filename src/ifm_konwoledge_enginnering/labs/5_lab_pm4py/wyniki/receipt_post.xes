@@ -1,0 +1,3055 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<log xes.version="1849-2016" xes.features="nested-attributes" xmlns="http://www.xes-standard.org/">
+	<extension name="Time" prefix="time" uri="http://www.xes-standard.org/time.xesext" />
+	<extension name="Organizational" prefix="org" uri="http://www.xes-standard.org/org.xesext" />
+	<extension name="Lifecycle" prefix="lifecycle" uri="http://www.xes-standard.org/lifecycle.xesext" />
+	<extension name="Concept" prefix="concept" uri="http://www.xes-standard.org/concept.xesext" />
+	<string key="origin" value="csv" />
+	<trace>
+		<date key="startdate" value="2011-10-27T23:06:40.020000+00:00" />
+		<string key="responsible" value="Resource11" />
+		<date key="enddate_planned" value="2011-12-23T00:06:40.010000+00:00" />
+		<string key="department" value="General" />
+		<string key="group" value="Group 8" />
+		<string key="concept:name" value="case-10286" />
+		<date key="deadline" value="2011-12-23T00:06:40+00:00" />
+		<string key="channel" value="Post" />
+		<date key="enddate" value="2011-12-07T08:11:03.638000+00:00" />
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-45479" />
+			<string key="org:resource" value="Resource03" />
+			<string key="concept:name" value="Confirmation of receipt" />
+			<date key="time:timestamp" value="2011-11-09T08:19:20.905000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 4" />
+			<string key="concept:instance" value="task-45885" />
+			<string key="org:resource" value="Resource03" />
+			<string key="concept:name" value="T02 Check confirmation of receipt" />
+			<date key="time:timestamp" value="2011-11-09T08:22:21.141000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 3" />
+			<string key="concept:instance" value="task-45887" />
+			<string key="org:resource" value="Resource03" />
+			<string key="concept:name" value="T04 Determine confirmation of receipt" />
+			<date key="time:timestamp" value="2011-11-09T08:22:39.816000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 2" />
+			<string key="concept:instance" value="task-45888" />
+			<string key="org:resource" value="Resource03" />
+			<string key="concept:name" value="T05 Print and send confirmation of receipt" />
+			<date key="time:timestamp" value="2011-11-09T08:22:57.042000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-45886" />
+			<string key="org:resource" value="Resource03" />
+			<string key="concept:name" value="T06 Determine necessity of stop advice" />
+			<date key="time:timestamp" value="2011-11-09T08:23:13.487000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-45889" />
+			<string key="org:resource" value="Resource03" />
+			<string key="concept:name" value="T10 Determine necessity to stop indication" />
+			<date key="time:timestamp" value="2011-11-09T08:31:00.488000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+	</trace>
+	<trace>
+		<date key="startdate" value="2011-10-25T23:06:40.020000+00:00" />
+		<string key="responsible" value="Resource06" />
+		<date key="enddate_planned" value="2012-02-21T23:00:00.010000+00:00" />
+		<string key="department" value="General" />
+		<string key="group" value="Group 5" />
+		<string key="concept:name" value="case-10378" />
+		<date key="deadline" value="2012-03-12T23:00:00+00:00" />
+		<string key="channel" value="Post" />
+		<string key="enddate" value="NaT" />
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-45765" />
+			<string key="org:resource" value="Resource06" />
+			<string key="concept:name" value="Confirmation of receipt" />
+			<date key="time:timestamp" value="2011-11-08T11:51:26.998000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 4" />
+			<string key="concept:instance" value="task-45793" />
+			<string key="org:resource" value="Resource06" />
+			<string key="concept:name" value="T02 Check confirmation of receipt" />
+			<date key="time:timestamp" value="2011-11-08T11:51:49.834000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 3" />
+			<string key="concept:instance" value="task-45795" />
+			<string key="org:resource" value="Resource06" />
+			<string key="concept:name" value="T04 Determine confirmation of receipt" />
+			<date key="time:timestamp" value="2011-11-08T11:52:07.613000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 2" />
+			<string key="concept:instance" value="task-45796" />
+			<string key="org:resource" value="Resource06" />
+			<string key="concept:name" value="T05 Print and send confirmation of receipt" />
+			<date key="time:timestamp" value="2011-11-08T11:52:24.716000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-45794" />
+			<string key="org:resource" value="Resource06" />
+			<string key="concept:name" value="T06 Determine necessity of stop advice" />
+			<date key="time:timestamp" value="2011-11-08T11:52:43.378000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-45797" />
+			<string key="org:resource" value="Resource06" />
+			<string key="concept:name" value="T10 Determine necessity to stop indication" />
+			<date key="time:timestamp" value="2011-11-08T11:53:03.885000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+	</trace>
+	<trace>
+		<date key="startdate" value="2010-10-17T22:00:00.020000+00:00" />
+		<string key="responsible" value="Resource07" />
+		<date key="enddate_planned" value="2010-12-15T23:00:00.010000+00:00" />
+		<string key="department" value="General" />
+		<float key="group" value="nan" />
+		<string key="concept:name" value="case-4017" />
+		<date key="deadline" value="2010-12-15T23:00:00+00:00" />
+		<string key="channel" value="Post" />
+		<date key="enddate" value="2010-12-07T13:49:47.626000+00:00" />
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-357" />
+			<string key="org:resource" value="Resource11" />
+			<string key="concept:name" value="Confirmation of receipt" />
+			<date key="time:timestamp" value="2010-11-01T11:16:04.360000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-628" />
+			<string key="org:resource" value="Resource11" />
+			<string key="concept:name" value="T06 Determine necessity of stop advice" />
+			<date key="time:timestamp" value="2010-11-01T11:19:33.758000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-629" />
+			<string key="org:resource" value="Resource11" />
+			<string key="concept:name" value="T10 Determine necessity to stop indication" />
+			<date key="time:timestamp" value="2010-11-01T11:21:48.593000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-627" />
+			<string key="org:resource" value="Resource19" />
+			<string key="concept:name" value="T02 Check confirmation of receipt" />
+			<date key="time:timestamp" value="2010-11-01T11:40:15.155000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-639" />
+			<string key="org:resource" value="Resource19" />
+			<string key="concept:name" value="T04 Determine confirmation of receipt" />
+			<date key="time:timestamp" value="2010-11-01T11:52:53.315000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 2" />
+			<string key="concept:instance" value="task-654" />
+			<string key="org:resource" value="Resource20" />
+			<string key="concept:name" value="T05 Print and send confirmation of receipt" />
+			<date key="time:timestamp" value="2010-11-03T07:46:13.204000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+	</trace>
+	<trace>
+		<date key="startdate" value="2010-10-11T22:00:00.020000+00:00" />
+		<string key="responsible" value="Resource07" />
+		<date key="enddate_planned" value="2010-12-15T23:00:00.010000+00:00" />
+		<string key="department" value="General" />
+		<float key="group" value="nan" />
+		<string key="concept:name" value="case-4020" />
+		<date key="deadline" value="2010-12-15T23:00:00+00:00" />
+		<string key="channel" value="Post" />
+		<date key="enddate" value="2010-12-02T12:54:08.640000+00:00" />
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-364" />
+			<string key="org:resource" value="Resource11" />
+			<string key="concept:name" value="Confirmation of receipt" />
+			<date key="time:timestamp" value="2010-11-01T11:46:24.892000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-643" />
+			<string key="org:resource" value="Resource11" />
+			<string key="concept:name" value="T06 Determine necessity of stop advice" />
+			<date key="time:timestamp" value="2010-11-01T11:46:55.737000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-644" />
+			<string key="org:resource" value="Resource11" />
+			<string key="concept:name" value="T10 Determine necessity to stop indication" />
+			<date key="time:timestamp" value="2010-11-01T11:47:52.420000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-642" />
+			<string key="org:resource" value="Resource19" />
+			<string key="concept:name" value="T02 Check confirmation of receipt" />
+			<date key="time:timestamp" value="2010-11-04T09:29:40.881000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-853" />
+			<string key="org:resource" value="Resource19" />
+			<string key="concept:name" value="T04 Determine confirmation of receipt" />
+			<date key="time:timestamp" value="2010-11-09T10:20:01.131000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 2" />
+			<string key="concept:instance" value="task-1258" />
+			<string key="org:resource" value="Resource20" />
+			<string key="concept:name" value="T05 Print and send confirmation of receipt" />
+			<date key="time:timestamp" value="2010-11-11T11:53:21.394000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+	</trace>
+	<trace>
+		<date key="startdate" value="2010-10-11T22:00:00.020000+00:00" />
+		<string key="responsible" value="Resource07" />
+		<date key="enddate_planned" value="2010-12-15T23:00:00.010000+00:00" />
+		<string key="department" value="General" />
+		<float key="group" value="nan" />
+		<string key="concept:name" value="case-4025" />
+		<date key="deadline" value="2010-12-15T23:00:00+00:00" />
+		<string key="channel" value="Post" />
+		<date key="enddate" value="2010-12-06T07:34:01.693000+00:00" />
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-370" />
+			<string key="org:resource" value="Resource11" />
+			<string key="concept:name" value="Confirmation of receipt" />
+			<date key="time:timestamp" value="2010-11-01T14:05:27.606000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-676" />
+			<string key="org:resource" value="Resource11" />
+			<string key="concept:name" value="T06 Determine necessity of stop advice" />
+			<date key="time:timestamp" value="2010-11-01T14:05:48.091000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-677" />
+			<string key="org:resource" value="Resource11" />
+			<string key="concept:name" value="T10 Determine necessity to stop indication" />
+			<date key="time:timestamp" value="2010-11-01T14:06:29.816000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 4" />
+			<string key="concept:instance" value="task-675" />
+			<string key="org:resource" value="Resource11" />
+			<string key="concept:name" value="T02 Check confirmation of receipt" />
+			<date key="time:timestamp" value="2010-11-01T14:06:53.096000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-679" />
+			<string key="org:resource" value="Resource07" />
+			<string key="concept:name" value="T03 Adjust confirmation of receipt" />
+			<date key="time:timestamp" value="2010-12-02T09:03:09.970000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 4" />
+			<string key="concept:instance" value="task-2615" />
+			<string key="org:resource" value="Resource07" />
+			<string key="concept:name" value="T02 Check confirmation of receipt" />
+			<date key="time:timestamp" value="2010-12-02T09:03:48.065000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 3" />
+			<string key="concept:instance" value="task-2616" />
+			<string key="org:resource" value="Resource07" />
+			<string key="concept:name" value="T04 Determine confirmation of receipt" />
+			<date key="time:timestamp" value="2010-12-02T09:04:10.288000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 2" />
+			<string key="concept:instance" value="task-2617" />
+			<string key="org:resource" value="admin1" />
+			<string key="concept:name" value="T05 Print and send confirmation of receipt" />
+			<date key="time:timestamp" value="2010-12-02T09:10:12.758000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+	</trace>
+	<trace>
+		<date key="startdate" value="2010-09-30T23:06:40.020000+00:00" />
+		<string key="responsible" value="Resource07" />
+		<date key="enddate_planned" value="2010-12-16T00:06:40.010000+00:00" />
+		<string key="department" value="General" />
+		<float key="group" value="nan" />
+		<string key="concept:name" value="case-4027" />
+		<date key="deadline" value="2010-12-16T00:06:40+00:00" />
+		<string key="channel" value="Post" />
+		<date key="enddate" value="2010-12-02T13:40:49.817000+00:00" />
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-373" />
+			<string key="org:resource" value="Resource11" />
+			<string key="concept:name" value="Confirmation of receipt" />
+			<date key="time:timestamp" value="2010-11-02T06:32:35.409000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-693" />
+			<string key="org:resource" value="Resource11" />
+			<string key="concept:name" value="T06 Determine necessity of stop advice" />
+			<date key="time:timestamp" value="2010-11-02T06:33:03.163000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-694" />
+			<string key="org:resource" value="Resource11" />
+			<string key="concept:name" value="T10 Determine necessity to stop indication" />
+			<date key="time:timestamp" value="2010-11-02T06:33:46.468000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-692" />
+			<string key="org:resource" value="Resource19" />
+			<string key="concept:name" value="T02 Check confirmation of receipt" />
+			<date key="time:timestamp" value="2010-11-04T09:16:16.748000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-848" />
+			<string key="org:resource" value="Resource11" />
+			<string key="concept:name" value="T04 Determine confirmation of receipt" />
+			<date key="time:timestamp" value="2010-11-04T10:34:39.983000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 2" />
+			<string key="concept:instance" value="task-880" />
+			<string key="org:resource" value="Resource20" />
+			<string key="concept:name" value="T05 Print and send confirmation of receipt" />
+			<date key="time:timestamp" value="2010-11-04T16:04:13.689000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+	</trace>
+	<trace>
+		<date key="startdate" value="2010-09-30T22:00:00.020000+00:00" />
+		<string key="responsible" value="Resource07" />
+		<date key="enddate_planned" value="2010-12-15T23:00:00.010000+00:00" />
+		<string key="department" value="General" />
+		<float key="group" value="nan" />
+		<string key="concept:name" value="case-4028" />
+		<date key="deadline" value="2010-12-15T23:00:00+00:00" />
+		<string key="channel" value="Post" />
+		<date key="enddate" value="2010-12-02T13:23:04.930000+00:00" />
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-376" />
+			<string key="org:resource" value="Resource01" />
+			<string key="concept:name" value="Confirmation of receipt" />
+			<date key="time:timestamp" value="2010-11-02T11:42:19.582000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-716" />
+			<string key="org:resource" value="Resource01" />
+			<string key="concept:name" value="T06 Determine necessity of stop advice" />
+			<date key="time:timestamp" value="2010-11-02T11:45:03.277000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-717" />
+			<string key="org:resource" value="Resource01" />
+			<string key="concept:name" value="T10 Determine necessity to stop indication" />
+			<date key="time:timestamp" value="2010-11-02T11:46:01.076000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-715" />
+			<string key="org:resource" value="Resource19" />
+			<string key="concept:name" value="T02 Check confirmation of receipt" />
+			<date key="time:timestamp" value="2010-11-04T09:01:23.772000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-847" />
+			<string key="org:resource" value="Resource19" />
+			<string key="concept:name" value="T04 Determine confirmation of receipt" />
+			<date key="time:timestamp" value="2010-11-04T14:27:23.404000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 2" />
+			<string key="concept:instance" value="task-993" />
+			<string key="org:resource" value="Resource20" />
+			<string key="concept:name" value="T05 Print and send confirmation of receipt" />
+			<date key="time:timestamp" value="2010-11-11T11:52:39.426000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+	</trace>
+	<trace>
+		<date key="startdate" value="2010-10-07T22:00:00.020000+00:00" />
+		<string key="responsible" value="Resource01" />
+		<date key="enddate_planned" value="2010-12-19T23:00:00.010000+00:00" />
+		<string key="department" value="General" />
+		<float key="group" value="nan" />
+		<string key="concept:name" value="case-4071" />
+		<date key="deadline" value="2010-12-19T23:00:00+00:00" />
+		<string key="channel" value="Post" />
+		<date key="enddate" value="2010-12-03T13:17:45.760000+00:00" />
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-476" />
+			<string key="org:resource" value="Resource11" />
+			<string key="concept:name" value="Confirmation of receipt" />
+			<date key="time:timestamp" value="2010-11-08T08:58:52.315000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-1108" />
+			<string key="org:resource" value="Resource11" />
+			<string key="concept:name" value="T06 Determine necessity of stop advice" />
+			<date key="time:timestamp" value="2010-11-08T08:59:08.857000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-1109" />
+			<string key="org:resource" value="Resource11" />
+			<string key="concept:name" value="T10 Determine necessity to stop indication" />
+			<date key="time:timestamp" value="2010-11-08T08:59:43.904000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-1107" />
+			<string key="org:resource" value="Resource32" />
+			<string key="concept:name" value="T02 Check confirmation of receipt" />
+			<date key="time:timestamp" value="2010-11-25T14:51:46.498000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 3" />
+			<string key="concept:instance" value="task-2061" />
+			<string key="org:resource" value="Resource10" />
+			<string key="concept:name" value="T04 Determine confirmation of receipt" />
+			<date key="time:timestamp" value="2010-12-01T09:14:30.086000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 2" />
+			<string key="concept:instance" value="task-2511" />
+			<string key="org:resource" value="Resource07" />
+			<string key="concept:name" value="T05 Print and send confirmation of receipt" />
+			<date key="time:timestamp" value="2010-12-03T12:34:06.358000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+	</trace>
+	<trace>
+		<date key="startdate" value="2010-11-04T23:00:00.010000+00:00" />
+		<string key="responsible" value="Resource07" />
+		<date key="enddate_planned" value="2010-12-30T23:00:00.010000+00:00" />
+		<string key="department" value="General" />
+		<float key="group" value="nan" />
+		<string key="concept:name" value="case-4766" />
+		<date key="deadline" value="2010-12-30T23:00:00+00:00" />
+		<string key="channel" value="Post" />
+		<date key="enddate" value="2010-12-23T07:11:45.103000+00:00" />
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-4179" />
+			<string key="org:resource" value="Resource01" />
+			<string key="concept:name" value="Confirmation of receipt" />
+			<date key="time:timestamp" value="2010-12-15T07:24:10.397000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 4" />
+			<string key="concept:instance" value="task-4294" />
+			<string key="org:resource" value="Resource01" />
+			<string key="concept:name" value="T02 Check confirmation of receipt" />
+			<date key="time:timestamp" value="2010-12-15T07:24:27.187000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-4295" />
+			<string key="org:resource" value="Resource01" />
+			<string key="concept:name" value="T06 Determine necessity of stop advice" />
+			<date key="time:timestamp" value="2010-12-15T07:25:15.553000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-4297" />
+			<string key="org:resource" value="Resource01" />
+			<string key="concept:name" value="T10 Determine necessity to stop indication" />
+			<date key="time:timestamp" value="2010-12-15T07:26:22.885000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-4296" />
+			<string key="org:resource" value="Resource19" />
+			<string key="concept:name" value="T04 Determine confirmation of receipt" />
+			<date key="time:timestamp" value="2010-12-15T07:56:36.486000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 2" />
+			<string key="concept:instance" value="task-4333" />
+			<string key="org:resource" value="admin1" />
+			<string key="concept:name" value="T05 Print and send confirmation of receipt" />
+			<date key="time:timestamp" value="2010-12-15T09:21:26.537000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+	</trace>
+	<trace>
+		<date key="startdate" value="2010-11-24T23:00:00.010000+00:00" />
+		<string key="responsible" value="Resource07" />
+		<date key="enddate_planned" value="2011-01-19T23:00:00.010000+00:00" />
+		<string key="department" value="General" />
+		<float key="group" value="nan" />
+		<string key="concept:name" value="case-4780" />
+		<date key="deadline" value="2011-01-19T23:00:00+00:00" />
+		<string key="channel" value="Post" />
+		<date key="enddate" value="2011-01-13T08:39:30.383000+00:00" />
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-4272" />
+			<string key="org:resource" value="Resource10" />
+			<string key="concept:name" value="Confirmation of receipt" />
+			<date key="time:timestamp" value="2010-12-17T09:20:07.645000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 4" />
+			<string key="concept:instance" value="task-4781" />
+			<string key="org:resource" value="Resource10" />
+			<string key="concept:name" value="T02 Check confirmation of receipt" />
+			<date key="time:timestamp" value="2010-12-17T09:25:01.055000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 3" />
+			<string key="concept:instance" value="task-4807" />
+			<string key="org:resource" value="Resource10" />
+			<string key="concept:name" value="T04 Determine confirmation of receipt" />
+			<date key="time:timestamp" value="2010-12-17T09:30:47.275000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-4782" />
+			<string key="org:resource" value="Resource07" />
+			<string key="concept:name" value="T06 Determine necessity of stop advice" />
+			<date key="time:timestamp" value="2010-12-24T13:07:03.617000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-5663" />
+			<string key="org:resource" value="Resource07" />
+			<string key="concept:name" value="T10 Determine necessity to stop indication" />
+			<date key="time:timestamp" value="2010-12-24T13:13:09.438000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 2" />
+			<string key="concept:instance" value="task-4826" />
+			<string key="org:resource" value="Resource07" />
+			<string key="concept:name" value="T05 Print and send confirmation of receipt" />
+			<date key="time:timestamp" value="2011-01-06T09:49:38.437000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+	</trace>
+	<trace>
+		<date key="startdate" value="2010-11-29T23:00:00.010000+00:00" />
+		<string key="responsible" value="Resource34" />
+		<date key="enddate_planned" value="2011-01-24T23:00:00.010000+00:00" />
+		<string key="department" value="General" />
+		<float key="group" value="nan" />
+		<string key="concept:name" value="case-4806" />
+		<date key="deadline" value="2011-01-24T23:00:00+00:00" />
+		<string key="channel" value="Post" />
+		<date key="enddate" value="2011-01-07T11:27:29.250000+00:00" />
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-4636" />
+			<string key="org:resource" value="Resource10" />
+			<string key="concept:name" value="Confirmation of receipt" />
+			<date key="time:timestamp" value="2010-12-17T09:22:27.456000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 4" />
+			<string key="concept:instance" value="task-4794" />
+			<string key="org:resource" value="Resource10" />
+			<string key="concept:name" value="T02 Check confirmation of receipt" />
+			<date key="time:timestamp" value="2010-12-17T09:32:26.625000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 3" />
+			<string key="concept:instance" value="task-4831" />
+			<string key="org:resource" value="Resource10" />
+			<string key="concept:name" value="T04 Determine confirmation of receipt" />
+			<date key="time:timestamp" value="2010-12-17T09:35:20.827000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-4795" />
+			<string key="org:resource" value="Resource34" />
+			<string key="concept:name" value="T06 Determine necessity of stop advice" />
+			<date key="time:timestamp" value="2010-12-17T11:08:11.969000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-4888" />
+			<string key="org:resource" value="Resource34" />
+			<string key="concept:name" value="T10 Determine necessity to stop indication" />
+			<date key="time:timestamp" value="2010-12-17T11:12:08.687000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-4838" />
+			<string key="org:resource" value="admin1" />
+			<string key="concept:name" value="T05 Print and send confirmation of receipt" />
+			<date key="time:timestamp" value="2010-12-21T10:44:14.896000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+	</trace>
+	<trace>
+		<date key="startdate" value="2010-12-02T23:00:00.010000+00:00" />
+		<string key="responsible" value="Resource07" />
+		<date key="enddate_planned" value="2011-01-27T23:00:00.010000+00:00" />
+		<string key="department" value="General" />
+		<float key="group" value="nan" />
+		<string key="concept:name" value="case-4809" />
+		<date key="deadline" value="2011-01-27T23:00:00+00:00" />
+		<string key="channel" value="Post" />
+		<date key="enddate" value="2011-01-13T11:22:49.908000+00:00" />
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-4648" />
+			<string key="org:resource" value="Resource10" />
+			<string key="concept:name" value="Confirmation of receipt" />
+			<date key="time:timestamp" value="2010-12-17T09:22:44.741000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 4" />
+			<string key="concept:instance" value="task-4796" />
+			<string key="org:resource" value="Resource10" />
+			<string key="concept:name" value="T02 Check confirmation of receipt" />
+			<date key="time:timestamp" value="2010-12-17T09:32:51.677000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 3" />
+			<string key="concept:instance" value="task-4832" />
+			<string key="org:resource" value="Resource10" />
+			<string key="concept:name" value="T04 Determine confirmation of receipt" />
+			<date key="time:timestamp" value="2010-12-17T09:39:56.296000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-4797" />
+			<string key="org:resource" value="Resource07" />
+			<string key="concept:name" value="T06 Determine necessity of stop advice" />
+			<date key="time:timestamp" value="2010-12-24T14:52:37.727000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-5766" />
+			<string key="org:resource" value="Resource07" />
+			<string key="concept:name" value="T10 Determine necessity to stop indication" />
+			<date key="time:timestamp" value="2010-12-24T14:57:48.331000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 2" />
+			<string key="concept:instance" value="task-4850" />
+			<string key="org:resource" value="Resource07" />
+			<string key="concept:name" value="T05 Print and send confirmation of receipt" />
+			<date key="time:timestamp" value="2010-12-30T07:21:06.050000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+	</trace>
+	<trace>
+		<date key="startdate" value="2010-12-02T23:00:00.010000+00:00" />
+		<string key="responsible" value="Resource07" />
+		<date key="enddate_planned" value="2011-01-27T23:00:00.010000+00:00" />
+		<string key="department" value="General" />
+		<float key="group" value="nan" />
+		<string key="concept:name" value="case-4810" />
+		<date key="deadline" value="2011-01-27T23:00:00+00:00" />
+		<string key="channel" value="Post" />
+		<date key="enddate" value="2011-01-13T10:32:30.318000+00:00" />
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-4649" />
+			<string key="org:resource" value="Resource10" />
+			<string key="concept:name" value="Confirmation of receipt" />
+			<date key="time:timestamp" value="2010-12-17T09:23:06.388000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 4" />
+			<string key="concept:instance" value="task-4798" />
+			<string key="org:resource" value="Resource10" />
+			<string key="concept:name" value="T02 Check confirmation of receipt" />
+			<date key="time:timestamp" value="2010-12-17T09:30:06.351000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 3" />
+			<string key="concept:instance" value="task-4825" />
+			<string key="org:resource" value="Resource10" />
+			<string key="concept:name" value="T04 Determine confirmation of receipt" />
+			<date key="time:timestamp" value="2010-12-17T09:31:08.294000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-4799" />
+			<string key="org:resource" value="Resource07" />
+			<string key="concept:name" value="T06 Determine necessity of stop advice" />
+			<date key="time:timestamp" value="2010-12-24T15:02:51.272000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 2" />
+			<string key="concept:instance" value="task-4827" />
+			<string key="org:resource" value="Resource07" />
+			<string key="concept:name" value="T05 Print and send confirmation of receipt" />
+			<date key="time:timestamp" value="2010-12-30T07:28:53.203000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-5777" />
+			<string key="org:resource" value="Resource07" />
+			<string key="concept:name" value="T10 Determine necessity to stop indication" />
+			<date key="time:timestamp" value="2011-01-04T07:24:48.655000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+	</trace>
+	<trace>
+		<date key="startdate" value="2010-11-17T23:00:00.010000+00:00" />
+		<string key="responsible" value="Resource12" />
+		<date key="enddate_planned" value="2011-01-12T23:00:00.010000+00:00" />
+		<string key="department" value="General" />
+		<float key="group" value="nan" />
+		<string key="concept:name" value="case-4832" />
+		<date key="deadline" value="2011-01-12T23:00:00+00:00" />
+		<string key="channel" value="Post" />
+		<date key="enddate" value="2010-12-31T09:44:23.501000+00:00" />
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-4938" />
+			<string key="org:resource" value="Resource12" />
+			<string key="concept:name" value="Confirmation of receipt" />
+			<date key="time:timestamp" value="2010-12-20T10:15:59.433000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-5035" />
+			<string key="org:resource" value="Resource12" />
+			<string key="concept:name" value="T02 Check confirmation of receipt" />
+			<date key="time:timestamp" value="2010-12-20T10:58:52.029000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 3" />
+			<string key="concept:instance" value="task-5069" />
+			<string key="org:resource" value="Resource12" />
+			<string key="concept:name" value="T04 Determine confirmation of receipt" />
+			<date key="time:timestamp" value="2010-12-20T10:59:19.872000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-5070" />
+			<string key="org:resource" value="Resource12" />
+			<string key="concept:name" value="T05 Print and send confirmation of receipt" />
+			<date key="time:timestamp" value="2010-12-20T11:00:32.783000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-5036" />
+			<string key="org:resource" value="Resource12" />
+			<string key="concept:name" value="T06 Determine necessity of stop advice" />
+			<date key="time:timestamp" value="2010-12-20T11:07:19.758000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-5077" />
+			<string key="org:resource" value="Resource12" />
+			<string key="concept:name" value="T10 Determine necessity to stop indication" />
+			<date key="time:timestamp" value="2010-12-20T11:08:11.685000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+	</trace>
+	<trace>
+		<date key="startdate" value="2010-12-08T00:06:40.010000+00:00" />
+		<string key="responsible" value="Resource15" />
+		<date key="enddate_planned" value="2011-04-12T23:06:40.020000+00:00" />
+		<string key="department" value="General" />
+		<float key="group" value="nan" />
+		<string key="concept:name" value="case-4920" />
+		<date key="deadline" value="2011-04-12T23:06:40+00:00" />
+		<string key="channel" value="Post" />
+		<date key="enddate" value="2011-04-12T12:12:50.523000+00:00" />
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-5402" />
+			<string key="org:resource" value="Resource15" />
+			<string key="concept:name" value="Confirmation of receipt" />
+			<date key="time:timestamp" value="2011-01-12T13:45:57.475000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 4" />
+			<string key="concept:instance" value="task-7937" />
+			<string key="org:resource" value="Resource10" />
+			<string key="concept:name" value="T02 Check confirmation of receipt" />
+			<date key="time:timestamp" value="2011-01-13T10:15:12.572000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 3" />
+			<string key="concept:instance" value="task-8087" />
+			<string key="org:resource" value="Resource10" />
+			<string key="concept:name" value="T04 Determine confirmation of receipt" />
+			<date key="time:timestamp" value="2011-01-13T10:15:33.108000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 2" />
+			<string key="concept:instance" value="task-8088" />
+			<string key="org:resource" value="admin1" />
+			<string key="concept:name" value="T05 Print and send confirmation of receipt" />
+			<date key="time:timestamp" value="2011-01-18T08:40:48.568000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-7938" />
+			<string key="org:resource" value="Resource15" />
+			<string key="concept:name" value="T06 Determine necessity of stop advice" />
+			<date key="time:timestamp" value="2011-01-24T07:59:58.170000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-9278" />
+			<string key="org:resource" value="Resource15" />
+			<string key="concept:name" value="T10 Determine necessity to stop indication" />
+			<date key="time:timestamp" value="2011-01-24T08:00:21.103000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+	</trace>
+	<trace>
+		<date key="startdate" value="2010-12-15T23:00:00.010000+00:00" />
+		<string key="responsible" value="Resource02" />
+		<date key="enddate_planned" value="2011-02-09T23:00:00.010000+00:00" />
+		<string key="department" value="General" />
+		<float key="group" value="nan" />
+		<string key="concept:name" value="case-4922" />
+		<date key="deadline" value="2011-02-09T23:00:00+00:00" />
+		<string key="channel" value="Post" />
+		<date key="enddate" value="2011-02-11T10:36:29.855000+00:00" />
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-5410" />
+			<string key="org:resource" value="Resource02" />
+			<string key="concept:name" value="Confirmation of receipt" />
+			<date key="time:timestamp" value="2011-01-17T10:08:48.046000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-8559" />
+			<string key="org:resource" value="Resource02" />
+			<string key="concept:name" value="T02 Check confirmation of receipt" />
+			<date key="time:timestamp" value="2011-01-17T10:09:50.532000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 3" />
+			<string key="concept:instance" value="task-8561" />
+			<string key="org:resource" value="Resource10" />
+			<string key="concept:name" value="T04 Determine confirmation of receipt" />
+			<date key="time:timestamp" value="2011-01-17T10:58:20.624000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-8560" />
+			<string key="org:resource" value="Resource02" />
+			<string key="concept:name" value="T06 Determine necessity of stop advice" />
+			<date key="time:timestamp" value="2011-01-18T07:41:58.518000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-8703" />
+			<string key="org:resource" value="Resource02" />
+			<string key="concept:name" value="T10 Determine necessity to stop indication" />
+			<date key="time:timestamp" value="2011-01-18T07:42:16.927000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 2" />
+			<string key="concept:instance" value="task-8585" />
+			<string key="org:resource" value="admin1" />
+			<string key="concept:name" value="T05 Print and send confirmation of receipt" />
+			<date key="time:timestamp" value="2011-01-18T09:12:55.742000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+	</trace>
+	<trace>
+		<date key="startdate" value="2010-12-15T23:00:00.010000+00:00" />
+		<string key="responsible" value="Resource02" />
+		<date key="enddate_planned" value="2011-02-09T23:00:00.010000+00:00" />
+		<string key="department" value="General" />
+		<float key="group" value="nan" />
+		<string key="concept:name" value="case-4923" />
+		<date key="deadline" value="2011-02-09T23:00:00+00:00" />
+		<string key="channel" value="Post" />
+		<date key="enddate" value="2011-02-11T10:28:04.497000+00:00" />
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-5411" />
+			<string key="org:resource" value="Resource02" />
+			<string key="concept:name" value="Confirmation of receipt" />
+			<date key="time:timestamp" value="2011-01-17T10:50:08.510000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-8573" />
+			<string key="org:resource" value="Resource02" />
+			<string key="concept:name" value="T02 Check confirmation of receipt" />
+			<date key="time:timestamp" value="2011-01-17T10:50:56.307000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 3" />
+			<string key="concept:instance" value="task-8575" />
+			<string key="org:resource" value="Resource10" />
+			<string key="concept:name" value="T04 Determine confirmation of receipt" />
+			<date key="time:timestamp" value="2011-01-17T11:08:19.897000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-8574" />
+			<string key="org:resource" value="Resource02" />
+			<string key="concept:name" value="T06 Determine necessity of stop advice" />
+			<date key="time:timestamp" value="2011-01-18T08:48:46.250000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-8735" />
+			<string key="org:resource" value="Resource02" />
+			<string key="concept:name" value="T07-1 Draft intern advice aspect 1" />
+			<date key="time:timestamp" value="2011-01-18T08:49:33.297000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-8736" />
+			<string key="org:resource" value="Resource02" />
+			<string key="concept:name" value="T06 Determine necessity of stop advice" />
+			<date key="time:timestamp" value="2011-01-18T08:49:51.532000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-8737" />
+			<string key="org:resource" value="Resource02" />
+			<string key="concept:name" value="T10 Determine necessity to stop indication" />
+			<date key="time:timestamp" value="2011-01-18T08:50:05.744000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 2" />
+			<string key="concept:instance" value="task-8594" />
+			<string key="org:resource" value="admin1" />
+			<string key="concept:name" value="T05 Print and send confirmation of receipt" />
+			<date key="time:timestamp" value="2011-01-18T09:09:36.866000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+	</trace>
+	<trace>
+		<date key="startdate" value="2010-12-05T23:00:00.010000+00:00" />
+		<string key="responsible" value="Resource17" />
+		<date key="enddate_planned" value="2011-01-30T23:00:00.010000+00:00" />
+		<string key="department" value="General" />
+		<float key="group" value="nan" />
+		<string key="concept:name" value="case-4954" />
+		<date key="deadline" value="2011-01-30T23:00:00+00:00" />
+		<string key="channel" value="Post" />
+		<date key="enddate" value="2011-02-01T19:59:36.460000+00:00" />
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-5719" />
+			<string key="org:resource" value="Resource17" />
+			<string key="concept:name" value="Confirmation of receipt" />
+			<date key="time:timestamp" value="2011-01-07T14:54:09.192000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-7327" />
+			<string key="org:resource" value="Resource17" />
+			<string key="concept:name" value="T02 Check confirmation of receipt" />
+			<date key="time:timestamp" value="2011-01-07T14:54:38.491000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-7328" />
+			<string key="org:resource" value="Resource17" />
+			<string key="concept:name" value="T06 Determine necessity of stop advice" />
+			<date key="time:timestamp" value="2011-01-07T14:54:55.831000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-7330" />
+			<string key="org:resource" value="Resource17" />
+			<string key="concept:name" value="T10 Determine necessity to stop indication" />
+			<date key="time:timestamp" value="2011-01-07T14:55:12.717000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 3" />
+			<string key="concept:instance" value="task-7329" />
+			<string key="org:resource" value="Resource10" />
+			<string key="concept:name" value="T04 Determine confirmation of receipt" />
+			<date key="time:timestamp" value="2011-01-07T15:22:30.887000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 2" />
+			<string key="concept:instance" value="task-7342" />
+			<string key="org:resource" value="admin1" />
+			<string key="concept:name" value="T05 Print and send confirmation of receipt" />
+			<date key="time:timestamp" value="2011-01-11T10:41:24.562000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+	</trace>
+	<trace>
+		<date key="startdate" value="2010-12-06T00:06:40.010000+00:00" />
+		<string key="responsible" value="Resource08" />
+		<date key="enddate_planned" value="2011-02-14T00:06:40.010000+00:00" />
+		<string key="department" value="General" />
+		<float key="group" value="nan" />
+		<string key="concept:name" value="case-4955" />
+		<date key="deadline" value="2011-02-14T00:06:40+00:00" />
+		<string key="channel" value="Post" />
+		<date key="enddate" value="2011-02-11T07:39:09.903000+00:00" />
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-5730" />
+			<string key="org:resource" value="Resource08" />
+			<string key="concept:name" value="Confirmation of receipt" />
+			<date key="time:timestamp" value="2010-12-30T12:45:37.206000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-6358" />
+			<string key="org:resource" value="Resource08" />
+			<string key="concept:name" value="T02 Check confirmation of receipt" />
+			<date key="time:timestamp" value="2010-12-30T12:46:11.494000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 3" />
+			<string key="concept:instance" value="task-6360" />
+			<string key="org:resource" value="Resource10" />
+			<string key="concept:name" value="T04 Determine confirmation of receipt" />
+			<date key="time:timestamp" value="2010-12-31T08:18:14.969000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 2" />
+			<string key="concept:instance" value="task-6391" />
+			<string key="org:resource" value="admin1" />
+			<string key="concept:name" value="T05 Print and send confirmation of receipt" />
+			<date key="time:timestamp" value="2010-12-31T10:42:36.327000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-6359" />
+			<string key="org:resource" value="Resource08" />
+			<string key="concept:name" value="T06 Determine necessity of stop advice" />
+			<date key="time:timestamp" value="2011-01-10T14:17:56.354000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-7469" />
+			<string key="org:resource" value="Resource08" />
+			<string key="concept:name" value="T10 Determine necessity to stop indication" />
+			<date key="time:timestamp" value="2011-01-10T14:40:01.059000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+	</trace>
+	<trace>
+		<date key="startdate" value="2010-12-12T23:00:00.010000+00:00" />
+		<string key="responsible" value="Resource11" />
+		<date key="enddate_planned" value="2011-02-06T23:00:00.010000+00:00" />
+		<string key="department" value="General" />
+		<float key="group" value="nan" />
+		<string key="concept:name" value="case-4976" />
+		<date key="deadline" value="2011-02-06T23:00:00+00:00" />
+		<string key="channel" value="Post" />
+		<date key="enddate" value="2011-02-03T11:17:25.080000+00:00" />
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-5847" />
+			<string key="org:resource" value="Resource11" />
+			<string key="concept:name" value="Confirmation of receipt" />
+			<date key="time:timestamp" value="2010-12-28T07:58:59.254000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-5972" />
+			<string key="org:resource" value="Resource11" />
+			<string key="concept:name" value="T06 Determine necessity of stop advice" />
+			<date key="time:timestamp" value="2010-12-28T08:01:15.042000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-5975" />
+			<string key="org:resource" value="Resource11" />
+			<string key="concept:name" value="T10 Determine necessity to stop indication" />
+			<date key="time:timestamp" value="2010-12-28T08:01:33.415000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 4" />
+			<string key="concept:instance" value="task-5971" />
+			<string key="org:resource" value="Resource10" />
+			<string key="concept:name" value="T02 Check confirmation of receipt" />
+			<date key="time:timestamp" value="2010-12-28T11:25:05.826000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 3" />
+			<string key="concept:instance" value="task-6044" />
+			<string key="org:resource" value="Resource10" />
+			<string key="concept:name" value="T04 Determine confirmation of receipt" />
+			<date key="time:timestamp" value="2010-12-28T11:25:19.053000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-6045" />
+			<string key="org:resource" value="Resource11" />
+			<string key="concept:name" value="T05 Print and send confirmation of receipt" />
+			<date key="time:timestamp" value="2010-12-29T10:02:58.354000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+	</trace>
+	<trace>
+		<date key="startdate" value="2010-12-20T00:06:40.010000+00:00" />
+		<string key="responsible" value="Resource17" />
+		<date key="enddate_planned" value="2011-02-22T00:06:40.010000+00:00" />
+		<string key="department" value="General" />
+		<float key="group" value="nan" />
+		<string key="concept:name" value="case-4998" />
+		<date key="deadline" value="2011-02-22T00:06:40+00:00" />
+		<string key="channel" value="Post" />
+		<date key="enddate" value="2011-02-24T12:44:43.546000+00:00" />
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-5999" />
+			<string key="org:resource" value="Resource17" />
+			<string key="concept:name" value="Confirmation of receipt" />
+			<date key="time:timestamp" value="2011-01-10T14:25:48.168000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 4" />
+			<string key="concept:instance" value="task-7472" />
+			<string key="org:resource" value="Resource17" />
+			<string key="concept:name" value="T02 Check confirmation of receipt" />
+			<date key="time:timestamp" value="2011-01-10T14:26:01.053000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-7473" />
+			<string key="org:resource" value="Resource17" />
+			<string key="concept:name" value="T06 Determine necessity of stop advice" />
+			<date key="time:timestamp" value="2011-01-10T14:26:18.630000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-7475" />
+			<string key="org:resource" value="Resource17" />
+			<string key="concept:name" value="T10 Determine necessity to stop indication" />
+			<date key="time:timestamp" value="2011-01-10T14:26:34.907000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 3" />
+			<string key="concept:instance" value="task-7474" />
+			<string key="org:resource" value="Resource10" />
+			<string key="concept:name" value="T04 Determine confirmation of receipt" />
+			<date key="time:timestamp" value="2011-01-10T14:42:28.937000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 2" />
+			<string key="concept:instance" value="task-7498" />
+			<string key="org:resource" value="admin1" />
+			<string key="concept:name" value="T05 Print and send confirmation of receipt" />
+			<date key="time:timestamp" value="2011-01-11T12:21:00.919000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+	</trace>
+	<trace>
+		<date key="startdate" value="2010-12-20T00:06:40.010000+00:00" />
+		<string key="responsible" value="Resource07" />
+		<date key="enddate_planned" value="2011-02-14T00:06:40.010000+00:00" />
+		<string key="department" value="General" />
+		<float key="group" value="nan" />
+		<string key="concept:name" value="case-4999" />
+		<date key="deadline" value="2011-02-14T00:06:40+00:00" />
+		<string key="channel" value="Post" />
+		<date key="enddate" value="2011-01-27T09:50:30.276000+00:00" />
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-6005" />
+			<string key="org:resource" value="Resource07" />
+			<string key="concept:name" value="Confirmation of receipt" />
+			<date key="time:timestamp" value="2010-12-30T10:06:21.508000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-6305" />
+			<string key="org:resource" value="Resource07" />
+			<string key="concept:name" value="T06 Determine necessity of stop advice" />
+			<date key="time:timestamp" value="2010-12-30T10:08:05.623000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-6304" />
+			<string key="org:resource" value="Resource19" />
+			<string key="concept:name" value="T02 Check confirmation of receipt" />
+			<date key="time:timestamp" value="2010-12-30T10:10:03.881000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-6306" />
+			<string key="org:resource" value="Resource07" />
+			<string key="concept:name" value="T10 Determine necessity to stop indication" />
+			<date key="time:timestamp" value="2010-12-30T10:20:02.359000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-6309" />
+			<string key="org:resource" value="Resource19" />
+			<string key="concept:name" value="T04 Determine confirmation of receipt" />
+			<date key="time:timestamp" value="2010-12-30T10:22:30.793000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 2" />
+			<string key="concept:instance" value="task-6321" />
+			<string key="org:resource" value="Resource07" />
+			<string key="concept:name" value="T05 Print and send confirmation of receipt" />
+			<date key="time:timestamp" value="2011-01-03T15:30:26.236000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+	</trace>
+	<trace>
+		<date key="startdate" value="2010-12-22T23:00:00.010000+00:00" />
+		<string key="responsible" value="Resource18" />
+		<date key="enddate_planned" value="2011-02-16T23:00:00.010000+00:00" />
+		<string key="department" value="General" />
+		<float key="group" value="nan" />
+		<string key="concept:name" value="case-5115" />
+		<date key="deadline" value="2011-02-16T23:00:00+00:00" />
+		<string key="channel" value="Post" />
+		<date key="enddate" value="2011-02-24T12:42:20.236000+00:00" />
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-6684" />
+			<string key="org:resource" value="Resource18" />
+			<string key="concept:name" value="Confirmation of receipt" />
+			<date key="time:timestamp" value="2011-01-06T09:16:58.972000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-6961" />
+			<string key="org:resource" value="Resource18" />
+			<string key="concept:name" value="T02 Check confirmation of receipt" />
+			<date key="time:timestamp" value="2011-01-11T10:14:52.864000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 3" />
+			<string key="concept:instance" value="task-7623" />
+			<string key="org:resource" value="Resource10" />
+			<string key="concept:name" value="T04 Determine confirmation of receipt" />
+			<date key="time:timestamp" value="2011-01-11T10:54:53.574000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 2" />
+			<string key="concept:instance" value="task-7660" />
+			<string key="org:resource" value="admin1" />
+			<string key="concept:name" value="T05 Print and send confirmation of receipt" />
+			<date key="time:timestamp" value="2011-01-11T13:07:34.908000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-6962" />
+			<string key="org:resource" value="Resource18" />
+			<string key="concept:name" value="T06 Determine necessity of stop advice" />
+			<date key="time:timestamp" value="2011-01-12T09:56:15.145000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-7865" />
+			<string key="org:resource" value="Resource18" />
+			<string key="concept:name" value="T10 Determine necessity to stop indication" />
+			<date key="time:timestamp" value="2011-01-12T09:56:29.555000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+	</trace>
+	<trace>
+		<date key="startdate" value="2010-12-22T23:00:00.010000+00:00" />
+		<string key="responsible" value="Resource07" />
+		<date key="enddate_planned" value="2011-02-16T23:00:00.010000+00:00" />
+		<string key="department" value="General" />
+		<float key="group" value="nan" />
+		<string key="concept:name" value="case-5116" />
+		<date key="deadline" value="2011-02-16T23:00:00+00:00" />
+		<string key="channel" value="Post" />
+		<date key="enddate" value="2011-01-26T07:24:35.551000+00:00" />
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-6701" />
+			<string key="org:resource" value="admin2" />
+			<string key="concept:name" value="Confirmation of receipt" />
+			<date key="time:timestamp" value="2011-01-26T07:24:39.677000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+	</trace>
+	<trace>
+		<date key="startdate" value="2010-12-21T23:00:00.010000+00:00" />
+		<string key="responsible" value="Resource02" />
+		<date key="enddate_planned" value="2011-02-15T23:00:00.010000+00:00" />
+		<string key="department" value="General" />
+		<float key="group" value="nan" />
+		<string key="concept:name" value="case-5120" />
+		<date key="deadline" value="2011-02-15T23:00:00+00:00" />
+		<string key="channel" value="Post" />
+		<date key="enddate" value="2011-02-08T09:13:36.786000+00:00" />
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-6723" />
+			<string key="org:resource" value="Resource02" />
+			<string key="concept:name" value="Confirmation of receipt" />
+			<date key="time:timestamp" value="2011-01-14T14:36:32.573000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-8444" />
+			<string key="org:resource" value="Resource24" />
+			<string key="concept:name" value="T02 Check confirmation of receipt" />
+			<date key="time:timestamp" value="2011-01-17T11:38:13.316000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 3" />
+			<string key="concept:instance" value="task-8603" />
+			<string key="org:resource" value="Resource10" />
+			<string key="concept:name" value="T04 Determine confirmation of receipt" />
+			<date key="time:timestamp" value="2011-01-19T13:54:45.337000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 2" />
+			<string key="concept:instance" value="task-8965" />
+			<string key="org:resource" value="admin1" />
+			<string key="concept:name" value="T05 Print and send confirmation of receipt" />
+			<date key="time:timestamp" value="2011-01-24T10:20:09.442000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-8445" />
+			<string key="org:resource" value="Resource02" />
+			<string key="concept:name" value="T06 Determine necessity of stop advice" />
+			<date key="time:timestamp" value="2011-01-25T15:55:54.784000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-9541" />
+			<string key="org:resource" value="Resource02" />
+			<string key="concept:name" value="T10 Determine necessity to stop indication" />
+			<date key="time:timestamp" value="2011-01-25T15:56:12.975000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+	</trace>
+	<trace>
+		<date key="startdate" value="2010-12-27T00:06:40.010000+00:00" />
+		<string key="responsible" value="Resource09" />
+		<date key="enddate_planned" value="2011-02-21T00:06:40.010000+00:00" />
+		<string key="department" value="General" />
+		<float key="group" value="nan" />
+		<string key="concept:name" value="case-5122" />
+		<date key="deadline" value="2011-02-21T00:06:40+00:00" />
+		<string key="channel" value="Post" />
+		<date key="enddate" value="2011-02-08T13:04:03.360000+00:00" />
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-6729" />
+			<string key="org:resource" value="admin2" />
+			<string key="concept:name" value="Confirmation of receipt" />
+			<date key="time:timestamp" value="2011-02-08T13:04:04.616000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+	</trace>
+	<trace>
+		<date key="startdate" value="2010-12-26T23:00:00.010000+00:00" />
+		<string key="responsible" value="Resource09" />
+		<date key="enddate_planned" value="2011-02-20T23:00:00.010000+00:00" />
+		<string key="department" value="General" />
+		<float key="group" value="nan" />
+		<string key="concept:name" value="case-5132" />
+		<date key="deadline" value="2011-02-20T23:00:00+00:00" />
+		<string key="channel" value="Post" />
+		<date key="enddate" value="2011-02-08T12:54:54.571000+00:00" />
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-6770" />
+			<string key="org:resource" value="admin2" />
+			<string key="concept:name" value="Confirmation of receipt" />
+			<date key="time:timestamp" value="2011-02-08T12:54:55.354000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+	</trace>
+	<trace>
+		<date key="startdate" value="2010-12-27T23:00:00.010000+00:00" />
+		<string key="responsible" value="Resource08" />
+		<date key="enddate_planned" value="2011-02-21T23:00:00.010000+00:00" />
+		<string key="department" value="General" />
+		<float key="group" value="nan" />
+		<string key="concept:name" value="case-5133" />
+		<date key="deadline" value="2011-02-21T23:00:00+00:00" />
+		<string key="channel" value="Post" />
+		<date key="enddate" value="2011-02-18T13:46:47.461000+00:00" />
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-6774" />
+			<string key="org:resource" value="Resource08" />
+			<string key="concept:name" value="Confirmation of receipt" />
+			<date key="time:timestamp" value="2011-01-18T07:12:04.353000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 4" />
+			<string key="concept:instance" value="task-8697" />
+			<string key="org:resource" value="Resource08" />
+			<string key="concept:name" value="T02 Check confirmation of receipt" />
+			<date key="time:timestamp" value="2011-01-18T07:12:37.316000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-8699" />
+			<string key="org:resource" value="Resource08" />
+			<string key="concept:name" value="T04 Determine confirmation of receipt" />
+			<date key="time:timestamp" value="2011-01-18T14:29:10.307000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 2" />
+			<string key="concept:instance" value="task-8880" />
+			<string key="org:resource" value="admin1" />
+			<string key="concept:name" value="T05 Print and send confirmation of receipt" />
+			<date key="time:timestamp" value="2011-01-24T09:51:31.787000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-8698" />
+			<string key="org:resource" value="Resource08" />
+			<string key="concept:name" value="T06 Determine necessity of stop advice" />
+			<date key="time:timestamp" value="2011-01-31T12:26:10.607000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-10200" />
+			<string key="org:resource" value="Resource08" />
+			<string key="concept:name" value="T10 Determine necessity to stop indication" />
+			<date key="time:timestamp" value="2011-01-31T12:26:27.235000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+	</trace>
+	<trace>
+		<date key="startdate" value="2010-12-30T00:06:40.010000+00:00" />
+		<string key="responsible" value="Resource15" />
+		<date key="enddate_planned" value="2011-02-24T00:06:40.010000+00:00" />
+		<string key="department" value="General" />
+		<float key="group" value="nan" />
+		<string key="concept:name" value="case-5146" />
+		<date key="deadline" value="2011-02-24T00:06:40+00:00" />
+		<string key="channel" value="Post" />
+		<date key="enddate" value="2011-03-09T08:14:56.415000+00:00" />
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-6868" />
+			<string key="org:resource" value="Resource15" />
+			<string key="concept:name" value="Confirmation of receipt" />
+			<date key="time:timestamp" value="2011-01-11T10:09:33.517000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-7617" />
+			<string key="org:resource" value="Resource15" />
+			<string key="concept:name" value="T06 Determine necessity of stop advice" />
+			<date key="time:timestamp" value="2011-01-11T10:12:37.268000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-7621" />
+			<string key="org:resource" value="Resource15" />
+			<string key="concept:name" value="T10 Determine necessity to stop indication" />
+			<date key="time:timestamp" value="2011-01-11T10:13:03.112000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 4" />
+			<string key="concept:instance" value="task-7616" />
+			<string key="org:resource" value="Resource10" />
+			<string key="concept:name" value="T02 Check confirmation of receipt" />
+			<date key="time:timestamp" value="2011-01-11T11:17:23.067000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 3" />
+			<string key="concept:instance" value="task-7668" />
+			<string key="org:resource" value="Resource10" />
+			<string key="concept:name" value="T04 Determine confirmation of receipt" />
+			<date key="time:timestamp" value="2011-01-11T11:17:54.812000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 2" />
+			<string key="concept:instance" value="task-7669" />
+			<string key="org:resource" value="admin1" />
+			<string key="concept:name" value="T05 Print and send confirmation of receipt" />
+			<date key="time:timestamp" value="2011-01-11T12:43:29.280000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+	</trace>
+	<trace>
+		<date key="startdate" value="2010-12-29T00:06:40.010000+00:00" />
+		<string key="responsible" value="Resource18" />
+		<date key="enddate_planned" value="2011-03-11T00:06:40.010000+00:00" />
+		<string key="department" value="General" />
+		<float key="group" value="nan" />
+		<string key="concept:name" value="case-5153" />
+		<date key="deadline" value="2011-03-16T00:06:40+00:00" />
+		<string key="channel" value="Post" />
+		<date key="enddate" value="2011-03-24T13:17:15.719000+00:00" />
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-6920" />
+			<string key="org:resource" value="Resource18" />
+			<string key="concept:name" value="Confirmation of receipt" />
+			<date key="time:timestamp" value="2011-01-06T12:10:53.097000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-7094" />
+			<string key="org:resource" value="Resource18" />
+			<string key="concept:name" value="T02 Check confirmation of receipt" />
+			<date key="time:timestamp" value="2011-01-11T10:21:22.692000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 3" />
+			<string key="concept:instance" value="task-7629" />
+			<string key="org:resource" value="Resource10" />
+			<string key="concept:name" value="T04 Determine confirmation of receipt" />
+			<date key="time:timestamp" value="2011-01-11T10:58:06.114000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 2" />
+			<string key="concept:instance" value="task-7661" />
+			<string key="org:resource" value="admin1" />
+			<string key="concept:name" value="T05 Print and send confirmation of receipt" />
+			<date key="time:timestamp" value="2011-01-11T13:05:18.828000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-7095" />
+			<string key="org:resource" value="Resource18" />
+			<string key="concept:name" value="T06 Determine necessity of stop advice" />
+			<date key="time:timestamp" value="2011-01-11T13:35:26.111000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-7743" />
+			<string key="org:resource" value="Resource18" />
+			<string key="concept:name" value="T10 Determine necessity to stop indication" />
+			<date key="time:timestamp" value="2011-01-11T13:35:49.744000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+	</trace>
+	<trace>
+		<date key="startdate" value="2010-12-29T00:06:40.010000+00:00" />
+		<string key="responsible" value="Resource18" />
+		<date key="enddate_planned" value="2011-03-11T00:06:40.010000+00:00" />
+		<string key="department" value="General" />
+		<float key="group" value="nan" />
+		<string key="concept:name" value="case-5155" />
+		<date key="deadline" value="2011-03-16T00:06:40+00:00" />
+		<string key="channel" value="Post" />
+		<date key="enddate" value="2011-03-17T14:47:34.137000+00:00" />
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-6929" />
+			<string key="org:resource" value="Resource18" />
+			<string key="concept:name" value="Confirmation of receipt" />
+			<date key="time:timestamp" value="2011-01-06T12:17:33.109000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-7096" />
+			<string key="org:resource" value="Resource18" />
+			<string key="concept:name" value="T02 Check confirmation of receipt" />
+			<date key="time:timestamp" value="2011-01-11T10:22:44.910000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 3" />
+			<string key="concept:instance" value="task-7630" />
+			<string key="org:resource" value="Resource10" />
+			<string key="concept:name" value="T04 Determine confirmation of receipt" />
+			<date key="time:timestamp" value="2011-01-11T11:02:42.852000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 2" />
+			<string key="concept:instance" value="task-7664" />
+			<string key="org:resource" value="admin1" />
+			<string key="concept:name" value="T05 Print and send confirmation of receipt" />
+			<date key="time:timestamp" value="2011-01-11T12:49:46.226000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-7097" />
+			<string key="org:resource" value="Resource18" />
+			<string key="concept:name" value="T06 Determine necessity of stop advice" />
+			<date key="time:timestamp" value="2011-01-11T13:46:52.367000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-7760" />
+			<string key="org:resource" value="Resource18" />
+			<string key="concept:name" value="T10 Determine necessity to stop indication" />
+			<date key="time:timestamp" value="2011-01-11T13:47:15.114000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+	</trace>
+	<trace>
+		<date key="startdate" value="2011-01-04T23:00:00.010000+00:00" />
+		<string key="responsible" value="Resource12" />
+		<date key="enddate_planned" value="2011-03-01T23:00:00.010000+00:00" />
+		<string key="department" value="General" />
+		<float key="group" value="nan" />
+		<string key="concept:name" value="case-5298" />
+		<date key="deadline" value="2011-03-01T23:00:00+00:00" />
+		<string key="channel" value="Post" />
+		<date key="enddate" value="2011-02-04T12:28:24.157000+00:00" />
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-8091" />
+			<string key="org:resource" value="Resource12" />
+			<string key="concept:name" value="Confirmation of receipt" />
+			<date key="time:timestamp" value="2011-01-14T07:06:51.863000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-8273" />
+			<string key="org:resource" value="Resource12" />
+			<string key="concept:name" value="T06 Determine necessity of stop advice" />
+			<date key="time:timestamp" value="2011-01-14T07:08:01.042000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-8274" />
+			<string key="org:resource" value="Resource12" />
+			<string key="concept:name" value="T10 Determine necessity to stop indication" />
+			<date key="time:timestamp" value="2011-01-14T07:08:26.001000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-8272" />
+			<string key="org:resource" value="Resource21" />
+			<string key="concept:name" value="T02 Check confirmation of receipt" />
+			<date key="time:timestamp" value="2011-02-04T12:09:08.172000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 3" />
+			<string key="concept:instance" value="task-10968" />
+			<string key="org:resource" value="Resource21" />
+			<string key="concept:name" value="T04 Determine confirmation of receipt" />
+			<date key="time:timestamp" value="2011-02-04T12:11:07.780000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 2" />
+			<string key="concept:instance" value="task-10969" />
+			<string key="org:resource" value="Resource21" />
+			<string key="concept:name" value="T05 Print and send confirmation of receipt" />
+			<date key="time:timestamp" value="2011-02-04T12:27:34.329000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+	</trace>
+	<trace>
+		<date key="startdate" value="2011-03-16T23:00:00.010000+00:00" />
+		<string key="responsible" value="Resource11" />
+		<date key="enddate_planned" value="2011-05-11T22:00:00.020000+00:00" />
+		<string key="department" value="General" />
+		<float key="group" value="nan" />
+		<string key="concept:name" value="case-6544" />
+		<date key="deadline" value="2011-05-11T22:00:00+00:00" />
+		<string key="channel" value="Post" />
+		<date key="enddate" value="2011-05-03T05:17:38.353000+00:00" />
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-16844" />
+			<string key="org:resource" value="Resource01" />
+			<string key="concept:name" value="Confirmation of receipt" />
+			<date key="time:timestamp" value="2011-03-24T12:30:23.768000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 4" />
+			<string key="concept:instance" value="task-17599" />
+			<string key="org:resource" value="Resource01" />
+			<string key="concept:name" value="T02 Check confirmation of receipt" />
+			<date key="time:timestamp" value="2011-03-24T12:30:47.152000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 3" />
+			<string key="concept:instance" value="task-17601" />
+			<string key="org:resource" value="Resource01" />
+			<string key="concept:name" value="T04 Determine confirmation of receipt" />
+			<date key="time:timestamp" value="2011-03-24T12:33:53.495000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 2" />
+			<string key="concept:instance" value="task-17602" />
+			<string key="org:resource" value="Resource01" />
+			<string key="concept:name" value="T05 Print and send confirmation of receipt" />
+			<date key="time:timestamp" value="2011-03-24T12:34:04.563000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-17600" />
+			<string key="org:resource" value="Resource01" />
+			<string key="concept:name" value="T06 Determine necessity of stop advice" />
+			<date key="time:timestamp" value="2011-04-14T09:22:45.588000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-20456" />
+			<string key="org:resource" value="Resource01" />
+			<string key="concept:name" value="T10 Determine necessity to stop indication" />
+			<date key="time:timestamp" value="2011-04-14T09:23:15.448000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+	</trace>
+	<trace>
+		<date key="startdate" value="2011-03-02T00:06:40.010000+00:00" />
+		<string key="responsible" value="Resource06" />
+		<date key="enddate_planned" value="2011-05-17T23:06:40.020000+00:00" />
+		<string key="department" value="General" />
+		<float key="group" value="nan" />
+		<string key="concept:name" value="case-6631" />
+		<date key="deadline" value="2011-05-17T23:06:40+00:00" />
+		<string key="channel" value="Post" />
+		<date key="enddate" value="2011-05-16T12:11:42.356000+00:00" />
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-17362" />
+			<string key="org:resource" value="Resource06" />
+			<string key="concept:name" value="Confirmation of receipt" />
+			<date key="time:timestamp" value="2011-03-28T13:11:07.890000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 4" />
+			<string key="concept:instance" value="task-18092" />
+			<string key="org:resource" value="Resource06" />
+			<string key="concept:name" value="T02 Check confirmation of receipt" />
+			<date key="time:timestamp" value="2011-03-28T13:11:24.133000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-18093" />
+			<string key="org:resource" value="Resource06" />
+			<string key="concept:name" value="T06 Determine necessity of stop advice" />
+			<date key="time:timestamp" value="2011-03-28T13:40:39.470000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-18133" />
+			<string key="org:resource" value="Resource06" />
+			<string key="concept:name" value="T10 Determine necessity to stop indication" />
+			<date key="time:timestamp" value="2011-03-28T13:40:53.816000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 3" />
+			<string key="concept:instance" value="task-18094" />
+			<string key="org:resource" value="Resource10" />
+			<string key="concept:name" value="T04 Determine confirmation of receipt" />
+			<date key="time:timestamp" value="2011-03-30T08:29:33.636000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 2" />
+			<string key="concept:instance" value="task-18399" />
+			<string key="org:resource" value="admin1" />
+			<string key="concept:name" value="T05 Print and send confirmation of receipt" />
+			<date key="time:timestamp" value="2011-03-31T07:18:05.229000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+	</trace>
+	<trace>
+		<date key="startdate" value="2011-03-01T23:00:00.010000+00:00" />
+		<string key="responsible" value="Resource17" />
+		<date key="enddate_planned" value="2011-04-26T22:00:00.020000+00:00" />
+		<string key="department" value="General" />
+		<float key="group" value="nan" />
+		<string key="concept:name" value="case-6644" />
+		<date key="deadline" value="2011-04-26T22:00:00+00:00" />
+		<string key="channel" value="Post" />
+		<date key="enddate" value="2011-04-03T22:00:00.020000+00:00" />
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-17476" />
+			<string key="org:resource" value="Resource17" />
+			<string key="concept:name" value="Confirmation of receipt" />
+			<date key="time:timestamp" value="2011-04-01T07:58:07.735000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-18787" />
+			<string key="org:resource" value="Resource17" />
+			<string key="concept:name" value="T02 Check confirmation of receipt" />
+			<date key="time:timestamp" value="2011-04-01T07:59:34.059000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-18793" />
+			<string key="org:resource" value="Resource10" />
+			<string key="concept:name" value="T04 Determine confirmation of receipt" />
+			<date key="time:timestamp" value="2011-04-01T08:00:50.028000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-18788" />
+			<string key="org:resource" value="Resource17" />
+			<string key="concept:name" value="T06 Determine necessity of stop advice" />
+			<date key="time:timestamp" value="2011-04-04T12:18:57.120000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-18964" />
+			<string key="org:resource" value="Resource17" />
+			<string key="concept:name" value="T10 Determine necessity to stop indication" />
+			<date key="time:timestamp" value="2011-04-04T12:19:19.931000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 2" />
+			<string key="concept:instance" value="task-18794" />
+			<string key="org:resource" value="admin1" />
+			<string key="concept:name" value="T05 Print and send confirmation of receipt" />
+			<date key="time:timestamp" value="2011-04-06T13:13:41.894000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-18965" />
+			<string key="org:resource" value="admin2" />
+			<string key="concept:name" value="T11 Create document X request unlicensed" />
+			<date key="time:timestamp" value="2011-04-21T08:15:37.535000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+	</trace>
+	<trace>
+		<date key="startdate" value="2011-03-01T23:00:00.010000+00:00" />
+		<string key="responsible" value="Resource11" />
+		<date key="enddate_planned" value="2011-04-26T22:00:00.020000+00:00" />
+		<string key="department" value="General" />
+		<float key="group" value="nan" />
+		<string key="concept:name" value="case-6645" />
+		<date key="deadline" value="2011-04-26T22:00:00+00:00" />
+		<string key="channel" value="Post" />
+		<date key="enddate" value="2011-04-26T13:11:59.286000+00:00" />
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-17514" />
+			<string key="org:resource" value="Resource11" />
+			<string key="concept:name" value="Confirmation of receipt" />
+			<date key="time:timestamp" value="2011-03-28T12:13:54.187000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-18071" />
+			<string key="org:resource" value="Resource11" />
+			<string key="concept:name" value="T06 Determine necessity of stop advice" />
+			<date key="time:timestamp" value="2011-03-28T12:14:38.609000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-18072" />
+			<string key="org:resource" value="Resource11" />
+			<string key="concept:name" value="T10 Determine necessity to stop indication" />
+			<date key="time:timestamp" value="2011-03-28T12:15:05.202000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-18070" />
+			<string key="org:resource" value="Resource19" />
+			<string key="concept:name" value="T02 Check confirmation of receipt" />
+			<date key="time:timestamp" value="2011-03-31T06:37:26.575000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 3" />
+			<string key="concept:instance" value="task-18559" />
+			<string key="org:resource" value="Resource10" />
+			<string key="concept:name" value="T04 Determine confirmation of receipt" />
+			<date key="time:timestamp" value="2011-03-31T13:20:45.078000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 2" />
+			<string key="concept:instance" value="task-18716" />
+			<string key="org:resource" value="admin1" />
+			<string key="concept:name" value="T05 Print and send confirmation of receipt" />
+			<date key="time:timestamp" value="2011-04-06T12:06:51.934000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+	</trace>
+	<trace>
+		<date key="startdate" value="2011-03-06T23:00:00.010000+00:00" />
+		<string key="responsible" value="Resource02" />
+		<date key="enddate_planned" value="2011-05-01T22:00:00.020000+00:00" />
+		<string key="department" value="General" />
+		<float key="group" value="nan" />
+		<string key="concept:name" value="case-6646" />
+		<date key="deadline" value="2011-05-01T22:00:00+00:00" />
+		<string key="channel" value="Post" />
+		<date key="enddate" value="2011-05-02T12:11:47.699000+00:00" />
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-17520" />
+			<string key="org:resource" value="Resource02" />
+			<string key="concept:name" value="Confirmation of receipt" />
+			<date key="time:timestamp" value="2011-03-29T08:48:24.971000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 4" />
+			<string key="concept:instance" value="task-18206" />
+			<string key="org:resource" value="Resource02" />
+			<string key="concept:name" value="T02 Check confirmation of receipt" />
+			<date key="time:timestamp" value="2011-03-29T08:48:39.665000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 3" />
+			<string key="concept:instance" value="task-18208" />
+			<string key="org:resource" value="Resource02" />
+			<string key="concept:name" value="T04 Determine confirmation of receipt" />
+			<date key="time:timestamp" value="2011-03-29T08:48:53.630000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 2" />
+			<string key="concept:instance" value="task-18209" />
+			<string key="org:resource" value="Resource02" />
+			<string key="concept:name" value="T05 Print and send confirmation of receipt" />
+			<date key="time:timestamp" value="2011-03-29T08:49:09.034000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-18207" />
+			<string key="org:resource" value="Resource02" />
+			<string key="concept:name" value="T06 Determine necessity of stop advice" />
+			<date key="time:timestamp" value="2011-03-29T10:18:21.237000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-18254" />
+			<string key="org:resource" value="Resource02" />
+			<string key="concept:name" value="T10 Determine necessity to stop indication" />
+			<date key="time:timestamp" value="2011-03-29T10:23:43.362000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+	</trace>
+	<trace>
+		<date key="startdate" value="2011-03-06T23:00:00.010000+00:00" />
+		<string key="responsible" value="Resource02" />
+		<date key="enddate_planned" value="2011-05-01T22:00:00.020000+00:00" />
+		<string key="department" value="General" />
+		<float key="group" value="nan" />
+		<string key="concept:name" value="case-6648" />
+		<date key="deadline" value="2011-05-01T22:00:00+00:00" />
+		<string key="channel" value="Post" />
+		<date key="enddate" value="2011-05-02T12:19:56.484000+00:00" />
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-17568" />
+			<string key="org:resource" value="Resource02" />
+			<string key="concept:name" value="Confirmation of receipt" />
+			<date key="time:timestamp" value="2011-03-29T09:19:26.058000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 4" />
+			<string key="concept:instance" value="task-18214" />
+			<string key="org:resource" value="Resource02" />
+			<string key="concept:name" value="T02 Check confirmation of receipt" />
+			<date key="time:timestamp" value="2011-03-29T09:45:37.188000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 3" />
+			<string key="concept:instance" value="task-18234" />
+			<string key="org:resource" value="Resource02" />
+			<string key="concept:name" value="T04 Determine confirmation of receipt" />
+			<date key="time:timestamp" value="2011-03-29T09:45:49.119000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 2" />
+			<string key="concept:instance" value="task-18235" />
+			<string key="org:resource" value="Resource02" />
+			<string key="concept:name" value="T05 Print and send confirmation of receipt" />
+			<date key="time:timestamp" value="2011-03-29T09:46:00.654000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-18215" />
+			<string key="org:resource" value="Resource02" />
+			<string key="concept:name" value="T06 Determine necessity of stop advice" />
+			<date key="time:timestamp" value="2011-03-29T09:46:21.883000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-18236" />
+			<string key="org:resource" value="Resource02" />
+			<string key="concept:name" value="T10 Determine necessity to stop indication" />
+			<date key="time:timestamp" value="2011-03-29T09:46:40.975000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+	</trace>
+	<trace>
+		<date key="startdate" value="2011-03-07T23:00:00.010000+00:00" />
+		<string key="responsible" value="Resource11" />
+		<date key="enddate_planned" value="2011-05-02T22:00:00.020000+00:00" />
+		<string key="department" value="General" />
+		<float key="group" value="nan" />
+		<string key="concept:name" value="case-6649" />
+		<date key="deadline" value="2011-05-02T22:00:00+00:00" />
+		<string key="channel" value="Post" />
+		<date key="enddate" value="2011-05-19T13:31:20.458000+00:00" />
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-17580" />
+			<string key="org:resource" value="Resource11" />
+			<string key="concept:name" value="Confirmation of receipt" />
+			<date key="time:timestamp" value="2011-03-28T12:57:22.374000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-18087" />
+			<string key="org:resource" value="Resource32" />
+			<string key="concept:name" value="T02 Check confirmation of receipt" />
+			<date key="time:timestamp" value="2011-03-31T13:02:37.843000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-18695" />
+			<string key="org:resource" value="Resource19" />
+			<string key="concept:name" value="T04 Determine confirmation of receipt" />
+			<date key="time:timestamp" value="2011-03-31T13:46:16.205000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 2" />
+			<string key="concept:instance" value="task-18728" />
+			<string key="org:resource" value="admin1" />
+			<string key="concept:name" value="T05 Print and send confirmation of receipt" />
+			<date key="time:timestamp" value="2011-04-06T12:30:46.310000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-18088" />
+			<string key="org:resource" value="Resource11" />
+			<string key="concept:name" value="T06 Determine necessity of stop advice" />
+			<date key="time:timestamp" value="2011-05-12T12:58:44.794000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-24761" />
+			<string key="org:resource" value="Resource11" />
+			<string key="concept:name" value="T10 Determine necessity to stop indication" />
+			<date key="time:timestamp" value="2011-05-12T13:00:55.063000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+	</trace>
+	<trace>
+		<date key="startdate" value="2011-03-09T23:00:00.010000+00:00" />
+		<string key="responsible" value="Resource06" />
+		<date key="enddate_planned" value="2011-05-04T22:00:00.020000+00:00" />
+		<string key="department" value="General" />
+		<float key="group" value="nan" />
+		<string key="concept:name" value="case-6650" />
+		<date key="deadline" value="2011-05-04T22:00:00+00:00" />
+		<string key="channel" value="Post" />
+		<date key="enddate" value="2011-05-03T09:50:19.323000+00:00" />
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-17607" />
+			<string key="org:resource" value="Resource06" />
+			<string key="concept:name" value="Confirmation of receipt" />
+			<date key="time:timestamp" value="2011-04-12T08:20:59.394000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 4" />
+			<string key="concept:instance" value="task-19964" />
+			<string key="org:resource" value="Resource06" />
+			<string key="concept:name" value="T02 Check confirmation of receipt" />
+			<date key="time:timestamp" value="2011-04-12T08:21:19.864000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 3" />
+			<string key="concept:instance" value="task-19966" />
+			<string key="org:resource" value="Resource06" />
+			<string key="concept:name" value="T04 Determine confirmation of receipt" />
+			<date key="time:timestamp" value="2011-04-12T08:21:32.123000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 2" />
+			<string key="concept:instance" value="task-19967" />
+			<string key="org:resource" value="Resource06" />
+			<string key="concept:name" value="T05 Print and send confirmation of receipt" />
+			<date key="time:timestamp" value="2011-04-12T08:21:44.216000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-19965" />
+			<string key="org:resource" value="Resource06" />
+			<string key="concept:name" value="T06 Determine necessity of stop advice" />
+			<date key="time:timestamp" value="2011-04-12T08:21:56.804000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-19968" />
+			<string key="org:resource" value="Resource06" />
+			<string key="concept:name" value="T10 Determine necessity to stop indication" />
+			<date key="time:timestamp" value="2011-04-12T08:22:29.313000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+	</trace>
+	<trace>
+		<date key="startdate" value="2011-03-10T23:00:00.010000+00:00" />
+		<string key="responsible" value="Resource06" />
+		<date key="enddate_planned" value="2011-05-05T22:00:00.020000+00:00" />
+		<string key="department" value="General" />
+		<float key="group" value="nan" />
+		<string key="concept:name" value="case-6653" />
+		<date key="deadline" value="2011-05-05T22:00:00+00:00" />
+		<string key="channel" value="Post" />
+		<date key="enddate" value="2011-04-29T09:29:43.730000+00:00" />
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-17660" />
+			<string key="org:resource" value="Resource06" />
+			<string key="concept:name" value="Confirmation of receipt" />
+			<date key="time:timestamp" value="2011-03-29T08:11:42.068000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 4" />
+			<string key="concept:instance" value="task-18181" />
+			<string key="org:resource" value="Resource06" />
+			<string key="concept:name" value="T02 Check confirmation of receipt" />
+			<date key="time:timestamp" value="2011-03-29T08:11:56.752000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-18182" />
+			<string key="org:resource" value="Resource06" />
+			<string key="concept:name" value="T06 Determine necessity of stop advice" />
+			<date key="time:timestamp" value="2011-03-29T08:12:14.032000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-18185" />
+			<string key="org:resource" value="Resource06" />
+			<string key="concept:name" value="T10 Determine necessity to stop indication" />
+			<date key="time:timestamp" value="2011-03-29T08:12:29.919000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 3" />
+			<string key="concept:instance" value="task-18184" />
+			<string key="org:resource" value="Resource10" />
+			<string key="concept:name" value="T04 Determine confirmation of receipt" />
+			<date key="time:timestamp" value="2011-03-30T08:37:24.914000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 2" />
+			<string key="concept:instance" value="task-18402" />
+			<string key="org:resource" value="admin1" />
+			<string key="concept:name" value="T05 Print and send confirmation of receipt" />
+			<date key="time:timestamp" value="2011-03-31T06:47:54.232000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+	</trace>
+	<trace>
+		<date key="startdate" value="2011-03-10T23:00:00.010000+00:00" />
+		<string key="responsible" value="Resource11" />
+		<date key="enddate_planned" value="2011-05-05T22:00:00.020000+00:00" />
+		<string key="department" value="General" />
+		<float key="group" value="nan" />
+		<string key="concept:name" value="case-6654" />
+		<date key="deadline" value="2011-05-05T22:00:00+00:00" />
+		<string key="channel" value="Post" />
+		<date key="enddate" value="2011-05-02T07:54:01.913000+00:00" />
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-17712" />
+			<string key="org:resource" value="Resource11" />
+			<string key="concept:name" value="Confirmation of receipt" />
+			<date key="time:timestamp" value="2011-03-29T05:44:33.058000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-18158" />
+			<string key="org:resource" value="Resource19" />
+			<string key="concept:name" value="T02 Check confirmation of receipt" />
+			<date key="time:timestamp" value="2011-03-31T06:51:03.267000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 3" />
+			<string key="concept:instance" value="task-18572" />
+			<string key="org:resource" value="Resource19" />
+			<string key="concept:name" value="T04 Determine confirmation of receipt" />
+			<date key="time:timestamp" value="2011-03-31T06:51:16.749000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-18573" />
+			<string key="org:resource" value="Resource01" />
+			<string key="concept:name" value="T05 Print and send confirmation of receipt" />
+			<date key="time:timestamp" value="2011-04-14T07:30:44.475000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-18159" />
+			<string key="org:resource" value="Resource01" />
+			<string key="concept:name" value="T06 Determine necessity of stop advice" />
+			<date key="time:timestamp" value="2011-04-14T07:30:58.759000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-20367" />
+			<string key="org:resource" value="Resource01" />
+			<string key="concept:name" value="T10 Determine necessity to stop indication" />
+			<date key="time:timestamp" value="2011-04-14T07:34:36.926000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+	</trace>
+	<trace>
+		<date key="startdate" value="2011-03-25T00:06:40.010000+00:00" />
+		<string key="responsible" value="Resource15" />
+		<date key="enddate_planned" value="2011-05-29T23:06:40.020000+00:00" />
+		<string key="department" value="General" />
+		<float key="group" value="nan" />
+		<string key="concept:name" value="case-6662" />
+		<date key="deadline" value="2011-05-29T23:06:40+00:00" />
+		<string key="channel" value="Post" />
+		<date key="enddate" value="2011-05-27T11:03:53.522000+00:00" />
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-17778" />
+			<string key="org:resource" value="Resource15" />
+			<string key="concept:name" value="Confirmation of receipt" />
+			<date key="time:timestamp" value="2011-03-29T08:12:33.993000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 4" />
+			<string key="concept:instance" value="task-18187" />
+			<string key="org:resource" value="Resource15" />
+			<string key="concept:name" value="T02 Check confirmation of receipt" />
+			<date key="time:timestamp" value="2011-03-29T08:13:22.020000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 3" />
+			<string key="concept:instance" value="task-18191" />
+			<string key="org:resource" value="Resource15" />
+			<string key="concept:name" value="T04 Determine confirmation of receipt" />
+			<date key="time:timestamp" value="2011-03-29T08:13:40.066000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-18188" />
+			<string key="org:resource" value="Resource15" />
+			<string key="concept:name" value="T06 Determine necessity of stop advice" />
+			<date key="time:timestamp" value="2011-03-29T08:22:25.572000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-18198" />
+			<string key="org:resource" value="Resource15" />
+			<string key="concept:name" value="T10 Determine necessity to stop indication" />
+			<date key="time:timestamp" value="2011-03-29T08:29:44.221000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 2" />
+			<string key="concept:instance" value="task-18192" />
+			<string key="org:resource" value="admin1" />
+			<string key="concept:name" value="T05 Print and send confirmation of receipt" />
+			<date key="time:timestamp" value="2011-03-29T13:56:57.431000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+	</trace>
+	<trace>
+		<date key="startdate" value="2011-03-09T23:00:00.010000+00:00" />
+		<string key="responsible" value="Resource11" />
+		<date key="enddate_planned" value="2011-05-04T22:00:00.020000+00:00" />
+		<string key="department" value="General" />
+		<float key="group" value="nan" />
+		<string key="concept:name" value="case-6665" />
+		<date key="deadline" value="2011-05-04T22:00:00+00:00" />
+		<string key="channel" value="Post" />
+		<date key="enddate" value="2011-05-02T07:35:12.891000+00:00" />
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-17793" />
+			<string key="org:resource" value="Resource11" />
+			<string key="concept:name" value="Confirmation of receipt" />
+			<date key="time:timestamp" value="2011-03-29T05:20:06.180000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-18156" />
+			<string key="org:resource" value="Resource19" />
+			<string key="concept:name" value="T02 Check confirmation of receipt" />
+			<date key="time:timestamp" value="2011-03-31T06:49:06.478000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 3" />
+			<string key="concept:instance" value="task-18569" />
+			<string key="org:resource" value="Resource19" />
+			<string key="concept:name" value="T04 Determine confirmation of receipt" />
+			<date key="time:timestamp" value="2011-03-31T06:49:20.888000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 2" />
+			<string key="concept:instance" value="task-18570" />
+			<string key="org:resource" value="admin1" />
+			<string key="concept:name" value="T05 Print and send confirmation of receipt" />
+			<date key="time:timestamp" value="2011-03-31T07:21:45.393000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-18157" />
+			<string key="org:resource" value="Resource01" />
+			<string key="concept:name" value="T06 Determine necessity of stop advice" />
+			<date key="time:timestamp" value="2011-04-14T07:46:10.761000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-20383" />
+			<string key="org:resource" value="Resource01" />
+			<string key="concept:name" value="T10 Determine necessity to stop indication" />
+			<date key="time:timestamp" value="2011-04-14T07:47:40.478000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+	</trace>
+	<trace>
+		<date key="startdate" value="2011-03-15T23:00:00.010000+00:00" />
+		<string key="responsible" value="Resource11" />
+		<date key="enddate_planned" value="2011-05-10T22:00:00.020000+00:00" />
+		<string key="department" value="General" />
+		<float key="group" value="nan" />
+		<string key="concept:name" value="case-6667" />
+		<date key="deadline" value="2011-05-10T22:00:00+00:00" />
+		<string key="channel" value="Post" />
+		<date key="enddate" value="2011-05-02T13:30:05.555000+00:00" />
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-17803" />
+			<string key="org:resource" value="Resource11" />
+			<string key="concept:name" value="Confirmation of receipt" />
+			<date key="time:timestamp" value="2011-03-29T06:34:24.689000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-18162" />
+			<string key="org:resource" value="Resource19" />
+			<string key="concept:name" value="T02 Check confirmation of receipt" />
+			<date key="time:timestamp" value="2011-03-31T06:53:26.864000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 3" />
+			<string key="concept:instance" value="task-18575" />
+			<string key="org:resource" value="Resource19" />
+			<string key="concept:name" value="T04 Determine confirmation of receipt" />
+			<date key="time:timestamp" value="2011-03-31T06:54:32.497000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-18576" />
+			<string key="org:resource" value="Resource01" />
+			<string key="concept:name" value="T05 Print and send confirmation of receipt" />
+			<date key="time:timestamp" value="2011-04-14T08:58:15.963000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-18163" />
+			<string key="org:resource" value="Resource01" />
+			<string key="concept:name" value="T06 Determine necessity of stop advice" />
+			<date key="time:timestamp" value="2011-04-14T08:58:26.111000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-20437" />
+			<string key="org:resource" value="Resource01" />
+			<string key="concept:name" value="T10 Determine necessity to stop indication" />
+			<date key="time:timestamp" value="2011-04-14T09:11:56.344000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+	</trace>
+	<trace>
+		<date key="startdate" value="2011-03-16T00:06:40.010000+00:00" />
+		<string key="responsible" value="Resource04" />
+		<date key="enddate_planned" value="2011-06-21T23:06:40.020000+00:00" />
+		<string key="department" value="General" />
+		<float key="group" value="nan" />
+		<string key="concept:name" value="case-6668" />
+		<date key="deadline" value="2011-06-21T23:06:40+00:00" />
+		<string key="channel" value="Post" />
+		<date key="enddate" value="2011-06-01T08:43:32.531000+00:00" />
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-17819" />
+			<string key="org:resource" value="Resource04" />
+			<string key="concept:name" value="Confirmation of receipt" />
+			<date key="time:timestamp" value="2011-04-01T07:19:25.794000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 4" />
+			<string key="concept:instance" value="task-18763" />
+			<string key="org:resource" value="Resource04" />
+			<string key="concept:name" value="T02 Check confirmation of receipt" />
+			<date key="time:timestamp" value="2011-04-01T07:19:41.913000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-18764" />
+			<string key="org:resource" value="Resource04" />
+			<string key="concept:name" value="T06 Determine necessity of stop advice" />
+			<date key="time:timestamp" value="2011-04-01T07:20:07.958000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-18766" />
+			<string key="org:resource" value="Resource04" />
+			<string key="concept:name" value="T10 Determine necessity to stop indication" />
+			<date key="time:timestamp" value="2011-04-01T07:20:27.801000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 3" />
+			<string key="concept:instance" value="task-18765" />
+			<string key="org:resource" value="Resource10" />
+			<string key="concept:name" value="T04 Determine confirmation of receipt" />
+			<date key="time:timestamp" value="2011-04-01T07:41:17.414000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 2" />
+			<string key="concept:instance" value="task-18779" />
+			<string key="org:resource" value="admin1" />
+			<string key="concept:name" value="T05 Print and send confirmation of receipt" />
+			<date key="time:timestamp" value="2011-04-06T13:11:49.127000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+	</trace>
+	<trace>
+		<date key="startdate" value="2011-03-21T23:00:00.010000+00:00" />
+		<string key="responsible" value="Resource09" />
+		<date key="enddate_planned" value="2011-05-16T22:00:00.020000+00:00" />
+		<string key="department" value="General" />
+		<float key="group" value="nan" />
+		<string key="concept:name" value="case-6671" />
+		<date key="deadline" value="2011-05-16T22:00:00+00:00" />
+		<string key="channel" value="Post" />
+		<date key="enddate" value="2011-07-26T12:14:27.386000+00:00" />
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-17842" />
+			<string key="org:resource" value="Resource09" />
+			<string key="concept:name" value="Confirmation of receipt" />
+			<date key="time:timestamp" value="2011-07-11T10:24:17.317000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 4" />
+			<string key="concept:instance" value="task-31579" />
+			<string key="org:resource" value="Resource09" />
+			<string key="concept:name" value="T02 Check confirmation of receipt" />
+			<date key="time:timestamp" value="2011-07-11T10:24:42.991000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 3" />
+			<string key="concept:instance" value="task-31581" />
+			<string key="org:resource" value="Resource09" />
+			<string key="concept:name" value="T04 Determine confirmation of receipt" />
+			<date key="time:timestamp" value="2011-07-11T10:25:09.516000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 2" />
+			<string key="concept:instance" value="task-31582" />
+			<string key="org:resource" value="Resource09" />
+			<string key="concept:name" value="T05 Print and send confirmation of receipt" />
+			<date key="time:timestamp" value="2011-07-11T10:25:31.803000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-31580" />
+			<string key="org:resource" value="Resource09" />
+			<string key="concept:name" value="T06 Determine necessity of stop advice" />
+			<date key="time:timestamp" value="2011-07-11T10:25:56.513000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-31583" />
+			<string key="org:resource" value="Resource09" />
+			<string key="concept:name" value="T10 Determine necessity to stop indication" />
+			<date key="time:timestamp" value="2011-07-11T10:26:30.092000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+	</trace>
+	<trace>
+		<date key="startdate" value="2011-03-06T23:00:00.010000+00:00" />
+		<string key="responsible" value="Resource22" />
+		<date key="enddate_planned" value="2011-05-01T22:00:00.020000+00:00" />
+		<string key="department" value="General" />
+		<float key="group" value="nan" />
+		<string key="concept:name" value="case-6672" />
+		<date key="deadline" value="2011-05-01T22:00:00+00:00" />
+		<string key="channel" value="Post" />
+		<date key="enddate" value="2011-05-11T13:19:21.594000+00:00" />
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-17862" />
+			<string key="org:resource" value="Resource22" />
+			<string key="concept:name" value="Confirmation of receipt" />
+			<date key="time:timestamp" value="2011-03-31T13:46:08.599000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-18726" />
+			<string key="org:resource" value="Resource22" />
+			<string key="concept:name" value="T02 Check confirmation of receipt" />
+			<date key="time:timestamp" value="2011-03-31T13:47:53.750000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-18727" />
+			<string key="org:resource" value="Resource22" />
+			<string key="concept:name" value="T06 Determine necessity of stop advice" />
+			<date key="time:timestamp" value="2011-03-31T13:49:45.086000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-18731" />
+			<string key="org:resource" value="Resource22" />
+			<string key="concept:name" value="T10 Determine necessity to stop indication" />
+			<date key="time:timestamp" value="2011-03-31T13:50:06.604000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-18730" />
+			<string key="org:resource" value="Resource22" />
+			<string key="concept:name" value="T04 Determine confirmation of receipt" />
+			<date key="time:timestamp" value="2011-04-06T12:34:52.128000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 2" />
+			<string key="concept:instance" value="task-19347" />
+			<string key="org:resource" value="admin1" />
+			<string key="concept:name" value="T05 Print and send confirmation of receipt" />
+			<date key="time:timestamp" value="2011-04-06T12:48:34.988000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+	</trace>
+	<trace>
+		<date key="startdate" value="2011-03-13T23:00:00.010000+00:00" />
+		<string key="responsible" value="Resource11" />
+		<date key="enddate_planned" value="2011-05-08T22:00:00.020000+00:00" />
+		<string key="department" value="General" />
+		<float key="group" value="nan" />
+		<string key="concept:name" value="case-6848" />
+		<date key="deadline" value="2011-05-08T22:00:00+00:00" />
+		<string key="channel" value="Post" />
+		<date key="enddate" value="2011-05-20T12:23:58.983000+00:00" />
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-18969" />
+			<string key="org:resource" value="Resource01" />
+			<string key="concept:name" value="Confirmation of receipt" />
+			<date key="time:timestamp" value="2011-04-14T08:23:52.791000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 4" />
+			<string key="concept:instance" value="task-20407" />
+			<string key="org:resource" value="Resource01" />
+			<string key="concept:name" value="T02 Check confirmation of receipt" />
+			<date key="time:timestamp" value="2011-04-14T08:24:12.580000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 3" />
+			<string key="concept:instance" value="task-20409" />
+			<string key="org:resource" value="Resource01" />
+			<string key="concept:name" value="T04 Determine confirmation of receipt" />
+			<date key="time:timestamp" value="2011-04-14T08:24:24.463000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 2" />
+			<string key="concept:instance" value="task-20410" />
+			<string key="org:resource" value="Resource01" />
+			<string key="concept:name" value="T05 Print and send confirmation of receipt" />
+			<date key="time:timestamp" value="2011-04-14T08:24:36.556000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-20408" />
+			<string key="org:resource" value="Resource01" />
+			<string key="concept:name" value="T06 Determine necessity of stop advice" />
+			<date key="time:timestamp" value="2011-04-14T08:24:47.705000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-20411" />
+			<string key="org:resource" value="Resource01" />
+			<string key="concept:name" value="T10 Determine necessity to stop indication" />
+			<date key="time:timestamp" value="2011-04-14T08:25:03.190000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+	</trace>
+	<trace>
+		<date key="startdate" value="2011-04-18T22:00:00.020000+00:00" />
+		<string key="responsible" value="Resource09" />
+		<date key="enddate_planned" value="2011-06-13T22:00:00.020000+00:00" />
+		<string key="department" value="General" />
+		<float key="group" value="nan" />
+		<string key="concept:name" value="case-7362" />
+		<date key="deadline" value="2011-06-13T22:00:00+00:00" />
+		<string key="channel" value="Post" />
+		<date key="enddate" value="2011-08-03T08:41:37.121000+00:00" />
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-23665" />
+			<string key="org:resource" value="Resource09" />
+			<string key="concept:name" value="Confirmation of receipt" />
+			<date key="time:timestamp" value="2011-06-08T12:08:44.629000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-28343" />
+			<string key="org:resource" value="Resource09" />
+			<string key="concept:name" value="T06 Determine necessity of stop advice" />
+			<date key="time:timestamp" value="2011-06-08T12:09:11.946000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 4" />
+			<string key="concept:instance" value="task-28342" />
+			<string key="org:resource" value="Resource09" />
+			<string key="concept:name" value="T02 Check confirmation of receipt" />
+			<date key="time:timestamp" value="2011-06-08T12:09:29.570000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 3" />
+			<string key="concept:instance" value="task-28345" />
+			<string key="org:resource" value="Resource09" />
+			<string key="concept:name" value="T04 Determine confirmation of receipt" />
+			<date key="time:timestamp" value="2011-06-08T12:09:48.020000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 2" />
+			<string key="concept:instance" value="task-28346" />
+			<string key="org:resource" value="Resource09" />
+			<string key="concept:name" value="T05 Print and send confirmation of receipt" />
+			<date key="time:timestamp" value="2011-06-08T12:10:06.215000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-28344" />
+			<string key="org:resource" value="Resource09" />
+			<string key="concept:name" value="T10 Determine necessity to stop indication" />
+			<date key="time:timestamp" value="2011-06-08T12:10:29.567000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+	</trace>
+	<trace>
+		<date key="startdate" value="2011-04-19T22:00:00.020000+00:00" />
+		<string key="responsible" value="Resource12" />
+		<date key="enddate_planned" value="2011-06-14T22:00:00.020000+00:00" />
+		<string key="department" value="General" />
+		<float key="group" value="nan" />
+		<string key="concept:name" value="case-7363" />
+		<date key="deadline" value="2011-06-14T22:00:00+00:00" />
+		<string key="channel" value="Post" />
+		<date key="enddate" value="2011-05-31T06:36:31.861000+00:00" />
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-23675" />
+			<string key="org:resource" value="Resource12" />
+			<string key="concept:name" value="Confirmation of receipt" />
+			<date key="time:timestamp" value="2011-05-17T10:38:44.749000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 4" />
+			<string key="concept:instance" value="task-25272" />
+			<string key="org:resource" value="Resource12" />
+			<string key="concept:name" value="T02 Check confirmation of receipt" />
+			<date key="time:timestamp" value="2011-05-17T10:40:16.987000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 3" />
+			<string key="concept:instance" value="task-25274" />
+			<string key="org:resource" value="Resource12" />
+			<string key="concept:name" value="T04 Determine confirmation of receipt" />
+			<date key="time:timestamp" value="2011-05-17T10:40:40.293000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-25275" />
+			<string key="org:resource" value="Resource12" />
+			<string key="concept:name" value="T05 Print and send confirmation of receipt" />
+			<date key="time:timestamp" value="2011-05-26T12:10:03.991000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-25273" />
+			<string key="org:resource" value="Resource12" />
+			<string key="concept:name" value="T06 Determine necessity of stop advice" />
+			<date key="time:timestamp" value="2011-05-26T12:15:02.840000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-26506" />
+			<string key="org:resource" value="Resource12" />
+			<string key="concept:name" value="T10 Determine necessity to stop indication" />
+			<date key="time:timestamp" value="2011-05-26T12:15:27.393000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+	</trace>
+	<trace>
+		<date key="startdate" value="2011-04-24T23:06:40.020000+00:00" />
+		<string key="responsible" value="Resource18" />
+		<date key="enddate_planned" value="2011-06-19T23:06:40.020000+00:00" />
+		<string key="department" value="General" />
+		<float key="group" value="nan" />
+		<string key="concept:name" value="case-7425" />
+		<date key="deadline" value="2011-06-19T23:06:40+00:00" />
+		<string key="channel" value="Post" />
+		<date key="enddate" value="2011-07-15T09:12:45.695000+00:00" />
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-23997" />
+			<string key="org:resource" value="Resource18" />
+			<string key="concept:name" value="Confirmation of receipt" />
+			<date key="time:timestamp" value="2011-06-17T12:28:42.453000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 4" />
+			<string key="concept:instance" value="task-28995" />
+			<string key="org:resource" value="Resource18" />
+			<string key="concept:name" value="T02 Check confirmation of receipt" />
+			<date key="time:timestamp" value="2011-06-17T12:31:43.842000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-28996" />
+			<string key="org:resource" value="Resource18" />
+			<string key="concept:name" value="T06 Determine necessity of stop advice" />
+			<date key="time:timestamp" value="2011-06-17T12:32:02.649000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-29000" />
+			<string key="org:resource" value="Resource18" />
+			<string key="concept:name" value="T10 Determine necessity to stop indication" />
+			<date key="time:timestamp" value="2011-06-17T12:32:31.221000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 3" />
+			<string key="concept:instance" value="task-28999" />
+			<string key="org:resource" value="Resource18" />
+			<string key="concept:name" value="T04 Determine confirmation of receipt" />
+			<date key="time:timestamp" value="2011-06-17T12:32:48.654000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 2" />
+			<string key="concept:instance" value="task-29002" />
+			<string key="org:resource" value="Resource18" />
+			<string key="concept:name" value="T05 Print and send confirmation of receipt" />
+			<date key="time:timestamp" value="2011-06-17T12:33:05.734000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+	</trace>
+	<trace>
+		<date key="startdate" value="2011-04-24T22:00:00.020000+00:00" />
+		<string key="responsible" value="Resource18" />
+		<date key="enddate_planned" value="2011-06-19T22:00:00.020000+00:00" />
+		<string key="department" value="General" />
+		<float key="group" value="nan" />
+		<string key="concept:name" value="case-7426" />
+		<date key="deadline" value="2011-06-19T22:00:00+00:00" />
+		<string key="channel" value="Post" />
+		<date key="enddate" value="2011-07-20T08:35:05.430000+00:00" />
+		<event>
+			<string key="org:group" value="EMPTY" />
+			<string key="concept:instance" value="task-24032" />
+			<string key="org:resource" value="Resource18" />
+			<string key="concept:name" value="Confirmation of receipt" />
+			<date key="time:timestamp" value="2011-06-21T11:53:40.406000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 4" />
+			<string key="concept:instance" value="task-29320" />
+			<string key="org:resource" value="Resource18" />
+			<string key="concept:name" value="T02 Check confirmation of receipt" />
+			<date key="time:timestamp" value="2011-06-21T11:53:58.826000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 3" />
+			<string key="concept:instance" value="task-29322" />
+			<string key="org:resource" value="Resource18" />
+			<string key="concept:name" value="T04 Determine confirmation of receipt" />
+			<date key="time:timestamp" value="2011-06-21T11:54:23.025000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-29321" />
+			<string key="org:resource" value="Resource18" />
+			<string key="concept:name" value="T06 Determine necessity of stop advice" />
+			<date key="time:timestamp" value="2011-06-21T11:54:58.269000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 2" />
+			<string key="concept:instance" value="task-29323" />
+			<string key="org:resource" value="Resource18" />
+			<string key="concept:name" value="T05 Print and send confirmation of receipt" />
+			<date key="time:timestamp" value="2011-06-21T11:55:16.225000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+		<event>
+			<string key="org:group" value="Group 1" />
+			<string key="concept:instance" value="task-29324" />
+			<string key="org:resource" value="Resource18" />
+			<string key="concept:name" value="T10 Determine necessity to stop indication" />
+			<date key="time:timestamp" value="2011-06-21T11:55:38.695000+00:00" />
+			<string key="lifecycle:transition" value="complete" />
+		</event>
+	</trace>
+</log>
