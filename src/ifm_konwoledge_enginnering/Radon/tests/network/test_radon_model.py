@@ -55,3 +55,21 @@ def test_m3_and_m4_variables(dataset):
     assert m4.varying_slopes and "z" in {v.name for v in m4.model.free_RVs}
     assert {"a", "b"} <= {v.name for v in m4.model.deterministics}
     assert list(m4.model.coords["effect"]) == ["a", "beta"]
+
+
+def test_bym2_variables_and_all_counties(dataset):
+    from Radon.algorithms.graph import build_adjacency
+    from Radon.algorithms.spatial import icar_scaling_factor
+
+    train = build_model_data(dataset, dataset.train)
+    W = build_adjacency(dataset)
+    s = icar_scaling_factor(W)
+    names = lambda m: {v.name for v in m.model.free_RVs}
+    bym2 = RadonModel.build_bym2(train, W, s)
+    assert {"g0", "g1", "beta", "sigma_y", "sigma_b", "rho", "phi", "theta"} <= names(bym2)
+    assert {"a", "b"} <= {v.name for v in bym2.model.deterministics}
+    assert len(bym2.model.coords["county"]) == 87
+    icar = RadonModel.build_bym2(train, W, s, pure_icar=True)
+    assert "rho" not in names(icar) and "theta" not in names(icar) and icar.name == "ICAR"
+    plain = RadonModel.build_bym2(train, W, s, use_uranium=False)
+    assert "g1" not in names(plain) and plain.name == "BYM2 bez uranu"

@@ -76,3 +76,24 @@ def test_przyklad_matches_control_values_from_the_assignment():
     sigma = np.sqrt(np.sum((md.y - X @ coef) ** 2) / (len(md.y) - 2))
     assert abs(coef[0] - 1.3420) < 5e-4 and abs(coef[1] + 0.6901) < 5e-4
     assert abs(sigma - 0.8959) < 5e-4
+
+
+def test_przyklad_spatial_control_values_from_the_assignment():
+    from Radon.algorithms.graph import build_adjacency, is_connected, restrict
+    from Radon.algorithms.spatial import icar_scaling_factor, moran_permutation_test
+    from Radon.algorithms.summary import county_means
+
+    if not EXAMPLE_DIR.is_dir():
+        pytest.skip("brak katalogu przyklad/")
+    ds = load_dataset(EXAMPLE_DIR)
+    W = build_adjacency(ds)
+    assert is_connected(W) and abs(icar_scaling_factor(W) - 0.4309) < 5e-5
+    u = np.log([c.uranium for c in ds.counties])
+    r_u = moran_permutation_test(u, W, 999, np.random.default_rng(2026))
+    assert abs(r_u.i_obs - 0.7502) < 5e-4 and r_u.p_value == 0.001 and r_u.n == 87
+    means = {m.code: m.mean_y for m in county_means(ds)}  # 75 counties with training data
+    mask = np.array([c.code in means for c in ds.counties])
+    ybar = np.array([means[c.code] for c in ds.counties if c.code in means])
+    r_y = moran_permutation_test(ybar, restrict(W, mask), 999, np.random.default_rng(2026))
+    assert r_y.n == 75 and abs(r_y.i_obs - 0.3992) < 5e-4 and abs(r_y.expected + 0.0135) < 5e-4
+    assert r_y.p_value <= 0.002

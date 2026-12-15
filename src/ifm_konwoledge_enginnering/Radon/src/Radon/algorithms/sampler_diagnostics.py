@@ -54,3 +54,25 @@ def quick_diagnostics(fit: FitResult, var_names) -> dict:
         "min_ess_tail": float(np.nanmin(table[tail].to_numpy(dtype=float))),
         "seconds": fit.seconds,
     }
+
+def parameter_table(idata, var_names):
+    """Scalar parameters in one table: median, 89% interval (5.5%, 94.5%), ESS and R-hat.
+
+    Median and interval come from our own quantiles (the assignment asks for 89%, ArviZ's
+    default interval differs); ESS and R-hat come from ArviZ. Scalar variables only.
+    """
+    import pandas as pd
+
+    from Radon.algorithms.posterior_summary import interval89, posterior_array
+
+    diag = diagnostics_table(idata, var_names)
+    ess_bulk, ess_tail, r_hat = _column(diag, "ess_bulk"), _column(diag, "ess_tail"), _column(diag, "r_hat")
+    rows = {}
+    for name in var_names:
+        lo, med, hi = interval89(posterior_array(idata, name))
+        rows[name] = {
+            "mediana": float(med), "5,5%": float(lo), "94,5%": float(hi),
+            "ESS bulk": float(diag.loc[name, ess_bulk]), "ESS tail": float(diag.loc[name, ess_tail]),
+            "R-hat": float(diag.loc[name, r_hat]),
+        }
+    return pd.DataFrame(rows).T

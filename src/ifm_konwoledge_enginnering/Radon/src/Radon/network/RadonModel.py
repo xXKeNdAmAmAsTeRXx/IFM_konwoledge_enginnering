@@ -117,6 +117,46 @@ class RadonModel:
                       observed=data.y, dims="house")
         return cls("M4", model, data, priors, varying_slopes=True)
 
+    @classmethod
+    def build_bym2(
+        cls,
+        data: ModelData,
+        W: np.ndarray,
+        scale: float,
+        priors: PriorConfig = WEAK_PRIORS,
+        use_uranium: bool = True,
+        pure_icar: bool = False,
+    ) -> "RadonModel":
+        """Spatial county effect: a_j = g0 [+ g1 u_j] + b_j with b a BYM2 (or pure ICAR) effect.
+
+        BYM2: b = sigma_b * (sqrt(rho / s) * phi + sqrt(1 - rho) * theta), phi ~ ICAR(W),
+        theta ~ N(0, 1), s = ICAR scaling factor of the graph W, rho = share of spatial variance.
+        pure_icar=True fixes rho = 1: b = sigma_b * phi / sqrt(s). W must be connected and
+        cover ALL counties (also those without houses).
+        """
+        name = "ICAR" if pure_icar else ("BYM2" if use_uranium else "BYM2 bez uranu")
+        with pm.Model(coords=cls._coords(data)) as model:
+            g0 = pm.Normal("g0", priors.intercept_mean, priors.intercept_sd)
+            trend = g0
+            if use_uranium:
+                g1 = pm.Normal("g1", 0, priors.slope_sd)
+                trend = g0 + g1 * data.u
+            beta = pm.Normal("beta", 0, priors.beta_sd)
+            sigma_y = pm.HalfNormal("sigma_y", priors.sigma_y_sd)
+            sigma_b = pm.HalfNormal("sigma_b", priors.sigma_a_sd)
+            phi = pm.ICAR("phi", W=W, dims="county")  # sigma = 1: non-centered
+            if pure_icar:
+                b = sigma_b * phi / np.sqrt(scale)
+            else:
+                rho = pm.Beta("rho", priors.rho_alpha, priors.rho_beta)
+                theta = pm.Normal("theta", 0, 1, dims="county")
+                b = sigma_b * (pt.sqrt(rho / scale) * phi + pt.sqrt(1 - rho) * theta)
+            b = pm.Deterministic("b", b, dims="county")
+            a = pm.Deterministic("a", trend + b, dims="county")
+            pm.Normal("y", a[data.county_idx] + beta * data.floor, sigma_y,
+                      observed=data.y, dims="house")
+        return cls(name, model, data, priors)
+
     def sample_prior(self, draws: int = 1000, seed: int = 2026):
         """Prior predictive draws (group `prior` holds the parameters)."""
         with self.model:

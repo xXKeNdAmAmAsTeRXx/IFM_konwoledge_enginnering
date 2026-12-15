@@ -7,6 +7,7 @@ class PriorConfig:
 
     a (M0), mu_a (M2), gamma_0 (M3, M4) and every a_j of M1 ~ Normal(intercept_mean, intercept_sd);
     beta ~ Normal(0, beta_sd); sigma_a ~ HalfNormal(sigma_a_sd); sigma_y ~ HalfNormal(sigma_y_sd).
+    In BYM2 the county-effect scale sigma_b ~ HalfNormal(sigma_a_sd).
     """
 
     name: str
@@ -16,6 +17,8 @@ class PriorConfig:
     sigma_a_sd: float
     sigma_y_sd: float
     slope_sd: float = 1.0  # gamma_1 ~ Normal(0, slope_sd) in M3/M4 (uranium slope)
+    rho_alpha: float = 0.5  # BYM2: rho ~ Beta(rho_alpha, rho_beta), share of spatial variance
+    rho_beta: float = 0.5
 
 
 # Weakly informative: median geometric mean exp(1) = 2.7 pCi/L, 89% within about 0.5-13.5.
