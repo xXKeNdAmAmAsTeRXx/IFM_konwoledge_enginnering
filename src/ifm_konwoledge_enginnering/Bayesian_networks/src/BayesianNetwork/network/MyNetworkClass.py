@@ -112,9 +112,9 @@ class MyNetworkClass:
 
             if p == 0:
                 zeros_count += 1
-            else:
-                log.append(np.log(max(p, 1e-10)))
-                P_sum += p
+
+            log.append(np.log(max(p, 1e-10)))
+            P_sum += p
 
         return P_sum/len(log), sum(log) / len(log), zeros_count
 
