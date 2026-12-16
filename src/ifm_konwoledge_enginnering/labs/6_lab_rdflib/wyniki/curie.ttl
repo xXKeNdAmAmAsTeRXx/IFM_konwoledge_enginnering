@@ -1,0 +1,29 @@
+@prefix ex: <http://example.org/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+@prefix wdt: <http://www.wikidata.org/prop/direct/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+wd:Q7186 rdfs:label "Marie Curie"@en,
+        "Maria Skłodowska-Curie"@pl ;
+    ex:awarded [ a ex:AwardEvent ;
+            ex:prize wd:Q38104 ;
+            ex:sharedWith wd:Q37463,
+                wd:Q41269 ;
+            ex:year 1903 ] ;
+    wdt:P166 wd:Q38104,
+        wd:Q44585 ;
+    wdt:P19 wd:Q270 ;
+    wdt:P26 wd:Q37463 ;
+    wdt:P569 "1867-11-07"^^xsd:date .
+
+wd:Q270 rdfs:label "Warszawa"@pl ;
+    wdt:P17 wd:Q36 .
+
+wd:Q44585 wdt:P279 wd:Q7191 .
+
+wd:Q37463 rdfs:label "Pierre Curie"@en ;
+    wdt:P166 wd:Q38104 .
+
+wd:Q38104 wdt:P279 wd:Q7191 .
+
