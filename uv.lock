@@ -328,6 +328,26 @@ wheels = [
 ]
 
 [[package]]
+name = "edflib"
+version = "0.86.4"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "future" },
+    { name = "numpy" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/74/2b/5f775aab8a213e63068706d1abbd767399609779b6c0d0ef0e159be13a7a/edflib-0.86.4.tar.gz", hash = "sha256:f3f987466e2c3a427ccbee89b41cd64f8597885b8f8d96d67273fe4f70f00112", size = 346753, upload-time = "2024-12-16T22:55:14.061Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/41/84/45d3a5e2b40226268792c6acd585427b23f838b45aad87ebe97b59430e0d/edflib-0.86.4-cp313-cp313-macosx_10_13_x86_64.whl", hash = "sha256:97af00b6671ce7027725c56e6f8ba35f839f0b95259b3ff8b0ef95d31476bf35", size = 540569, upload-time = "2024-12-16T23:20:53.9Z" },
+    { url = "https://files.pythonhosted.org/packages/be/23/c0a9c041dfb925ad37ab25f5203be07c54f1522f3f624cc91d29f008863b/edflib-0.86.4-cp313-cp313-macosx_11_0_arm64.whl", hash = "sha256:560b61edfff57782b33973111a7fb5335fa04006bca224281200e472e512d403", size = 516381, upload-time = "2024-12-16T23:20:55.499Z" },
+    { url = "https://files.pythonhosted.org/packages/6d/b7/a55f936a3b31593852d767b4b0ec5555f77e99e503f6b8de513ed16c9225/edflib-0.86.4-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:a2d86f54f6014961b76ce8d437af21f37cbe2b19fad931457142994dce842038", size = 1707186, upload-time = "2024-12-17T15:08:50.827Z" },
+    { url = "https://files.pythonhosted.org/packages/e2/c9/12ac3dc8a60b3e728a19fdc8c4de6b0088e7e5eb1fdc6d61881d5ad03c63/edflib-0.86.4-cp313-cp313-manylinux_2_5_i686.manylinux1_i686.manylinux_2_17_i686.manylinux2014_i686.whl", hash = "sha256:fd3a81ce4ec0b17049dcb654107e0040bc782d8c7654a6a9aac1f3f5a1bc987c", size = 1573800, upload-time = "2024-12-17T15:08:53.538Z" },
+    { url = "https://files.pythonhosted.org/packages/2c/ad/6b98e6822b50d9de525f069288dda85bc33e93cde26f0f0d1e1b31d9e2b3/edflib-0.86.4-cp313-cp313-musllinux_1_2_i686.whl", hash = "sha256:060ea11833a6b671a0a46b832c9a3cd0009bf478fd490a31726e41a93a986363", size = 1591838, upload-time = "2024-12-17T15:08:55.663Z" },
+    { url = "https://files.pythonhosted.org/packages/8e/93/b7b2616814a05c70edadb4ffff3e0934e85ffd65eab9b2d9a4143b423ab7/edflib-0.86.4-cp313-cp313-musllinux_1_2_x86_64.whl", hash = "sha256:e2feaf394c7611928f6502c56563e57da79867dcaee45d9bfdbeb8e5dbf5c8d5", size = 1657834, upload-time = "2024-12-17T15:08:59.206Z" },
+    { url = "https://files.pythonhosted.org/packages/3a/c1/375c996acc66ebedf1fe7aa3ec5ea2f119120800c9fa10d463cd6a6e6e32/edflib-0.86.4-cp313-cp313-win32.whl", hash = "sha256:fb8f0128858a3be9daa55ebda6e0173a9164f4f485cf2a6bd02e678ba4b5a3e1", size = 475889, upload-time = "2024-12-16T23:20:56.982Z" },
+    { url = "https://files.pythonhosted.org/packages/db/8f/0b2db68e8d815009b3dab1ef549cfb8089803d70c1df5eb93cb204504c11/edflib-0.86.4-cp313-cp313-win_amd64.whl", hash = "sha256:072fff756419fa219564bdccb1c532202a2b0032e1931be0f9530a6e88019904", size = 502647, upload-time = "2024-12-16T23:20:58.688Z" },
+]
+
+[[package]]
 name = "executing"
 version = "2.3.0"
 source = { registry = "https://pypi.org/simple" }
@@ -438,6 +458,15 @@ source = { registry = "https://pypi.org/simple" }
 sdist = { url = "https://files.pythonhosted.org/packages/77/cd/9be253869fc42e764de7f3dedd6969af7d44ff9c3375214a3442a6f3fc08/fsspec-2026.9.0.tar.gz", hash = "sha256:0f08147951c8cb31d844c3547d631053b127863b60be04cf06e121333ee0e2fe", size = 333545, upload-time = "2026-09-18T17:50:42.825Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/6c/c0/a98505f18594f1bce828bb159cec0fcf9860562f1a2c85913409fc8f3d9e/fsspec-2026.9.0-py3-none-any.whl", hash = "sha256:8dd6e646e99ea382bd85f97a45e6b526a442d79423a7dc673f1e2756d05fcb5f", size = 221738, upload-time = "2026-09-18T17:50:41.341Z" },
+]
+
+[[package]]
+name = "future"
+version = "1.0.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/a7/b2/4140c69c6a66432916b26158687e821ba631a4c9273c474343badf84d3ba/future-1.0.0.tar.gz", hash = "sha256:bd2968309307861edae1458a4f8a4f3598c03be43b97521076aebf5d94c07b05", size = 1228490, upload-time = "2024-02-21T11:52:38.461Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/da/71/ae30dadffc90b9006d77af76b393cb9dfbfc9629f339fc1574a1c52e6806/future-1.0.0-py3-none-any.whl", hash = "sha256:929292d34f5872e70396626ef385ec22355a1fae8ad29e1a734c3e43f9fbc216", size = 491326, upload-time = "2024-02-21T11:52:35.956Z" },
 ]
 
 [[package]]
@@ -555,10 +584,12 @@ version = "0.1.0"
 source = { editable = "." }
 dependencies = [
     { name = "clingo" },
+    { name = "edflib" },
     { name = "ipykernel" },
     { name = "ipywidgets" },
     { name = "matplotlib" },
     { name = "numpy" },
+    { name = "owlrl" },
     { name = "packaging" },
     { name = "pgmpy" },
     { name = "pm4py" },
@@ -580,10 +611,12 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "clingo", specifier = ">=5.8.2" },
+    { name = "edflib", specifier = ">=0.86.4" },
     { name = "ipykernel", specifier = ">=7.4.0" },
     { name = "ipywidgets", specifier = ">=8.1.9" },
     { name = "matplotlib", specifier = ">=3.11.2" },
     { name = "numpy", specifier = ">=2.5.3" },
+    { name = "owlrl", specifier = ">=7.6.2" },
     { name = "packaging", specifier = ">=26.3" },
     { name = "pgmpy", specifier = ">=1.1.2" },
     { name = "pm4py", specifier = ">=2.7.23.16" },
@@ -1262,6 +1295,18 @@ wheels = [
 ]
 
 [[package]]
+name = "owlrl"
+version = "7.6.2"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "rdflib" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/cb/08/50dd7fd0c64775d3d6309f35c0cc9a9d635f392f94ee2c4f9122404f7f86/owlrl-7.6.2.tar.gz", hash = "sha256:c743f35c2d908396e77823852bb1ebbce88340cd49961493983bec42c93283a8", size = 48564, upload-time = "2026-07-08T08:38:26.462Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/4a/5e/314be7440bf28dbd47f85321a7434c5b74179a762228487d6493c01bddce/owlrl-7.6.2-py3-none-any.whl", hash = "sha256:83347bf7f133979e87b2b18695d51d25510b99cec3f6919b5df05d4fbf058ae0", size = 55814, upload-time = "2026-07-08T08:38:23.842Z" },
+]
+
+[[package]]
 name = "packaging"
 version = "26.3"
 source = { registry = "https://pypi.org/simple" }
@@ -1729,6 +1774,18 @@ wheels = [
     { url = "https://files.pythonhosted.org/packages/fd/25/e5b3e6a066b59840cdc0ea6de8244b1a50b5f237edc7b7adc0e085973708/pyzmq-27.3.0-cp315-cp315t-win32.whl", hash = "sha256:39b9ff1fbab854ccbc53da0e79cb6b78b61b470fb7c191b89aa034825ea9a883", size = 596443, upload-time = "2026-11-04T00:30:20.811Z" },
     { url = "https://files.pythonhosted.org/packages/3f/c8/20ecc504500aeaab0440a4c8487a3c1cd32f4ac38f3e92482f1671fcaeca/pyzmq-27.3.0-cp315-cp315t-win_amd64.whl", hash = "sha256:3b850eaa955ae7edb926fe266600e57da818255d1f6ee9c3d8049967aa4a22cc", size = 684767, upload-time = "2026-11-04T00:30:22.784Z" },
     { url = "https://files.pythonhosted.org/packages/e8/5d/33c528d9b7ee074d0807e3af1a23a3e50bfdbe28cbc178e99f0466c13648/pyzmq-27.3.0-cp315-cp315t-win_arm64.whl", hash = "sha256:f0b9d192b285a9d38e390e762011f2672432742a301859b6c8cb4fab5f10f687", size = 594143, upload-time = "2026-11-04T00:30:24.33Z" },
+]
+
+[[package]]
+name = "rdflib"
+version = "7.6.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "pyparsing" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/98/f5/18bb77b7af9526add0c727a3b2048959847dc5fb030913e2918bf384fec3/rdflib-7.6.0.tar.gz", hash = "sha256:6c831288d5e4a5a7ece85d0ccde9877d512a3d0f02d7c06455d00d6d0ea379df", size = 4943826, upload-time = "2026-02-13T07:15:55.938Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/10/c2/6604a71269e0c1bd75656d5a001432d16f2cc5b8c057140ec797155c295e/rdflib-7.6.0-py3-none-any.whl", hash = "sha256:30c0a3ebf4c0e09215f066be7246794b6492e054e782d7ac2a34c9f70a15e0dd", size = 615416, upload-time = "2026-02-13T07:15:46.487Z" },
 ]
 
 [[package]]
