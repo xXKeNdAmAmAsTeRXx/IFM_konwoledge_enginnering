@@ -1,0 +1,32 @@
+import pandas as pd
+import pm4py
+
+from ProcessMining.models.Case import Case
+from ProcessMining.models.Event import Event
+
+
+def to_dataframe(cases: list[Case], events: list[Event]) -> pd.DataFrame:
+    case_by_id = {case.caseId: case for case in cases}
+    rows = []
+    for event in events:
+        case = case_by_id[event.caseId]
+        rows.append(
+            {
+                "case:concept:name": event.caseId,
+                "concept:name": event.activityCode,
+                "time:timestamp": event.timeStamp,
+                "org:resource": event.resource,
+                "org:group": event.group,
+                "eventId": event.eventId,
+                "case:channel": case.channel,
+                "case:department": case.department,
+                "case:responsible": case.responsible,
+                "case:deadline": case.deadline,
+            }
+        )
+    return pm4py.format_dataframe(
+        pd.DataFrame(rows),
+        case_id="case:concept:name",
+        activity_key="concept:name",
+        timestamp_key="time:timestamp",
+    )
