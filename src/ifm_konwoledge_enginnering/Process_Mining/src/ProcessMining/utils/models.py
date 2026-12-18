@@ -40,8 +40,5 @@ class BaseModel:
     def benchmark(self, log) -> dict:
         return score_model(self, log)
 
-    def draw(self, path, rankdir: str = "LR") -> Path:
-        path = Path(path)
-        path.parent.mkdir(parents=True, exist_ok=True)
-        pm4py.save_vis_petri_net(self.net, self.initial, self.final, str(path), rankdir=rankdir)
-        return path
+    def draw(self):
+        pm4py.view_petri_net(self.net)
