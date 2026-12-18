@@ -1,3 +1,5 @@
+from pathlib import Path
+
 import pandas as pd
 import pm4py
 
@@ -30,3 +32,13 @@ def to_dataframe(cases: list[Case], events: list[Event]) -> pd.DataFrame:
         activity_key="concept:name",
         timestamp_key="time:timestamp",
     )
+
+
+def to_event_log(log_df: pd.DataFrame):
+    return pm4py.convert_to_event_log(log_df)
+
+
+def write_xes(log, path: Path) -> None:
+    path = Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    pm4py.write_xes(log, str(path))

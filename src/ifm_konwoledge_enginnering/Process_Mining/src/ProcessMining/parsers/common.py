@@ -8,6 +8,7 @@ from ProcessMining.parsers.errors import DataError
 
 TIMESTAMP_FORMAT = "%Y-%m-%d %H:%M:%S"
 NOT_A_GROUP = "EMPTY"
+TEST_ACCOUNT = "test"
 
 
 def read_rows(path: Path, columns: list[str]) -> list[tuple[int, dict]]:
@@ -41,7 +42,11 @@ def parse_timestamp(text: str) -> datetime:
 
 
 def is_valid_resource(value: str, system_accounts: list[str]) -> bool:
-    return bool(re.fullmatch(r"U\d+", value)) or value in system_accounts
+    return (
+        bool(re.fullmatch(r"U\d+", value))
+        or value in system_accounts
+        or value.lower() == TEST_ACCOUNT
+    )
 
 
 def check_known(value: str, allowed: list[str], what: str) -> None:

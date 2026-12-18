@@ -27,11 +27,12 @@ def test_parses_valid_case(make_set):
     assert case.deadline == datetime(2022, 1, 1, 10, 0, 0)
 
 
-def test_accepts_admin_as_responsible(make_set):
-    cases, errors = run_cases(make_set(sprawy=HEADER + "S1,2022-01-01 10:00:00,General,admin1,Desk\n"))
+@pytest.mark.parametrize("responsible", ["admin1", "TEST", "test"])
+def test_accepts_admin_and_test_accounts_as_responsible(make_set, responsible):
+    cases, errors = run_cases(make_set(sprawy=HEADER + f"S1,2022-01-01 10:00:00,General,{responsible},Desk\n"))
 
     assert errors == []
-    assert cases[1].responsible == "admin1"
+    assert cases[1].responsible == responsible
 
 
 @pytest.mark.parametrize(
@@ -39,8 +40,7 @@ def test_accepts_admin_as_responsible(make_set):
     [
         ("S2,2022-01-01 10:00:00,Nowe,U1,Desk", "unknown department 'Nowe'"),
         ("S2,2022-01-01 10:00:00,General,U1,Fax", "unknown channel 'Fax'"),
-        ("S2,2022-01-01 10:00:00,General,TEST,Desk", "invalid resource 'TEST'"),
-        ("S2,2022-01-01 10:00:00,General,test,Desk", "invalid resource 'test'"),
+        ("S2,2022-01-01 10:00:00,General,bob,Desk", "invalid resource 'bob'"),
         ("S2,01-01-2022,General,U1,Desk", "invalid timestamp '01-01-2022'"),
         ("X2,2022-01-01 10:00:00,General,U1,Desk", "invalid CaseID 'X2'"),
         ("S2,,General,U1,Desk", "missing Deadline"),

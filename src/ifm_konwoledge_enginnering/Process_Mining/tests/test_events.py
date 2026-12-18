@@ -44,7 +44,7 @@ def test_accepts_admin_as_resource(make_set):
     "row, message",
     [
         ("U1,S1,10,Nope,2022-01-02 10:00:00,Group 1", "unknown activity 'Nope'"),
-        ("TEST,S1,10,Confirmation of receipt,2022-01-02 10:00:00,Group 1", "invalid resource 'TEST'"),
+        ("bob,S1,10,Confirmation of receipt,2022-01-02 10:00:00,Group 1", "invalid resource 'bob'"),
         ("U1,S9,10,Confirmation of receipt,2022-01-02 10:00:00,Group 1", "CaseID 'S9' not in sprawy"),
         ("U1,S1,10,Confirmation of receipt,02.01.2022,Group 1", "invalid timestamp '02.01.2022'"),
         ("U1,S1,abc,Confirmation of receipt,2022-01-02 10:00:00,Group 1", "invalid EventID 'abc'"),

@@ -14,11 +14,20 @@ ZDARZENIA_BAD_ACTIVITY = (
 
 
 def test_loads_valid_set(make_set):
-    commune, cases, events = load_set(make_set())
+    commune, log_df, log, stats = load_set(make_set())
 
     assert commune.name == "Test gmina"
-    assert len(cases) == 1
-    assert len(events) == 2
+    assert len(log_df) == 2
+    assert len(log) == 1
+    assert stats["n_cases"] == 1
+
+
+def test_saves_xes_journal(make_set, tmp_path):
+    save_to = tmp_path / "out" / "journal.xes"
+
+    load_set(make_set(), save_to=save_to)
+
+    assert save_to.is_file()
 
 
 def test_collects_errors_from_all_files(make_set):
@@ -32,11 +41,15 @@ def test_collects_errors_from_all_files(make_set):
     assert any("unknown activity 'Nope'" in e for e in error.value.errors)
 
 
-def test_sample_data_reports_test_accounts(sample_dir):
+def test_sample_data_loads_with_test_accounts(sample_dir):
     with pytest.warns(UserWarning, match="duplicate event dropped"):
-        with pytest.raises(DataError) as error:
-            load_set(sample_dir)
+        _, log_df, _, stats = load_set(sample_dir)
 
-    errors = error.value.errors
-    assert any("invalid resource 'TEST'" in e for e in errors)
-    assert all("invalid resource" in e or "not in sprawy" in e for e in errors)
+    assert stats["n_cases"] == 1444
+    assert "TEST" in set(log_df["org:resource"])
+    assert "test" in set(log_df["case:responsible"])
+
+
+def test_unknown_set_is_rejected():
+    with pytest.raises(ValueError, match="unknown set 'k99'"):
+        load_set("k99")
