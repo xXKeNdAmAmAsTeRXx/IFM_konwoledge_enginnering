@@ -11,6 +11,7 @@ Pakiet główny (`ProcessMining/__init__.py`) jest pusty. Publiczne funkcje impo
 | `models/` | klasy danych: `Case`, `Event`, `Commune`, `Activities` |
 | `parsers/` | wczytywanie plików, walidacja, DataFrame, XES, statystyki |
 | `nb_utils.py` | wyświetlanie statystyk w notatnikach |
+| `utils/` | odkrywanie modeli (IM, IMf, heurystyka, wybór progu IMf), `BaseModel`, benchmark; szczegóły w `utils/README.md` |
 
 ## API
 
