@@ -13,8 +13,9 @@ def load_set(source, save_to: Path | None = None):
     directory = resolve_set_dir(source)
     commune = parse_commune(directory / "opis.json")
     errors: list[str] = []
+    duplicates: list[str] = []
     cases = parse_cases(directory / "sprawy.csv", commune, errors)
-    events = parse_events(directory / "zdarzenia.csv", commune, cases, errors)
+    events = parse_events(directory / "zdarzenia.csv", commune, cases, errors, duplicates)
     if errors:
         raise DataError(errors)
 
@@ -22,7 +23,7 @@ def load_set(source, save_to: Path | None = None):
     log = to_event_log(log_df)
     if save_to is not None:
         write_xes(log, save_to)
-    stats = compute_statistics(log_df, commune)
+    stats = compute_statistics(log_df, commune, len(duplicates))
     return commune, log_df, log, stats
 
 

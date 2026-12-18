@@ -17,7 +17,11 @@ COLUMNS = ["Resource", "CaseID", "EventID", "Activity", "Timestamp", "Group"]
 
 
 def parse_events(
-    path: Path, commune: Commune, cases: dict[int, Case], errors: list[str]
+    path: Path,
+    commune: Commune,
+    cases: dict[int, Case],
+    errors: list[str],
+    duplicates: list[str] | None = None,
 ) -> list[Event]:
     events = []
     seen = set()
@@ -42,7 +46,10 @@ def parse_events(
 
         key = (case_id, activity_code, timestamp, values["Resource"])
         if key in seen:
-            warnings.warn(f"{path}:{line}: duplicate event dropped")
+            message = f"{path}:{line}: duplicate event dropped"
+            warnings.warn(message)
+            if duplicates is not None:
+                duplicates.append(message)
             continue
         seen.add(key)
 

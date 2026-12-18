@@ -46,6 +46,7 @@ def test_sample_data_loads_with_test_accounts(sample_dir):
         _, log_df, _, stats = load_set(sample_dir)
 
     assert stats["n_cases"] == 1444
+    assert stats["n_duplicate_events"] > 0
     assert "TEST" in set(log_df["org:resource"])
     assert "test" in set(log_df["case:responsible"])
 

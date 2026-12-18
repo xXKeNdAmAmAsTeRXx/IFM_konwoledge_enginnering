@@ -12,7 +12,7 @@ Wczytują pliki zestawu, sprawdzają je i przekształcają w modele, DataFrame, 
 | `events.py` | `parse_events(path, commune, cases, errors)` | `zdarzenia.csv` → `list[Event]` |
 | `common.py` | pomocnicze: `read_rows`, `require`, `parse_case_id`, `parse_timestamp`, `is_valid_resource`, `check_known`, `duplicates` | — |
 | `dataframe.py` | `to_dataframe`, `to_event_log`, `write_xes` | modele → DataFrame → `EventLog` → XES |
-| `statistics.py` | `compute_statistics(log_df, commune)` | DataFrame → `dict` |
+| `statistics.py` | `compute_statistics(log_df, commune, n_duplicate_events=0)` | DataFrame → `dict` |
 | `errors.py` | `DataError` | lista komunikatów w `.errors` |
 
 ## Zestaw (`sets.py`)
@@ -39,7 +39,11 @@ Wczytują pliki zestawu, sprawdzają je i przekształcają w modele, DataFrame, 
 - `Activity` to **nazwa** aktywności z `opis.json`, zamieniana na kod. Nieznana nazwa jest błędem.
 - `CaseID` musi istnieć w `sprawy.csv`. `EventID` musi być liczbą.
 - `Group` równe `EMPTY` zamienia się na `None`.
-- Dokładny duplikat (ta sama sprawa, aktywność, czas i wykonawca) jest pomijany z ostrzeżeniem `UserWarning`. Nie jest to błąd.
+- Dokładny duplikat (ta sama sprawa, aktywność, czas i wykonawca) jest pomijany z ostrzeżeniem `UserWarning`. Nie jest to błąd. Liczba pominiętych trafia do `stats["n_duplicate_events"]`.
+
+## Konta testowe
+
+Konto testowe to wartość, która nie jest numerem `U<liczba>` i nie jest kontem systemowym z `opis.json` (np. `TEST`, `test`). Parsery je przepuszczają, a statystyki liczą je w `data_quality`. Dane nie są usuwane.
 
 ## Format czasu
 
@@ -72,6 +76,8 @@ except DataError as error:
 | Klucz | Zawartość |
 |---|---|
 | `n_cases`, `n_events`, `n_activities`, `n_employees` | liczności (bez kont systemowych w `n_employees`) |
+| `n_duplicate_events` | liczba zdarzeń pominiętych jako duplikaty (dla k12: 22) |
+| `data_quality` | DataFrame `check`, `count`: `duplicate_events`, `test_account_events`, `test_account_cases` (dla k12: 22, 25, 7) |
 | `period` | pierwszy i ostatni czas zdarzenia |
 | `n_variants` | liczba wariantów |
 | `top_variants` | 10 najczęstszych wariantów z udziałami |

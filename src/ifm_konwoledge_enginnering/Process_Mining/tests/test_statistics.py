@@ -35,6 +35,52 @@ def test_counts(stats):
     assert stats["n_employees"] == 2
 
 
+def test_no_duplicate_events_in_clean_set(stats):
+    assert stats["n_duplicate_events"] == 0
+
+
+def test_data_quality_is_clean_for_regular_accounts(stats):
+    quality = stats["data_quality"]
+    assert dict(zip(quality["check"], quality["count"])) == {
+        "duplicate_events": 0,
+        "test_account_events": 0,
+        "test_account_cases": 0,
+    }
+
+
+def test_data_quality_counts_test_accounts(make_set):
+    sprawy = (
+        "CaseID,Deadline,Department,Responsible,Channel\n"
+        "S1,2022-03-01 10:00:00,General,U1,Desk\n"
+        "S2,2022-03-01 10:00:00,General,test,Post\n"
+    )
+    zdarzenia = (
+        "Resource,CaseID,EventID,Activity,Timestamp,Group\n"
+        "U1,S1,1,Confirmation of receipt,2022-01-10 09:00:00,Group 1\n"
+        "test,S2,2,Confirmation of receipt,2022-01-11 09:00:00,Group 1\n"
+        "TEST,S2,3,T02 Check confirmation of receipt,2022-01-11 10:00:00,EMPTY\n"
+    )
+
+    _, _, _, stats = load_set(make_set(sprawy=sprawy, zdarzenia=zdarzenia))
+
+    quality = stats["data_quality"]
+    assert dict(zip(quality["check"], quality["count"])) == {
+        "duplicate_events": 0,
+        "test_account_events": 2,
+        "test_account_cases": 1,
+    }
+
+
+def test_counts_dropped_duplicate_events(make_set):
+    duplicate = "U1,S1,6,Confirmation of receipt,2022-01-10 09:00:00,Group 1\n"
+
+    with pytest.warns(UserWarning, match="duplicate event dropped"):
+        _, _, _, stats = load_set(make_set(sprawy=SPRAWY, zdarzenia=ZDARZENIA + duplicate))
+
+    assert stats["n_duplicate_events"] == 1
+    assert stats["n_events"] == 5
+
+
 def test_period(stats):
     start, end = stats["period"]
     assert start.tz_localize(None) == pd.Timestamp("2022-01-10 09:00:00")

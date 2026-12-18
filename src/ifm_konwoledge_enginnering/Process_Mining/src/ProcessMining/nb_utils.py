@@ -18,6 +18,7 @@ def show_stats(stats: dict) -> None:
         {
             "cases": stats["n_cases"],
             "events": stats["n_events"],
+            "duplicate events dropped": stats["n_duplicate_events"],
             "activities": stats["n_activities"],
             "employees (without system accounts)": stats["n_employees"],
             "period start": stats["period"][0],
@@ -30,6 +31,9 @@ def show_stats(stats: dict) -> None:
     )
     display(Markdown("**Summary**"))
     display(summary.to_frame())
+
+    display(Markdown("**Data quality**"))
+    display(stats["data_quality"])
 
     for title, key in TABLES:
         display(Markdown(f"**{title}**"))

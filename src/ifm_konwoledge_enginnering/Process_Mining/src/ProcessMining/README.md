@@ -26,7 +26,7 @@ Z `ProcessMining.parsers`:
 | `to_dataframe(cases, events)` | buduje DataFrame zdarzeń |
 | `to_event_log(log_df)` | konwertuje DataFrame na `EventLog` pm4py |
 | `write_xes(log, path)` | zapisuje dziennik do pliku XES |
-| `compute_statistics(log_df, commune)` | liczy statystyki |
+| `compute_statistics(log_df, commune, n_duplicate_events=0)` | liczy statystyki |
 | `DataError` | błąd danych; atrybut `errors` zawiera listę problemów |
 
 ## Przykłady
@@ -50,7 +50,8 @@ except ValueError as error:
 
 `show_stats(stats)` w notatniku wyświetla:
 
-- tabelę podsumowania (sprawy, zdarzenia, aktywności, pracownicy, okres, warianty, zakończone i niezakończone sprawy),
+- tabelę podsumowania (sprawy, zdarzenia, pominięte duplikaty, aktywności, pracownicy, okres, warianty, zakończone i niezakończone sprawy),
+- tabelę jakości danych (`data_quality`): duplikaty, zdarzenia i sprawy kont testowych,
 - tabele: zdarzenia na sprawę, top 10 wariantów, nowe sprawy na miesiąc, kanały, wydziały,
 - wykresy rozkładów (liczba zdarzeń, czas trwania spraw, wydziały, miesiące, kanały) oraz wykres top 10 wariantów z udziałem skumulowanym.
 
