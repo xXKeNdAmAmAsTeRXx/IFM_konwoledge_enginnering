@@ -1,6 +1,5 @@
-import datetime
-
-from attr import dataclass
+from datetime import datetime
+from dataclasses import dataclass
 
 
 @dataclass
@@ -9,7 +8,7 @@ class Event:
     caseId: int
 
     activity_code: str
-    timeStamp: type
+    timeStamp: datetime
     resource: str
     group: str | None
 

@@ -1,4 +1,5 @@
-from attr import dataclass
+from dataclasses import dataclass
+from datetime import datetime
 
 
 @dataclass
@@ -8,4 +9,4 @@ class Case:
     channel: str
     department: str
     responsible: str
-    deadline: type
+    deadline: datetime
