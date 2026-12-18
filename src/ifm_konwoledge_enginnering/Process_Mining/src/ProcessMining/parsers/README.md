@@ -73,6 +73,10 @@ except DataError as error:
 - `to_event_log` zwraca `EventLog` pm4py.
 - `write_xes` tworzy brakujące katalogi i zapisuje plik XES klasycznym eksporterem pm4py (`line_by_line`), niezależnie od opcjonalnych backendów.
 
+## Sprawy zakończone
+
+`load_set(..., load_completed_only=True)` zostawia tylko sprawy, których ostatnia aktywność (po czasie i `EventID`) należy do `endActivitiesCodes` z `opis.json`. Flaga działa po pozostałych flagach. Domyślnie wyłączona.
+
 ## Jakość danych (`quality.py`)
 
 `load_set` liczy jakość danych na **całym zbiorze z plików**, przed zastosowaniem flag. Wynik trafia do `stats`:

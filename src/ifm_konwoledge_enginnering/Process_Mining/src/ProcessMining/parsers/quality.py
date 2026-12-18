@@ -56,6 +56,19 @@ def drop_test_records(cases: dict, events: list[Event]) -> tuple[dict, list[Even
     return kept_cases, kept_events
 
 
+def drop_incomplete_cases(
+    cases: dict, events: list[Event], commune: Commune
+) -> tuple[dict, list[Event]]:
+    completed = {
+        case_id
+        for case_id, trace in _traces(events).items()
+        if trace[-1].activityCode in commune.endActivitiesCodes
+    }
+    kept_cases = {case_id: case for case_id, case in cases.items() if case_id in completed}
+    kept_events = [event for event in events if event.caseId in completed]
+    return kept_cases, kept_events
+
+
 def compute_quality_tables(
     events: list[Event], commune: Commune, n_duplicate_events: int, model_path: Path
 ) -> dict[str, pd.DataFrame]:

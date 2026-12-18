@@ -9,6 +9,7 @@ from ProcessMining.parsers.quality import (
     MODEL_FILE,
     compute_quality_tables,
     drop_duplicate_events,
+    drop_incomplete_cases,
     drop_test_records,
 )
 from ProcessMining.parsers.sets import resolve_set_dir
@@ -21,6 +22,7 @@ def load_set(
     *,
     load_duplicated: bool = False,
     load_test_records: bool = True,
+    load_completed_only: bool = False,
 ):
     directory = resolve_set_dir(source)
     commune = parse_commune(directory / "opis.json")
@@ -43,6 +45,8 @@ def load_set(
     loaded_cases = cases
     if not load_test_records:
         loaded_cases, loaded_events = drop_test_records(cases, loaded_events)
+    if load_completed_only:
+        loaded_cases, loaded_events = drop_incomplete_cases(loaded_cases, loaded_events, commune)
 
     log_df = to_dataframe(list(loaded_cases.values()), loaded_events)
     log = to_event_log(log_df)

@@ -115,6 +115,32 @@ def test_data_quality_reports_file_contents_when_test_records_dropped(make_set):
     assert quality["test_account_cases"] == 1
 
 
+def test_completed_only_is_off_by_default(make_set):
+    sprawy = (
+        "CaseID,Deadline,Department,Responsible,Channel\n"
+        "S1,2022-01-01 10:00:00,General,U1,Desk\n"
+        "S2,2022-01-01 10:00:00,General,U2,Post\n"
+    )
+    zdarzenia = (
+        "Resource,CaseID,EventID,Activity,Timestamp,Group\n"
+        "U1,S1,1,Confirmation of receipt,2022-01-10 09:00:00,Group 1\n"
+        "U1,S1,2,T02 Check confirmation of receipt,2022-01-10 10:00:00,EMPTY\n"
+        "U2,S2,3,Confirmation of receipt,2022-01-11 09:00:00,Group 1\n"
+    )
+    directory = make_set(sprawy=sprawy, zdarzenia=zdarzenia)
+
+    _, _, _, default_stats = load_set(directory)
+    _, log_df, _, stats = load_set(directory, load_completed_only=True)
+
+    assert default_stats["n_cases"] == 2
+    assert stats["n_cases"] == 1
+    assert set(log_df["case:concept:name"]) == {"1"}
+    assert stats["n_incomplete_cases"] == 0
+    assert dict(zip(stats["data_quality"]["check"], stats["data_quality"]["count"]))[
+        "incomplete_cases"
+    ] == 1
+
+
 def test_unknown_set_is_rejected():
     with pytest.raises(ValueError, match="unknown set 'k99'"):
         load_set("k99")

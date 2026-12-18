@@ -37,9 +37,11 @@ Opcjonalnie `load_set("k12", save_to=Path("k12.xes"))` zapisuje dziennik w forma
 |---|---|---|
 | `load_duplicated` | `False` | `False`: duplikaty zdarzeń są pomijane. `True`: duplikaty zostają w dzienniku. |
 | `load_test_records` | `True` | `False`: usuwa sprawy prowadzone przez konto testowe razem z ich zdarzeniami oraz zdarzenia wykonane przez konta testowe. |
+| `load_completed_only` | `False` | `True`: zostawia tylko sprawy zakończone (ostatnia aktywność należy do `endActivitiesCodes`). Stosowane po pozostałych flagach. |
 
 ```python
 commune, log_df, log, stats = load_set("k12", load_duplicated=True, load_test_records=False)
+commune, log_df, log, stats = load_set("k12", load_completed_only=True)
 ```
 
 Statystyki `n_duplicate_events` i `data_quality` zawsze opisują dane z plików, niezależnie od flag.
