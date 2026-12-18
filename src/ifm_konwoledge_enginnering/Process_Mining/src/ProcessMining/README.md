@@ -51,7 +51,7 @@ except ValueError as error:
 `show_stats(stats)` w notatniku wyświetla:
 
 - tabelę podsumowania (sprawy, zdarzenia, pominięte duplikaty, aktywności, pracownicy, okres, warianty, zakończone i niezakończone sprawy),
-- tabelę jakości danych (`data_quality`): duplikaty, zdarzenia i sprawy kont testowych,
+- tabele jakości danych: `data_quality`, `data_quality_impact`, `incomplete_last_activities`, `system_account_activities` (szczegóły w `parsers/README.md`),
 - tabele: zdarzenia na sprawę, top 10 wariantów, nowe sprawy na miesiąc, kanały, wydziały,
 - wykresy rozkładów (liczba zdarzeń, czas trwania spraw, wydziały, miesiące, kanały) oraz wykres top 10 wariantów z udziałem skumulowanym.
 

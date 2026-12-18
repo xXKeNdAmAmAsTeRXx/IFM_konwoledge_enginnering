@@ -10,7 +10,7 @@ from ProcessMining.models.Event import Event
 def to_dataframe(cases: list[Case], events: list[Event]) -> pd.DataFrame:
     case_by_id = {case.caseId: case for case in cases}
     rows = []
-    for event in events:
+    for event in sorted(events, key=lambda item: (item.caseId, item.timeStamp, item.eventId)):
         case = case_by_id[event.caseId]
         rows.append(
             {
@@ -41,4 +41,4 @@ def to_event_log(log_df: pd.DataFrame):
 def write_xes(log, path: Path) -> None:
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
-    pm4py.write_xes(log, str(path))
+    pm4py.write_xes(log, str(path), variant_str="line_by_line")

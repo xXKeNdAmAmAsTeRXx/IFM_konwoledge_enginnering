@@ -5,7 +5,12 @@ from ProcessMining.parsers.commune import parse_commune
 from ProcessMining.parsers.dataframe import to_dataframe, to_event_log, write_xes
 from ProcessMining.parsers.errors import DataError
 from ProcessMining.parsers.events import parse_events
-from ProcessMining.parsers.quality import compute_data_quality, drop_test_records
+from ProcessMining.parsers.quality import (
+    MODEL_FILE,
+    compute_quality_tables,
+    drop_duplicate_events,
+    drop_test_records,
+)
 from ProcessMining.parsers.sets import resolve_set_dir
 from ProcessMining.parsers.statistics import compute_statistics
 
@@ -28,21 +33,23 @@ def load_set(
         cases,
         errors,
         duplicates,
-        keep_duplicates=load_duplicated,
+        keep_duplicates=True,
     )
     if errors:
         raise DataError(errors)
 
-    data_quality = compute_data_quality(cases, events, commune, len(duplicates))
+    quality = compute_quality_tables(events, commune, len(duplicates), directory / MODEL_FILE)
+    loaded_events = events if load_duplicated else drop_duplicate_events(events)
+    loaded_cases = cases
     if not load_test_records:
-        cases, events = drop_test_records(cases, events, commune)
+        loaded_cases, loaded_events = drop_test_records(cases, loaded_events)
 
-    log_df = to_dataframe(list(cases.values()), events)
+    log_df = to_dataframe(list(loaded_cases.values()), loaded_events)
     log = to_event_log(log_df)
     if save_to is not None:
         write_xes(log, save_to)
     stats = compute_statistics(log_df, commune, len(duplicates))
-    stats["data_quality"] = data_quality
+    stats.update(quality)
     return commune, log_df, log, stats
 
 

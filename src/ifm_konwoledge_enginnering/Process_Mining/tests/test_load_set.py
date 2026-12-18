@@ -109,12 +109,10 @@ def test_data_quality_reports_file_contents_when_test_records_dropped(make_set):
             make_set(sprawy=FLAG_SPRAWY, zdarzenia=FLAG_ZDARZENIA), load_test_records=False
         )
 
-    quality = stats["data_quality"]
-    assert dict(zip(quality["check"], quality["count"])) == {
-        "duplicate_events": 1,
-        "test_account_events": 2,
-        "test_account_cases": 1,
-    }
+    quality = dict(zip(stats["data_quality"]["check"], stats["data_quality"]["count"]))
+    assert quality["duplicate_events"] == 1
+    assert quality["test_account_events"] == 2
+    assert quality["test_account_cases"] == 1
 
 
 def test_unknown_set_is_rejected():

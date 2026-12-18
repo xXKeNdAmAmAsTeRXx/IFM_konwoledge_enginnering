@@ -34,6 +34,12 @@ def show_stats(stats: dict) -> None:
 
     display(Markdown("**Data quality**"))
     display(stats["data_quality"])
+    display(Markdown("**Data quality impact**"))
+    display(stats["data_quality_impact"])
+    display(Markdown("**Incomplete cases by last activity**"))
+    display(stats["incomplete_last_activities"])
+    display(Markdown("**System accounts activities**"))
+    display(stats["system_account_activities"])
 
     for title, key in TABLES:
         display(Markdown(f"**{title}**"))

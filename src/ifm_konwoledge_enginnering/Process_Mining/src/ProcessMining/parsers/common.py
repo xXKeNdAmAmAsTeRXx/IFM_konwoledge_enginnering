@@ -49,8 +49,8 @@ def is_valid_resource(value: str, system_accounts: list[str]) -> bool:
     )
 
 
-def is_test_account(value: str, system_accounts: list[str]) -> bool:
-    return not re.fullmatch(r"U\d+", value) and value not in system_accounts
+def is_test_account(value: str) -> bool:
+    return TEST_ACCOUNT in value.lower()
 
 
 def check_known(value: str, allowed: list[str], what: str) -> None:

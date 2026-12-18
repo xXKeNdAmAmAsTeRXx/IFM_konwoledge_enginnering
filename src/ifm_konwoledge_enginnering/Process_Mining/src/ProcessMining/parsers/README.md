@@ -9,11 +9,11 @@ Wczytują pliki zestawu, sprawdzają je i przekształcają w modele, DataFrame, 
 | `sets.py` | `resolve_set_dir(source)`, `available_sets()` | numer / nazwa / `Path` → katalog zestawu |
 | `commune.py` | `parse_commune(path)` | `opis.json` → `Commune` |
 | `cases.py` | `parse_cases(path, commune, errors)` | `sprawy.csv` → `dict[int, Case]` |
-| `events.py` | `parse_events(path, commune, cases, errors)` | `zdarzenia.csv` → `list[Event]` |
-| `common.py` | pomocnicze: `read_rows`, `require`, `parse_case_id`, `parse_timestamp`, `is_valid_resource`, `check_known`, `duplicates` | — |
+| `events.py` | `parse_events(path, commune, cases, errors, duplicates=None, keep_duplicates=False)` | `zdarzenia.csv` → `list[Event]` |
+| `common.py` | pomocnicze: `read_rows`, `require`, `parse_case_id`, `parse_timestamp`, `is_valid_resource`, `is_test_account`, `check_known`, `duplicates` | — |
 | `dataframe.py` | `to_dataframe`, `to_event_log`, `write_xes` | modele → DataFrame → `EventLog` → XES |
 | `statistics.py` | `compute_statistics(log_df, commune, n_duplicate_events=0)` | DataFrame → `dict` |
-| `quality.py` | `compute_data_quality(cases, events, commune, n_duplicate_events)`, `drop_test_records(cases, events, commune)` | dane z plików → DataFrame `data_quality`; usuwanie kont testowych |
+| `quality.py` | `compute_quality_tables`, `drop_duplicate_events`, `drop_test_records` | zdarzenia → tabele jakości danych; usuwanie duplikatów i kont testowych |
 | `errors.py` | `DataError` | lista komunikatów w `.errors` |
 
 ## Zestaw (`sets.py`)
@@ -32,7 +32,7 @@ Wczytują pliki zestawu, sprawdzają je i przekształcają w modele, DataFrame, 
 - Kolumny: `CaseID`, `Deadline`, `Department`, `Responsible`, `Channel`.
 - `CaseID` musi mieć postać `S<liczba>`. Duplikaty są błędem.
 - `Department` i `Channel` muszą być w `opis.json`.
-- `Responsible` musi być osobą (`U<liczba>`), kontem systemowym albo `test`.
+- `Responsible` musi być osobą (`U<liczba>`), kontem systemowym albo kontem testowym.
 
 ## Zdarzenia (`events.py`)
 
@@ -40,15 +40,18 @@ Wczytują pliki zestawu, sprawdzają je i przekształcają w modele, DataFrame, 
 - `Activity` to **nazwa** aktywności z `opis.json`, zamieniana na kod. Nieznana nazwa jest błędem.
 - `CaseID` musi istnieć w `sprawy.csv`. `EventID` musi być liczbą.
 - `Group` równe `EMPTY` zamienia się na `None`.
-- Dokładny duplikat (ta sama sprawa, aktywność, czas i wykonawca) jest domyślnie pomijany z ostrzeżeniem `UserWarning`. Nie jest to błąd. Argument `keep_duplicates=True` zachowuje duplikaty. Liczba duplikatów trafia do `stats["n_duplicate_events"]` niezależnie od tego argumentu.
-
-## Konta testowe
-
-Konto testowe to wartość, która nie jest numerem `U<liczba>` i nie jest kontem systemowym z `opis.json` (np. `TEST`, `test`). Parsery je przepuszczają, a statystyki liczą je w `data_quality`. Flaga `load_test_records=False` w `load_set` usuwa je przed zbudowaniem DataFrame (sprawy z kontem testowym jako odpowiedzialnym razem z ich zdarzeniami oraz zdarzenia wykonane przez konta testowe). `data_quality` nadal opisuje dane z plików.
+- Duplikat to zdarzenie o tej samej sprawie, aktywności, znaczniku czasu, wykonawcy i grupie co wcześniejsze. Domyślnie (`keep_duplicates=False`) jest pomijany z ostrzeżeniem `UserWarning`. Przy `keep_duplicates=True` zostaje, a jego liczba trafia do `duplicates`.
 
 ## Format czasu
 
 `Timestamp` i `Deadline` mają format `%Y-%m-%d %H:%M:%S`, np. `2021-09-21 11:01:58`.
+
+## Konta testowe
+
+Konto testowe to nazwa zawierająca „test” (bez względu na wielkość liter), np. `TEST`, `test`. Sprawa jest sprawą testową, gdy wszystkie jej zdarzenia wykonało konto testowe. Samo odpowiedzialne konto testowe nie wystarcza.
+
+- `load_set(..., load_test_records=False)` usuwa sprawy testowe razem z ich zdarzeniami oraz pojedyncze zdarzenia wykonane przez konta testowe.
+- Tabela `data_quality` zawsze liczy dane z plików, niezależnie od flag.
 
 ## Błędy
 
@@ -66,19 +69,31 @@ except DataError as error:
 
 ## Dataframe i XES (`dataframe.py`)
 
-- `to_dataframe` tworzy kolumny: `case:concept:name`, `concept:name`, `time:timestamp`, `org:resource`, `org:group`, `eventId`, `case:channel`, `case:department`, `case:responsible`, `case:deadline`.
+- `to_dataframe` tworzy kolumny: `case:concept:name`, `concept:name`, `time:timestamp`, `org:resource`, `org:group`, `eventId`, `case:channel`, `case:department`, `case:responsible`, `case:deadline`. Zdarzenia są sortowane po sprawie, czasie i `EventID`.
 - `to_event_log` zwraca `EventLog` pm4py.
-- `write_xes` tworzy brakujące katalogi i zapisuje plik XES.
+- `write_xes` tworzy brakujące katalogi i zapisuje plik XES klasycznym eksporterem pm4py (`line_by_line`), niezależnie od opcjonalnych backendów.
+
+## Jakość danych (`quality.py`)
+
+`load_set` liczy jakość danych na **całym zbiorze z plików**, przed zastosowaniem flag. Wynik trafia do `stats`:
+
+| Klucz | Zawartość |
+|---|---|
+| `data_quality` | DataFrame `check`, `count`: `duplicate_events`, `test_account_events`, `test_account_cases`, `incomplete_cases`, `same_timestamp_events`, `system_account_events` |
+| `data_quality_impact` | DataFrame `step`, `cases`, `variants`, `fit_share`, `fit_complete_share`: wpływ kolejnych kroków czyszczenia i scenariusza bez kont systemowych na warianty i zgodność z modelem normatywnym |
+| `incomplete_last_activities` | DataFrame `last_activity`, `cases`: ostatnia aktywność spraw niekompletnych |
+| `system_account_activities` | DataFrame `account`, `activity`, `events`: co robią konta systemowe |
+
+Zgodność (`fit_*`) liczona jest token-based replay na `model_normatywny.pnml` z katalogu zestawu. Gdy pliku modelu nie ma, `data_quality_impact` jest pusty. Sprawy niekompletne nie osiągają znacznika końcowego, więc nie przechodzą przez model; dlatego `fit_complete_share` jest miarą najbardziej miarodajną.
 
 ## Statystyki (`statistics.py`)
 
-`compute_statistics` zwraca słownik. Najważniejsze klucze:
+`compute_statistics` zwraca słownik na podstawie załadowanego logu (więc flagi wpływają na wynik). Najważniejsze klucze:
 
 | Klucz | Zawartość |
 |---|---|
 | `n_cases`, `n_events`, `n_activities`, `n_employees` | liczności (bez kont systemowych w `n_employees`) |
-| `n_duplicate_events` | liczba zdarzeń pominiętych jako duplikaty (dla k12: 22) |
-| `data_quality` | DataFrame `check`, `count`: `duplicate_events`, `test_account_events`, `test_account_cases` (dla k12: 22, 25, 7) |
+| `n_duplicate_events` | liczba zdarzeń będących duplikatami w pliku (dla k12: 22) |
 | `period` | pierwszy i ostatni czas zdarzenia |
 | `n_variants` | liczba wariantów |
 | `top_variants` | 10 najczęstszych wariantów z udziałami |

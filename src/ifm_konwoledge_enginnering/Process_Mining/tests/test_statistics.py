@@ -45,6 +45,9 @@ def test_data_quality_is_clean_for_regular_accounts(stats):
         "duplicate_events": 0,
         "test_account_events": 0,
         "test_account_cases": 0,
+        "incomplete_cases": 1,
+        "same_timestamp_events": 0,
+        "system_account_events": 1,
     }
 
 
@@ -68,6 +71,9 @@ def test_data_quality_counts_test_accounts(make_set):
         "duplicate_events": 0,
         "test_account_events": 2,
         "test_account_cases": 1,
+        "incomplete_cases": 1,
+        "same_timestamp_events": 0,
+        "system_account_events": 0,
     }
 
 

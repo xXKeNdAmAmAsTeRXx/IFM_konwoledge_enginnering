@@ -45,7 +45,8 @@ def parse_events(
             errors.append(f"{path}:{line}: {error}")
             continue
 
-        key = (case_id, activity_code, timestamp, values["Resource"])
+        group = None if values["Group"] == NOT_A_GROUP else values["Group"]
+        key = (case_id, activity_code, timestamp, values["Resource"], group)
         if key in seen:
             if duplicates is not None:
                 duplicates.append(f"{path}:{line}: duplicate event")
@@ -61,7 +62,7 @@ def parse_events(
                 activityCode=activity_code,
                 timeStamp=timestamp,
                 resource=values["Resource"],
-                group=None if values["Group"] == NOT_A_GROUP else values["Group"],
+                group=group,
             )
         )
     return events
