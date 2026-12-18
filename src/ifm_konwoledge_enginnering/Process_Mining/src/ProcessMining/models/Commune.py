@@ -11,11 +11,11 @@ class Commune:
 
     activities: Activities
 
-    start_activities_codes: List[str]
-    end_activities_codes: List[str]
+    startActivitiesCodes: List[str]
+    endActivitiesCodes: List[str]
 
     channels: List[str]
     departments: List[str]
-    system_accounts: List[str]
+    systemAccounts: List[str]
 
     resource: str
