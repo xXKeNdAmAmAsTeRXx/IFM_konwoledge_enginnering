@@ -2,13 +2,11 @@ import numpy as np
 import pandas as pd
 
 from ProcessMining.models.Commune import Commune
-from ProcessMining.parsers.common import is_test_account
 
 CASE = "case:concept:name"
 ACTIVITY = "concept:name"
 TIME = "time:timestamp"
 RESOURCE = "org:resource"
-RESPONSIBLE = "case:responsible"
 CHANNEL = "case:channel"
 DEPARTMENT = "case:department"
 
@@ -41,17 +39,6 @@ def compute_statistics(log_df: pd.DataFrame, commune: Commune, n_duplicate_event
 
     resources = log_df[RESOURCE]
     completed = cases["last_activity"].isin(commune.endActivitiesCodes)
-    system_accounts = commune.systemAccounts
-    test_events = resources.map(lambda value: is_test_account(value, system_accounts))
-    test_cases = log_df.drop_duplicates(CASE)[RESPONSIBLE].map(
-        lambda value: is_test_account(value, system_accounts)
-    )
-    data_quality = pd.DataFrame(
-        {
-            "check": ["duplicate_events", "test_account_events", "test_account_cases"],
-            "count": [n_duplicate_events, int(test_events.sum()), int(test_cases.sum())],
-        }
-    )
 
     return {
         "n_cases": n_cases,
@@ -76,7 +63,6 @@ def compute_statistics(log_df: pd.DataFrame, commune: Commune, n_duplicate_event
         ),
         "channels": _counts_frame(cases["channel"], "channel", n_cases),
         "departments": _counts_frame(cases["department"], "department", n_cases),
-        "data_quality": data_quality,
     }
 
 

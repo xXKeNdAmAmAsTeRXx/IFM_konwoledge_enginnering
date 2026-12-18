@@ -51,6 +51,72 @@ def test_sample_data_loads_with_test_accounts(sample_dir):
     assert "test" in set(log_df["case:responsible"])
 
 
+FLAG_SPRAWY = (
+    "CaseID,Deadline,Department,Responsible,Channel\n"
+    "S1,2022-01-01 10:00:00,General,U1,Desk\n"
+    "S2,2022-01-01 10:00:00,General,test,Post\n"
+)
+FLAG_ZDARZENIA = (
+    "Resource,CaseID,EventID,Activity,Timestamp,Group\n"
+    "U1,S1,1,Confirmation of receipt,2022-01-10 09:00:00,Group 1\n"
+    "U1,S1,2,Confirmation of receipt,2022-01-10 09:00:00,Group 1\n"
+    "test,S2,3,Confirmation of receipt,2022-01-11 09:00:00,Group 1\n"
+    "TEST,S1,4,T02 Check confirmation of receipt,2022-01-11 10:00:00,EMPTY\n"
+)
+
+
+def test_duplicates_are_dropped_by_default(make_set):
+    with pytest.warns(UserWarning, match="duplicate event dropped"):
+        _, log_df, _, stats = load_set(make_set(sprawy=FLAG_SPRAWY, zdarzenia=FLAG_ZDARZENIA))
+
+    assert stats["n_duplicate_events"] == 1
+    assert 2 not in set(log_df["eventId"])
+
+
+def test_load_duplicated_keeps_duplicate_events(make_set):
+    _, log_df, _, stats = load_set(
+        make_set(sprawy=FLAG_SPRAWY, zdarzenia=FLAG_ZDARZENIA), load_duplicated=True
+    )
+
+    assert stats["n_duplicate_events"] == 1
+    assert 2 in set(log_df["eventId"])
+    assert stats["n_events"] == 4
+
+
+def test_test_records_are_kept_by_default(make_set):
+    with pytest.warns(UserWarning, match="duplicate event dropped"):
+        _, log_df, _, stats = load_set(make_set(sprawy=FLAG_SPRAWY, zdarzenia=FLAG_ZDARZENIA))
+
+    assert stats["n_cases"] == 2
+    assert "TEST" in set(log_df["org:resource"])
+
+
+def test_load_test_records_false_drops_test_cases_and_events(make_set):
+    with pytest.warns(UserWarning, match="duplicate event dropped"):
+        _, log_df, _, stats = load_set(
+            make_set(sprawy=FLAG_SPRAWY, zdarzenia=FLAG_ZDARZENIA), load_test_records=False
+        )
+
+    assert stats["n_cases"] == 1
+    assert set(log_df["case:concept:name"]) == {"1"}
+    assert "TEST" not in set(log_df["org:resource"])
+    assert "test" not in set(log_df["org:resource"])
+
+
+def test_data_quality_reports_file_contents_when_test_records_dropped(make_set):
+    with pytest.warns(UserWarning, match="duplicate event dropped"):
+        _, _, _, stats = load_set(
+            make_set(sprawy=FLAG_SPRAWY, zdarzenia=FLAG_ZDARZENIA), load_test_records=False
+        )
+
+    quality = stats["data_quality"]
+    assert dict(zip(quality["check"], quality["count"])) == {
+        "duplicate_events": 1,
+        "test_account_events": 2,
+        "test_account_cases": 1,
+    }
+
+
 def test_unknown_set_is_rejected():
     with pytest.raises(ValueError, match="unknown set 'k99'"):
         load_set("k99")

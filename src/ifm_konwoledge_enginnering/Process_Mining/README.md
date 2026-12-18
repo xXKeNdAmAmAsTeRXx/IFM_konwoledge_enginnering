@@ -31,6 +31,19 @@ print(stats["n_cases"], stats["n_variants"])  # 1331 136
 
 Opcjonalnie `load_set("k12", save_to=Path("k12.xes"))` zapisuje dziennik w formacie XES.
 
+### Flagi
+
+| Flaga | Domyślnie | Znaczenie |
+|---|---|---|
+| `load_duplicated` | `False` | `False`: duplikaty zdarzeń są pomijane. `True`: duplikaty zostają w dzienniku. |
+| `load_test_records` | `True` | `False`: usuwa sprawy prowadzone przez konto testowe razem z ich zdarzeniami oraz zdarzenia wykonane przez konta testowe. |
+
+```python
+commune, log_df, log, stats = load_set("k12", load_duplicated=True, load_test_records=False)
+```
+
+Statystyki `n_duplicate_events` i `data_quality` zawsze opisują dane z plików, niezależnie od flag.
+
 ## Pliki zestawu
 
 | Plik | Zawartość | Kolumny / klucze |

@@ -18,7 +18,7 @@ Z `ProcessMining.parsers`:
 
 | Funkcja / klasa | Opis |
 |---|---|
-| `load_set(source, save_to=None)` | wczytuje zestaw i zwraca `(commune, log_df, log, stats)` |
+| `load_set(source, save_to=None, *, load_duplicated=False, load_test_records=True)` | wczytuje zestaw i zwraca `(commune, log_df, log, stats)` |
 | `resolve_set_dir(source)` | zamienia numer lub nazwę zestawu na katalog |
 | `parse_commune(path)` | wczytuje `opis.json` |
 | `parse_cases(path, commune, errors)` | wczytuje `sprawy.csv` |

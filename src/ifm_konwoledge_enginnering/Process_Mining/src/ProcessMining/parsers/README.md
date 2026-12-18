@@ -13,6 +13,7 @@ Wczytują pliki zestawu, sprawdzają je i przekształcają w modele, DataFrame, 
 | `common.py` | pomocnicze: `read_rows`, `require`, `parse_case_id`, `parse_timestamp`, `is_valid_resource`, `check_known`, `duplicates` | — |
 | `dataframe.py` | `to_dataframe`, `to_event_log`, `write_xes` | modele → DataFrame → `EventLog` → XES |
 | `statistics.py` | `compute_statistics(log_df, commune, n_duplicate_events=0)` | DataFrame → `dict` |
+| `quality.py` | `compute_data_quality(cases, events, commune, n_duplicate_events)`, `drop_test_records(cases, events, commune)` | dane z plików → DataFrame `data_quality`; usuwanie kont testowych |
 | `errors.py` | `DataError` | lista komunikatów w `.errors` |
 
 ## Zestaw (`sets.py`)
@@ -39,11 +40,11 @@ Wczytują pliki zestawu, sprawdzają je i przekształcają w modele, DataFrame, 
 - `Activity` to **nazwa** aktywności z `opis.json`, zamieniana na kod. Nieznana nazwa jest błędem.
 - `CaseID` musi istnieć w `sprawy.csv`. `EventID` musi być liczbą.
 - `Group` równe `EMPTY` zamienia się na `None`.
-- Dokładny duplikat (ta sama sprawa, aktywność, czas i wykonawca) jest pomijany z ostrzeżeniem `UserWarning`. Nie jest to błąd. Liczba pominiętych trafia do `stats["n_duplicate_events"]`.
+- Dokładny duplikat (ta sama sprawa, aktywność, czas i wykonawca) jest domyślnie pomijany z ostrzeżeniem `UserWarning`. Nie jest to błąd. Argument `keep_duplicates=True` zachowuje duplikaty. Liczba duplikatów trafia do `stats["n_duplicate_events"]` niezależnie od tego argumentu.
 
 ## Konta testowe
 
-Konto testowe to wartość, która nie jest numerem `U<liczba>` i nie jest kontem systemowym z `opis.json` (np. `TEST`, `test`). Parsery je przepuszczają, a statystyki liczą je w `data_quality`. Dane nie są usuwane.
+Konto testowe to wartość, która nie jest numerem `U<liczba>` i nie jest kontem systemowym z `opis.json` (np. `TEST`, `test`). Parsery je przepuszczają, a statystyki liczą je w `data_quality`. Flaga `load_test_records=False` w `load_set` usuwa je przed zbudowaniem DataFrame (sprawy z kontem testowym jako odpowiedzialnym razem z ich zdarzeniami oraz zdarzenia wykonane przez konta testowe). `data_quality` nadal opisuje dane z plików.
 
 ## Format czasu
 
