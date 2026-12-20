@@ -17,6 +17,7 @@ class BaseModel:
     final: object
     name: str = ""
     params: dict = field(default_factory=dict)
+    tree: object | None = None
 
     @classmethod
     def from_pnml(cls, path, name: str | None = None) -> "BaseModel":

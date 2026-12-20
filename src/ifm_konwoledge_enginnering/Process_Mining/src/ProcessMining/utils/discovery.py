@@ -12,17 +12,19 @@ DEFAULT_THRESHOLDS = tuple(float(value) for value in np.round(np.arange(0, 11) /
 def discover_im(log) -> BaseModel:
     tree = pm4py.discover_process_tree_inductive(log)
     net, initial, final = pm4py.convert_to_petri_net(tree)
-    return BaseModel(net, initial, final, name="IM")
+    return BaseModel(net, initial, final, name="IM", tree=tree)
 
 
 def discover_imf(log, noise_threshold: float = 0.0) -> BaseModel:
-    net, initial, final = pm4py.discover_petri_net_inductive(log, noise_threshold=noise_threshold)
+    tree = pm4py.discover_process_tree_inductive(log, noise_threshold=noise_threshold)
+    net, initial, final = pm4py.convert_to_petri_net(tree)
     return BaseModel(
         net,
         initial,
         final,
         name=f"IMf (próg={noise_threshold:g})",
         params={"threshold": noise_threshold},
+        tree=tree,
     )
 
 def discover_alpha(log) -> BaseModel:
