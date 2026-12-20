@@ -25,6 +25,16 @@ def discover_imf(log, noise_threshold: float = 0.0) -> BaseModel:
         params={"threshold": noise_threshold},
     )
 
+def discover_alpha(log) -> BaseModel:
+    alpha_net, alpha_im, alpha_fm = pm4py.discover_petri_net_alpha(log)
+
+    return BaseModel(
+        alpha_net,
+        alpha_im,
+        alpha_fm,
+        name=f"Alpha"
+    )
+
 
 def discover_heuristic(log) -> BaseModel:
     heuristic_net = pm4py.discover_heuristics_net(log)
