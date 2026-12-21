@@ -1,0 +1,180 @@
+<html>
+    <head>
+        <meta charset="utf-8">
+        
+            <script src="lib/bindings/utils.js"></script>
+            <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/vis-network/9.1.2/dist/dist/vis-network.min.css" integrity="sha512-WgxfT5LWjfszlPHXRmBWHkV2eceiWTOBvrKCNbdgDYTHrT2AeLCGbF4sZlZw3UMN3WtL0tGUoIAKsu8mllg/XA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/vis-network/9.1.2/dist/vis-network.min.js" integrity="sha512-LnvoEWDFrqGHlHmDD2101OrLcbsfkrzoSpvtSQtxK3RMnRV0eOkhhBN2dXHKRrUU8p2DGRTk35n4O8nWSVe1mQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+            
+        
+<center>
+<h1></h1>
+</center>
+
+<!-- <link rel="stylesheet" href="../node_modules/vis/dist/vis.min.css" type="text/css" />
+<script type="text/javascript" src="../node_modules/vis/dist/vis.js"> </script>-->
+        <link
+          href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/css/bootstrap.min.css"
+          rel="stylesheet"
+          integrity="sha384-eOJMYsd53ii+scO/bJGFsiCZc+5NDVN2yr8+0RDqr0Ql0h+rP48ckxlpbzKgwra6"
+          crossorigin="anonymous"
+        />
+        <script
+          src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/js/bootstrap.bundle.min.js"
+          integrity="sha384-JEW9xMcG8R+pH31jmWH6WWP0WintQrMb4s7ZOdauHnUtxwoG2vI5DkLtS3qm9Ekf"
+          crossorigin="anonymous"
+        ></script>
+
+
+        <center>
+          <h1></h1>
+        </center>
+        <style type="text/css">
+
+             #mynetwork {
+                 width: 100%;
+                 height: 750px;
+                 background-color: black;
+                 border: 1px solid lightgray;
+                 position: relative;
+                 float: left;
+             }
+
+             
+
+             
+             #config {
+                 float: left;
+                 width: 400px;
+                 height: 600px;
+             }
+             
+
+             
+        </style>
+    </head>
+
+
+    <body>
+        <div class="card" style="width: 100%">
+            
+            
+            <div id="mynetwork" class="card-body"></div>
+        </div>
+
+        
+        
+            <div id="config"></div>
+        
+
+        <script type="text/javascript">
+
+              // initialize global variables.
+              var edges;
+              var nodes;
+              var allNodes;
+              var allEdges;
+              var nodeColors;
+              var originalNodes;
+              var network;
+              var container;
+              var options, data;
+              var filter = {
+                  item : '',
+                  property : '',
+                  value : []
+              };
+
+              
+
+              
+
+              // This method is responsible for drawing the graph, returns the drawn network
+              function drawGraph() {
+                  var container = document.getElementById('mynetwork');
+
+                  
+
+                  // parsing and collecting nodes and edges from the python
+                  nodes = new vis.DataSet([{"color": {"highlight": {"background": "#41e9df", "border": "#3de975"}}, "font": {"color": "#3de975"}, "id": "A", "label": "A", "labelHighlightBold": true, "shape": "dot", "title": "\u003ch3\u003eA Output Links: \u003c/h3\u003e\u003cbr\u003e::: S ::: F ::: D ::: A ::: O ::: M ::: X ::: R ::: J ::: Q\u003cbr\u003e::: T ::: W ::: H ::: K ::: E ::: C ::: I ::: G ::: P ::: B\u003cbr\u003e::: N ::: V ::: U", "value": 23}, {"color": {"highlight": {"background": "#41e9df", "border": "#3de975"}}, "font": {"color": "#3de975"}, "id": "C", "label": "C", "labelHighlightBold": true, "shape": "dot", "title": "\u003ch3\u003eC Output Links: \u003c/h3\u003e\u003cbr\u003e::: A ::: L ::: B", "value": 3}, {"color": {"highlight": {"background": "#41e9df", "border": "#3de975"}}, "font": {"color": "#3de975"}, "id": "B", "label": "B", "labelHighlightBold": true, "shape": "dot", "title": "\u003ch3\u003eB Output Links: \u003c/h3\u003e\u003cbr\u003e::: S ::: F ::: D ::: A ::: M ::: O ::: R ::: ? ::: J ::: Q\u003cbr\u003e::: T ::: W ::: H ::: K ::: E ::: C ::: L ::: I ::: G ::: P\u003cbr\u003e::: B ::: N ::: V ::: U", "value": 24}, {"color": {"highlight": {"background": "#41e9df", "border": "#3de975"}}, "font": {"color": "#3de975"}, "id": "O", "label": "O", "labelHighlightBold": true, "shape": "dot", "title": "\u003ch3\u003eO Output Links: \u003c/h3\u003e\u003cbr\u003e::: E ::: I ::: B ::: N ::: F ::: D ::: A ::: W ::: O", "value": 9}, {"color": {"highlight": {"background": "#41e9df", "border": "#3de975"}}, "font": {"color": "#3de975"}, "id": "F", "label": "F", "labelHighlightBold": true, "shape": "dot", "title": "\u003ch3\u003eF Output Links: \u003c/h3\u003e\u003cbr\u003e::: E ::: I ::: B ::: M ::: F ::: W ::: A ::: O ::: P ::: R", "value": 10}, {"color": {"highlight": {"background": "#41e9df", "border": "#3de975"}}, "font": {"color": "#3de975"}, "id": "M", "label": "M", "labelHighlightBold": true, "shape": "dot", "title": "\u003ch3\u003eM Output Links: \u003c/h3\u003e\u003cbr\u003e::: K ::: E ::: C ::: B ::: U ::: A", "value": 6}, {"color": {"highlight": {"background": "#41e9df", "border": "#3de975"}}, "font": {"color": "#3de975"}, "id": "I", "label": "I", "labelHighlightBold": true, "shape": "dot", "title": "\u003ch3\u003eI Output Links: \u003c/h3\u003e\u003cbr\u003e::: E ::: I ::: B ::: N ::: Q ::: F ::: W ::: A ::: M ::: P", "value": 10}, {"color": {"highlight": {"background": "#41e9df", "border": "#3de975"}}, "font": {"color": "#3de975"}, "id": "G", "label": "G", "labelHighlightBold": true, "shape": "dot", "title": "\u003ch3\u003eG Output Links: \u003c/h3\u003e\u003cbr\u003e::: E ::: I ::: B ::: N ::: Q ::: V ::: F ::: G ::: W ::: U\u003cbr\u003e::: D ::: P ::: T ::: A ::: O ::: M ::: H ::: R", "value": 18}, {"color": {"highlight": {"background": "#41e9df", "border": "#3de975"}}, "font": {"color": "#3de975"}, "id": "Q", "label": "Q", "labelHighlightBold": true, "shape": "dot", "title": "\u003ch3\u003eQ Output Links: \u003c/h3\u003e\u003cbr\u003e::: E ::: I ::: B ::: V ::: F ::: T ::: A ::: O ::: P", "value": 9}, {"color": {"highlight": {"background": "#41e9df", "border": "#3de975"}}, "font": {"color": "#3de975"}, "id": "N", "label": "N", "labelHighlightBold": true, "shape": "dot", "title": "\u003ch3\u003eN Output Links: \u003c/h3\u003e\u003cbr\u003e::: E ::: Y ::: I ::: B ::: N ::: Q ::: F ::: D ::: A ::: P", "value": 10}, {"color": {"highlight": {"background": "#41e9df", "border": "#3de975"}}, "font": {"color": "#3de975"}, "id": "R", "label": "R", "labelHighlightBold": true, "shape": "dot", "title": "\u003ch3\u003eR Output Links: \u003c/h3\u003e\u003cbr\u003e::: E ::: I ::: B ::: F ::: T ::: O ::: M", "value": 7}, {"color": {"highlight": {"background": "#41e9df", "border": "#3de975"}}, "font": {"color": "#3de975"}, "id": "P", "label": "P", "labelHighlightBold": true, "shape": "dot", "title": "\u003ch3\u003eP Output Links: \u003c/h3\u003e\u003cbr\u003e::: E ::: S ::: B ::: F ::: A ::: R", "value": 6}, {"color": {"highlight": {"background": "#41e9df", "border": "#3de975"}}, "font": {"color": "#3de975"}, "id": "D", "label": "D", "labelHighlightBold": true, "shape": "dot", "title": "\u003ch3\u003eD Output Links: \u003c/h3\u003e\u003cbr\u003e::: A ::: E ::: B ::: D", "value": 4}, {"color": {"highlight": {"background": "#41e9df", "border": "#3de975"}}, "font": {"color": "#3de975"}, "id": "S", "label": "S", "labelHighlightBold": true, "shape": "dot", "title": "\u003ch3\u003eS Output Links: \u003c/h3\u003e\u003cbr\u003e::: E ::: S ::: I ::: B ::: F ::: D ::: W ::: P ::: O", "value": 9}, {"color": {"highlight": {"background": "#41e9df", "border": "#3de975"}}, "font": {"color": "#3de975"}, "id": "H", "label": "H", "labelHighlightBold": true, "shape": "dot", "title": "\u003ch3\u003eH Output Links: \u003c/h3\u003e\u003cbr\u003e::: E ::: I ::: B ::: F ::: A ::: P ::: H", "value": 7}, {"color": {"highlight": {"background": "#41e9df", "border": "#3de975"}}, "font": {"color": "#3de975"}, "id": "K", "label": "K", "labelHighlightBold": true, "shape": "dot", "title": "\u003ch3\u003eK Output Links: \u003c/h3\u003e\u003cbr\u003e::: E ::: B ::: W ::: P ::: M ::: O", "value": 6}, {"color": {"highlight": {"background": "#41e9df", "border": "#3de975"}}, "font": {"color": "#3de975"}, "id": "T", "label": "T", "labelHighlightBold": true, "shape": "dot", "title": "\u003ch3\u003eT Output Links: \u003c/h3\u003e\u003cbr\u003e::: E ::: B ::: V ::: T ::: W ::: P ::: H ::: O", "value": 8}, {"color": {"highlight": {"background": "#41e9df", "border": "#3de975"}}, "font": {"color": "#3de975"}, "id": "E", "label": "E", "labelHighlightBold": true, "shape": "dot", "title": "\u003ch3\u003eE Output Links: \u003c/h3\u003e\u003cbr\u003e::: F ::: B ::: ?", "value": 3}, {"color": {"highlight": {"background": "#41e9df", "border": "#3de975"}}, "font": {"color": "#3de975"}, "id": "V", "label": "V", "labelHighlightBold": true, "shape": "dot", "title": "\u003ch3\u003eV Output Links: \u003c/h3\u003e\u003cbr\u003e::: E ::: I ::: B ::: N ::: V ::: W ::: A ::: M ::: O", "value": 9}, {"color": {"highlight": {"background": "#41e9df", "border": "#3de975"}}, "font": {"color": "#3de975"}, "id": "W", "label": "W", "labelHighlightBold": true, "shape": "dot", "title": "\u003ch3\u003eW Output Links: \u003c/h3\u003e\u003cbr\u003e::: O ::: B", "value": 2}, {"color": {"highlight": {"background": "#41e9df", "border": "#3de975"}}, "font": {"color": "#3de975"}, "id": "U", "label": "U", "labelHighlightBold": true, "shape": "dot", "title": "\u003ch3\u003eU Output Links: \u003c/h3\u003e\u003cbr\u003e::: E ::: I ::: B ::: A ::: M", "value": 5}, {"color": {"highlight": {"background": "#41e9df", "border": "#3de975"}}, "font": {"color": "#3de975"}, "id": "X", "label": "X", "labelHighlightBold": true, "shape": "dot", "title": "\u003ch3\u003eX Output Links: \u003c/h3\u003e\u003cbr\u003e::: O", "value": 1}, {"color": {"highlight": {"background": "#41e9df", "border": "#3de975"}}, "font": {"color": "#3de975"}, "id": "J", "label": "J", "labelHighlightBold": true, "shape": "dot", "title": "\u003ch3\u003eJ Output Links: \u003c/h3\u003e\u003cbr\u003e::: E ::: J ::: B ::: F ::: O ::: R", "value": 6}, {"color": {"highlight": {"background": "#41e9df", "border": "#3de975"}}, "font": {"color": "#3de975"}, "id": "L", "label": "L", "labelHighlightBold": true, "shape": "dot", "title": "\u003ch3\u003eL Output Links: \u003c/h3\u003e\u003cbr\u003e::: K ::: C ::: L ::: J ::: B ::: G ::: U ::: F ::: T ::: M\u003cbr\u003e::: O ::: H ::: R", "value": 13}, {"color": {"highlight": {"background": "#41e9df", "border": "#3de975"}}, "font": {"color": "#3de975"}, "id": "?", "label": "?", "labelHighlightBold": true, "shape": "dot", "title": "\u003ch3\u003e? Output Links: \u003c/h3\u003e\u003cbr\u003e::: B", "value": 1}, {"color": {"highlight": {"background": "#41e9df", "border": "#3de975"}}, "font": {"color": "#3de975"}, "id": "Y", "label": "Y", "labelHighlightBold": true, "shape": "dot", "title": "\u003ch3\u003eY Output Links: \u003c/h3\u003e\u003cbr\u003e::: N", "value": 1}]);
+                  edges = new vis.DataSet([{"arrows": "to", "from": "A", "title": 0.0667890426433211, "to": "C", "value": 0.0667890426433211}, {"arrows": "to", "from": "A", "title": 0.061211522168878846, "to": "B", "value": 0.061211522168878846}, {"arrows": "to", "from": "A", "title": 0.06565941824343406, "to": "A", "value": 0.06565941824343406}, {"arrows": "to", "from": "A", "title": 0.005789325049421068, "to": "O", "value": 0.005789325049421068}, {"arrows": "to", "from": "A", "title": 0.006001129624399887, "to": "F", "value": 0.006001129624399887}, {"arrows": "to", "from": "A", "title": 0.0016238350748376165, "to": "M", "value": 0.0016238350748376165}, {"arrows": "to", "from": "A", "title": 0.003953685399604632, "to": "I", "value": 0.003953685399604632}, {"arrows": "to", "from": "A", "title": 0.008260378424173962, "to": "G", "value": 0.008260378424173962}, {"arrows": "to", "from": "A", "title": 0.002329850324767015, "to": "Q", "value": 0.002329850324767015}, {"arrows": "to", "from": "A", "title": 0.000988421349901158, "to": "N", "value": 0.000988421349901158}, {"arrows": "to", "from": "A", "title": 0.0017650381248234962, "to": "R", "value": 0.0017650381248234962}, {"arrows": "to", "from": "A", "title": 0.0016944365998305564, "to": "P", "value": 0.0016944365998305564}, {"arrows": "to", "from": "A", "title": 0.0016238350748376165, "to": "D", "value": 0.0016238350748376165}, {"arrows": "to", "from": "A", "title": 0.000988421349901158, "to": "S", "value": 0.000988421349901158}, {"arrows": "to", "from": "A", "title": 0.0012708274498729173, "to": "H", "value": 0.0012708274498729173}, {"arrows": "to", "from": "A", "title": 0.0007060152499293985, "to": "K", "value": 0.0007060152499293985}, {"arrows": "to", "from": "A", "title": 0.0009178198249082181, "to": "T", "value": 0.0009178198249082181}, {"arrows": "to", "from": "A", "title": 0.0004236091499576391, "to": "E", "value": 0.0004236091499576391}, {"arrows": "to", "from": "A", "title": 0.0007766167749223384, "to": "V", "value": 0.0007766167749223384}, {"arrows": "to", "from": "A", "title": 0.0016944365998305564, "to": "W", "value": 0.0016944365998305564}, {"arrows": "to", "from": "A", "title": 0.0006354137249364587, "to": "U", "value": 0.0006354137249364587}, {"arrows": "to", "from": "A", "title": 7.060152499293985e-05, "to": "X", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "A", "title": 0.00021180457497881955, "to": "J", "value": 0.00021180457497881955}, {"arrows": "to", "from": "C", "title": 0.06092911606890709, "to": "A", "value": 0.06092911606890709}, {"arrows": "to", "from": "C", "title": 0.00910759672408924, "to": "B", "value": 0.00910759672408924}, {"arrows": "to", "from": "C", "title": 0.004165489974583451, "to": "L", "value": 0.004165489974583451}, {"arrows": "to", "from": "B", "title": 0.4316577238068342, "to": "B", "value": 0.4316577238068342}, {"arrows": "to", "from": "B", "title": 0.048362044620163795, "to": "A", "value": 0.048362044620163795}, {"arrows": "to", "from": "B", "title": 0.04497317142050268, "to": "E", "value": 0.04497317142050268}, {"arrows": "to", "from": "B", "title": 0.0026122564247387744, "to": "L", "value": 0.0026122564247387744}, {"arrows": "to", "from": "B", "title": 0.0030358655746964133, "to": "I", "value": 0.0030358655746964133}, {"arrows": "to", "from": "B", "title": 0.0022592487997740753, "to": "M", "value": 0.0022592487997740753}, {"arrows": "to", "from": "B", "title": 0.002894662524710534, "to": "C", "value": 0.002894662524710534}, {"arrows": "to", "from": "B", "title": 0.0007060152499293985, "to": "V", "value": 0.0007060152499293985}, {"arrows": "to", "from": "B", "title": 0.0016944365998305564, "to": "R", "value": 0.0016944365998305564}, {"arrows": "to", "from": "B", "title": 0.00501270827449873, "to": "O", "value": 0.00501270827449873}, {"arrows": "to", "from": "B", "title": 0.005930528099406947, "to": "F", "value": 0.005930528099406947}, {"arrows": "to", "from": "B", "title": 0.0015532335498446767, "to": "Q", "value": 0.0015532335498446767}, {"arrows": "to", "from": "B", "title": 0.0012002259248799774, "to": "T", "value": 0.0012002259248799774}, {"arrows": "to", "from": "B", "title": 0.00035300762496469926, "to": "U", "value": 0.00035300762496469926}, {"arrows": "to", "from": "B", "title": 0.0016238350748376165, "to": "P", "value": 0.0016238350748376165}, {"arrows": "to", "from": "B", "title": 0.0004236091499576391, "to": "K", "value": 0.0004236091499576391}, {"arrows": "to", "from": "B", "title": 0.0015532335498446767, "to": "W", "value": 0.0015532335498446767}, {"arrows": "to", "from": "B", "title": 0.0020474442247952556, "to": "H", "value": 0.0020474442247952556}, {"arrows": "to", "from": "B", "title": 0.0018356396498164361, "to": "G", "value": 0.0018356396498164361}, {"arrows": "to", "from": "B", "title": 0.001412030499858797, "to": "J", "value": 0.001412030499858797}, {"arrows": "to", "from": "B", "title": 0.0014826320248517368, "to": "N", "value": 0.0014826320248517368}, {"arrows": "to", "from": "B", "title": 0.0012002259248799774, "to": "S", "value": 0.0012002259248799774}, {"arrows": "to", "from": "B", "title": 0.0010590228748940977, "to": "D", "value": 0.0010590228748940977}, {"arrows": "to", "from": "B", "title": 7.060152499293985e-05, "to": "?", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "O", "title": 0.010590228748940977, "to": "B", "value": 0.010590228748940977}, {"arrows": "to", "from": "O", "title": 0.000494210674950579, "to": "A", "value": 0.000494210674950579}, {"arrows": "to", "from": "O", "title": 0.00035300762496469926, "to": "F", "value": 0.00035300762496469926}, {"arrows": "to", "from": "O", "title": 0.0012002259248799774, "to": "E", "value": 0.0012002259248799774}, {"arrows": "to", "from": "O", "title": 0.0001412030499858797, "to": "I", "value": 0.0001412030499858797}, {"arrows": "to", "from": "O", "title": 7.060152499293985e-05, "to": "W", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "O", "title": 7.060152499293985e-05, "to": "N", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "O", "title": 0.0001412030499858797, "to": "D", "value": 0.0001412030499858797}, {"arrows": "to", "from": "O", "title": 7.060152499293985e-05, "to": "O", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "F", "title": 0.011649251623835075, "to": "B", "value": 0.011649251623835075}, {"arrows": "to", "from": "F", "title": 0.0021180457497881953, "to": "E", "value": 0.0021180457497881953}, {"arrows": "to", "from": "F", "title": 0.0001412030499858797, "to": "P", "value": 0.0001412030499858797}, {"arrows": "to", "from": "F", "title": 0.00035300762496469926, "to": "A", "value": 0.00035300762496469926}, {"arrows": "to", "from": "F", "title": 7.060152499293985e-05, "to": "O", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "F", "title": 0.00021180457497881955, "to": "I", "value": 0.00021180457497881955}, {"arrows": "to", "from": "F", "title": 7.060152499293985e-05, "to": "R", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "F", "title": 7.060152499293985e-05, "to": "M", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "F", "title": 0.0002824060999717594, "to": "F", "value": 0.0002824060999717594}, {"arrows": "to", "from": "F", "title": 7.060152499293985e-05, "to": "W", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "E", "title": 0.020686246822931374, "to": "?", "value": 0.020686246822931374}, {"arrows": "to", "from": "E", "title": 7.060152499293985e-05, "to": "F", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "E", "title": 0.0001412030499858797, "to": "B", "value": 0.0001412030499858797}, {"arrows": "to", "from": "M", "title": 0.00458909912454109, "to": "B", "value": 0.00458909912454109}, {"arrows": "to", "from": "M", "title": 0.0010590228748940977, "to": "E", "value": 0.0010590228748940977}, {"arrows": "to", "from": "M", "title": 7.060152499293985e-05, "to": "C", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "M", "title": 7.060152499293985e-05, "to": "A", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "M", "title": 7.060152499293985e-05, "to": "K", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "M", "title": 7.060152499293985e-05, "to": "U", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "L", "title": 0.004165489974583451, "to": "C", "value": 0.004165489974583451}, {"arrows": "to", "from": "L", "title": 0.003741880824625812, "to": "B", "value": 0.003741880824625812}, {"arrows": "to", "from": "L", "title": 0.0038830838746116915, "to": "L", "value": 0.0038830838746116915}, {"arrows": "to", "from": "L", "title": 0.0009178198249082181, "to": "M", "value": 0.0009178198249082181}, {"arrows": "to", "from": "L", "title": 7.060152499293985e-05, "to": "T", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "L", "title": 7.060152499293985e-05, "to": "O", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "L", "title": 7.060152499293985e-05, "to": "J", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "L", "title": 0.0001412030499858797, "to": "U", "value": 0.0001412030499858797}, {"arrows": "to", "from": "L", "title": 7.060152499293985e-05, "to": "H", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "L", "title": 0.0002824060999717594, "to": "G", "value": 0.0002824060999717594}, {"arrows": "to", "from": "L", "title": 7.060152499293985e-05, "to": "K", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "L", "title": 7.060152499293985e-05, "to": "R", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "L", "title": 7.060152499293985e-05, "to": "F", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "I", "title": 0.0011296243998870376, "to": "E", "value": 0.0011296243998870376}, {"arrows": "to", "from": "I", "title": 0.006424738774357526, "to": "B", "value": 0.006424738774357526}, {"arrows": "to", "from": "I", "title": 0.00035300762496469926, "to": "A", "value": 0.00035300762496469926}, {"arrows": "to", "from": "I", "title": 0.0001412030499858797, "to": "Q", "value": 0.0001412030499858797}, {"arrows": "to", "from": "I", "title": 0.00021180457497881955, "to": "N", "value": 0.00021180457497881955}, {"arrows": "to", "from": "I", "title": 0.0001412030499858797, "to": "F", "value": 0.0001412030499858797}, {"arrows": "to", "from": "I", "title": 0.00021180457497881955, "to": "I", "value": 0.00021180457497881955}, {"arrows": "to", "from": "I", "title": 7.060152499293985e-05, "to": "M", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "I", "title": 7.060152499293985e-05, "to": "P", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "I", "title": 7.060152499293985e-05, "to": "W", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "G", "title": 0.004447896074555211, "to": "B", "value": 0.004447896074555211}, {"arrows": "to", "from": "G", "title": 0.000988421349901158, "to": "O", "value": 0.000988421349901158}, {"arrows": "to", "from": "G", "title": 0.0002824060999717594, "to": "M", "value": 0.0002824060999717594}, {"arrows": "to", "from": "G", "title": 0.0001412030499858797, "to": "A", "value": 0.0001412030499858797}, {"arrows": "to", "from": "G", "title": 0.0002824060999717594, "to": "D", "value": 0.0002824060999717594}, {"arrows": "to", "from": "G", "title": 0.0002824060999717594, "to": "N", "value": 0.0002824060999717594}, {"arrows": "to", "from": "G", "title": 0.0002824060999717594, "to": "E", "value": 0.0002824060999717594}, {"arrows": "to", "from": "G", "title": 0.0001412030499858797, "to": "R", "value": 0.0001412030499858797}, {"arrows": "to", "from": "G", "title": 0.0014826320248517368, "to": "F", "value": 0.0014826320248517368}, {"arrows": "to", "from": "G", "title": 0.00035300762496469926, "to": "Q", "value": 0.00035300762496469926}, {"arrows": "to", "from": "G", "title": 0.0001412030499858797, "to": "W", "value": 0.0001412030499858797}, {"arrows": "to", "from": "G", "title": 0.00035300762496469926, "to": "I", "value": 0.00035300762496469926}, {"arrows": "to", "from": "G", "title": 7.060152499293985e-05, "to": "V", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "G", "title": 7.060152499293985e-05, "to": "T", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "G", "title": 0.0001412030499858797, "to": "P", "value": 0.0001412030499858797}, {"arrows": "to", "from": "G", "title": 0.00035300762496469926, "to": "H", "value": 0.00035300762496469926}, {"arrows": "to", "from": "G", "title": 7.060152499293985e-05, "to": "G", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "G", "title": 7.060152499293985e-05, "to": "U", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "V", "title": 0.0007060152499293985, "to": "E", "value": 0.0007060152499293985}, {"arrows": "to", "from": "V", "title": 0.0001412030499858797, "to": "A", "value": 0.0001412030499858797}, {"arrows": "to", "from": "V", "title": 7.060152499293985e-05, "to": "I", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "V", "title": 0.00035300762496469926, "to": "B", "value": 0.00035300762496469926}, {"arrows": "to", "from": "V", "title": 7.060152499293985e-05, "to": "M", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "V", "title": 0.0001412030499858797, "to": "O", "value": 0.0001412030499858797}, {"arrows": "to", "from": "V", "title": 7.060152499293985e-05, "to": "V", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "V", "title": 7.060152499293985e-05, "to": "W", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "V", "title": 7.060152499293985e-05, "to": "N", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "R", "title": 0.0007060152499293985, "to": "E", "value": 0.0007060152499293985}, {"arrows": "to", "from": "R", "title": 0.0026122564247387744, "to": "B", "value": 0.0026122564247387744}, {"arrows": "to", "from": "R", "title": 0.00021180457497881955, "to": "F", "value": 0.00021180457497881955}, {"arrows": "to", "from": "R", "title": 0.00021180457497881955, "to": "O", "value": 0.00021180457497881955}, {"arrows": "to", "from": "R", "title": 7.060152499293985e-05, "to": "I", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "R", "title": 7.060152499293985e-05, "to": "T", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "R", "title": 7.060152499293985e-05, "to": "M", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "Q", "title": 0.0031064670996893535, "to": "B", "value": 0.0031064670996893535}, {"arrows": "to", "from": "Q", "title": 0.0001412030499858797, "to": "A", "value": 0.0001412030499858797}, {"arrows": "to", "from": "Q", "title": 0.0001412030499858797, "to": "I", "value": 0.0001412030499858797}, {"arrows": "to", "from": "Q", "title": 0.00035300762496469926, "to": "E", "value": 0.00035300762496469926}, {"arrows": "to", "from": "Q", "title": 7.060152499293985e-05, "to": "V", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "Q", "title": 0.0002824060999717594, "to": "O", "value": 0.0002824060999717594}, {"arrows": "to", "from": "Q", "title": 7.060152499293985e-05, "to": "P", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "Q", "title": 0.00021180457497881955, "to": "F", "value": 0.00021180457497881955}, {"arrows": "to", "from": "Q", "title": 7.060152499293985e-05, "to": "T", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "N", "title": 0.0016238350748376165, "to": "B", "value": 0.0016238350748376165}, {"arrows": "to", "from": "N", "title": 0.0006354137249364587, "to": "E", "value": 0.0006354137249364587}, {"arrows": "to", "from": "N", "title": 7.060152499293985e-05, "to": "D", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "N", "title": 7.060152499293985e-05, "to": "N", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "N", "title": 7.060152499293985e-05, "to": "P", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "N", "title": 0.00035300762496469926, "to": "I", "value": 0.00035300762496469926}, {"arrows": "to", "from": "N", "title": 0.0001412030499858797, "to": "A", "value": 0.0001412030499858797}, {"arrows": "to", "from": "N", "title": 7.060152499293985e-05, "to": "Q", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "N", "title": 7.060152499293985e-05, "to": "Y", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "N", "title": 0.0001412030499858797, "to": "F", "value": 0.0001412030499858797}, {"arrows": "to", "from": "T", "title": 7.060152499293985e-05, "to": "W", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "T", "title": 0.001976842699802316, "to": "B", "value": 0.001976842699802316}, {"arrows": "to", "from": "T", "title": 7.060152499293985e-05, "to": "P", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "T", "title": 7.060152499293985e-05, "to": "H", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "T", "title": 7.060152499293985e-05, "to": "V", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "T", "title": 7.060152499293985e-05, "to": "O", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "T", "title": 7.060152499293985e-05, "to": "E", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "T", "title": 7.060152499293985e-05, "to": "T", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "W", "title": 0.0038124823496187518, "to": "B", "value": 0.0038124823496187518}, {"arrows": "to", "from": "W", "title": 7.060152499293985e-05, "to": "O", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "U", "title": 0.0002824060999717594, "to": "M", "value": 0.0002824060999717594}, {"arrows": "to", "from": "U", "title": 0.0006354137249364587, "to": "B", "value": 0.0006354137249364587}, {"arrows": "to", "from": "U", "title": 0.00021180457497881955, "to": "E", "value": 0.00021180457497881955}, {"arrows": "to", "from": "U", "title": 7.060152499293985e-05, "to": "A", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "U", "title": 7.060152499293985e-05, "to": "I", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "P", "title": 0.003741880824625812, "to": "B", "value": 0.003741880824625812}, {"arrows": "to", "from": "P", "title": 7.060152499293985e-05, "to": "A", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "P", "title": 7.060152499293985e-05, "to": "R", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "P", "title": 0.0001412030499858797, "to": "E", "value": 0.0001412030499858797}, {"arrows": "to", "from": "P", "title": 7.060152499293985e-05, "to": "S", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "P", "title": 7.060152499293985e-05, "to": "F", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "J", "title": 0.0012002259248799774, "to": "B", "value": 0.0012002259248799774}, {"arrows": "to", "from": "J", "title": 7.060152499293985e-05, "to": "E", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "J", "title": 0.00021180457497881955, "to": "R", "value": 0.00021180457497881955}, {"arrows": "to", "from": "J", "title": 0.0001412030499858797, "to": "J", "value": 0.0001412030499858797}, {"arrows": "to", "from": "J", "title": 0.0001412030499858797, "to": "F", "value": 0.0001412030499858797}, {"arrows": "to", "from": "J", "title": 7.060152499293985e-05, "to": "O", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "K", "title": 0.0002824060999717594, "to": "M", "value": 0.0002824060999717594}, {"arrows": "to", "from": "K", "title": 7.060152499293985e-05, "to": "W", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "K", "title": 7.060152499293985e-05, "to": "O", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "K", "title": 0.0006354137249364587, "to": "B", "value": 0.0006354137249364587}, {"arrows": "to", "from": "K", "title": 0.0001412030499858797, "to": "E", "value": 0.0001412030499858797}, {"arrows": "to", "from": "K", "title": 7.060152499293985e-05, "to": "P", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "H", "title": 0.002682857949731714, "to": "B", "value": 0.002682857949731714}, {"arrows": "to", "from": "H", "title": 0.0006354137249364587, "to": "E", "value": 0.0006354137249364587}, {"arrows": "to", "from": "H", "title": 7.060152499293985e-05, "to": "F", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "H", "title": 7.060152499293985e-05, "to": "A", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "H", "title": 0.0001412030499858797, "to": "P", "value": 0.0001412030499858797}, {"arrows": "to", "from": "H", "title": 0.00021180457497881955, "to": "I", "value": 0.00021180457497881955}, {"arrows": "to", "from": "H", "title": 7.060152499293985e-05, "to": "H", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "D", "title": 0.0030358655746964133, "to": "B", "value": 0.0030358655746964133}, {"arrows": "to", "from": "D", "title": 7.060152499293985e-05, "to": "D", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "D", "title": 7.060152499293985e-05, "to": "A", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "D", "title": 7.060152499293985e-05, "to": "E", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "S", "title": 0.0014826320248517368, "to": "B", "value": 0.0014826320248517368}, {"arrows": "to", "from": "S", "title": 7.060152499293985e-05, "to": "W", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "S", "title": 0.0002824060999717594, "to": "E", "value": 0.0002824060999717594}, {"arrows": "to", "from": "S", "title": 7.060152499293985e-05, "to": "P", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "S", "title": 7.060152499293985e-05, "to": "I", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "S", "title": 7.060152499293985e-05, "to": "D", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "S", "title": 0.0001412030499858797, "to": "O", "value": 0.0001412030499858797}, {"arrows": "to", "from": "S", "title": 7.060152499293985e-05, "to": "S", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "S", "title": 7.060152499293985e-05, "to": "F", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "?", "title": 0.00021180457497881955, "to": "B", "value": 0.00021180457497881955}, {"arrows": "to", "from": "X", "title": 7.060152499293985e-05, "to": "O", "value": 7.060152499293985e-05}, {"arrows": "to", "from": "Y", "title": 7.060152499293985e-05, "to": "N", "value": 7.060152499293985e-05}]);
+
+                  nodeColors = {};
+                  allNodes = nodes.get({ returnType: "Object" });
+                  for (nodeId in allNodes) {
+                    nodeColors[nodeId] = allNodes[nodeId].color;
+                  }
+                  allEdges = edges.get({ returnType: "Object" });
+                  // adding nodes and edges to the graph
+                  data = {nodes: nodes, edges: edges};
+
+                  var options = {
+    "configure": {
+        "enabled": true,
+        "filter": [
+            "nodes",
+            "edges",
+            "physics"
+        ]
+    },
+    "edges": {
+        "color": {
+            "inherit": true
+        },
+        "smooth": {
+            "enabled": true,
+            "type": "dynamic"
+        }
+    },
+    "interaction": {
+        "dragNodes": true,
+        "hideEdgesOnDrag": false,
+        "hideNodesOnDrag": false
+    },
+    "physics": {
+        "barnesHut": {
+            "avoidOverlap": 0,
+            "centralGravity": 0.3,
+            "damping": 0.09,
+            "gravitationalConstant": -80000,
+            "springConstant": 0.001,
+            "springLength": 250
+        },
+        "enabled": true,
+        "stabilization": {
+            "enabled": true,
+            "fit": true,
+            "iterations": 1000,
+            "onlyDynamicEdges": false,
+            "updateInterval": 50
+        }
+    }
+};
+
+                  
+
+
+                  
+                  // if this network requires displaying the configure window,
+                  // put it in its div
+                  options.configure["container"] = document.getElementById("config");
+                  
+
+                  network = new vis.Network(container, data, options);
+
+                  
+
+                  
+
+                  
+
+
+                  
+
+                  return network;
+
+              }
+              drawGraph();
+        </script>
+    </body>
+</html>
